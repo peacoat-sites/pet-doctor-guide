@@ -1,0 +1,134 @@
+{
+ "title": "Official tools and next steps",
+ "intro": "Free official sites where you can check your own situation:",
+ "items": [
+  {
+   "name": "ASPCA Animal Poison Control",
+   "url": "https://www.aspca.org/pet-care/aspca-poison-control",
+   "note": "24/7 hotline and lists of toxic foods and plants (a fee may apply).",
+   "match": [
+    "toxic",
+    "poison",
+    "grape",
+    "chocolate",
+    "xylitol",
+    "plant",
+    "swallow",
+    "ate",
+    "eating",
+    "human food"
+   ]
+  },
+  {
+   "name": "Report a problem with a pet drug or product (FDA)",
+   "url": "https://www.fda.gov/animal-veterinary/report-problem/how-report-animal-drug-and-device-side-effects-and-product-problems",
+   "note": "Tell the FDA about a reaction to a pet medication or food.",
+   "match": [
+    "side effect",
+    "reaction",
+    "medication",
+    "drug",
+    "fda",
+    "parasiticide",
+    "flea",
+    "tick"
+   ]
+  },
+  {
+   "name": "Pet food recalls (FDA)",
+   "url": "https://www.fda.gov/animal-veterinary/safety-health/recalls-withdrawals",
+   "note": "The FDA's current list of animal food and drug recalls.",
+   "match": [
+    "food",
+    "diet",
+    "recall",
+    "kibble",
+    "treats"
+   ]
+  },
+  {
+   "name": "Healthy Pets, Healthy People (CDC)",
+   "url": "https://www.cdc.gov/healthy-pets/",
+   "note": "Diseases pets can share with people and how to prevent them.",
+   "match": [
+    "zoonotic",
+    "worm",
+    "ringworm",
+    "rabies",
+    "parasite",
+    "kids",
+    "adoption",
+    "new pet"
+   ]
+  },
+  {
+   "name": "Parasite prevalence maps (CAPC)",
+   "url": "https://capcvet.org/maps/",
+   "note": "See how common heartworm, ticks and other parasites are in your county.",
+   "match": [
+    "parasite",
+    "flea",
+    "tick",
+    "heartworm",
+    "mite",
+    "worm",
+    "prevention",
+    "lyme"
+   ]
+  },
+  {
+   "name": "Find an accredited animal hospital (AAHA)",
+   "url": "https://www.aaha.org/for-pet-parents/find-an-aaha-accredited-animal-hospital-near-me/",
+   "note": "Search hospitals that meet AAHA's voluntary care standards.",
+   "match": [
+    "vet",
+    "hospital",
+    "emergency",
+    "surgery",
+    "clinic",
+    "treatment option"
+   ],
+   "default": true
+  },
+  {
+   "name": "Pet care resources for owners (AVMA)",
+   "url": "https://www.avma.org/resources-tools/pet-owners",
+   "note": "Veterinarian-reviewed guides to routine care, vaccines and costs.",
+   "match": [
+    "care",
+    "vaccin",
+    "schedule",
+    "owner",
+    "preventive",
+    "cost",
+    "checkup"
+   ],
+   "default": true
+  },
+  {
+   "name": "Cornell Feline Health Center",
+   "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center",
+   "note": "Cat health articles from Cornell's veterinary college.",
+   "match": [
+    "cat",
+    "feline",
+    "kitten"
+   ]
+  },
+  {
+   "name": "First aid tips for pet owners (AVMA)",
+   "url": "https://www.avma.org/resources-tools/pet-owners/emergencycare/first-aid-tips-pet-owners",
+   "note": "Veterinarian-written first aid steps to use on the way to a vet.",
+   "match": [
+    "first aid",
+    "emergency",
+    "injur",
+    "bleeding",
+    "choking",
+    "heat stroke",
+    "signs"
+   ],
+   "default": true
+  }
+ ]
+}
