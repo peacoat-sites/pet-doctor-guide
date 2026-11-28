@@ -55,5 +55,19 @@
       "cat"
     ],
     "desc": "Estimate the real yearly cost of owning a dog or cat."
+  },
+  {
+    "label": "First Aid Kit",
+    "url": "/pet-first-aid-kit-checklist/",
+    "icon": "🩹",
+    "match": [
+      "emergency",
+      "first aid",
+      "poison",
+      "toxic",
+      "injury",
+      "bleeding"
+    ],
+    "desc": "Supplies, numbers and records for a pet emergency, with a free PDF."
   }
 ]
