@@ -15,7 +15,6 @@
     "url": "/dog-age-human-years/",
     "icon": "🧮",
     "match": [
-      "dog",
       "age",
       "human",
       "years"
@@ -27,7 +26,6 @@
     "url": "/dog-breed-lifespan-health/",
     "icon": "🧮",
     "match": [
-      "dog",
       "breed",
       "lifespan",
       "health"
@@ -39,7 +37,6 @@
     "url": "/dog-calorie-calculator/",
     "icon": "🧮",
     "match": [
-      "dog",
       "calorie"
     ],
     "desc": "Find how many calories your dog needs each day to stay healthy."
@@ -51,7 +48,6 @@
     "match": [
       "cost",
       "owning",
-      "dog",
       "cat"
     ],
     "desc": "Estimate the real yearly cost of owning a dog or cat."
