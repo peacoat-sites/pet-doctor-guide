@@ -12,8 +12,14 @@
 {{- end -}}
 {{- $ranked := slice -}}
 {{- range sort $scored "s" "desc" -}}{{- $ranked = $ranked | append .p -}}{{- end -}}
-{{- $pick := index $products 0 -}}
-{{- if gt (len $ranked) 3 -}}{{- $pick = index $ranked 3 -}}{{- else if $ranked -}}{{- $pick = index $ranked 0 -}}{{- end -}}
+{{- $box := $ranked | first 3 -}}
+{{- if lt (len $box) 1 -}}{{- $box = $products | first 3 -}}{{- end -}}
+{{- $boxT := slice -}}{{- range $box -}}{{- $boxT = $boxT | append .title -}}{{- end -}}
+{{- $cands := slice -}}
+{{- range $ranked -}}{{- $cands = $cands | append . -}}{{- end -}}
+{{- range $products -}}{{- $cands = $cands | append . -}}{{- end -}}
+{{- $pick := false -}}
+{{- range $cands -}}{{- if not (in $boxT .title) -}}{{- $pick = . -}}{{- break -}}{{- end -}}{{- end -}}
 {{- with $pick -}}
 <div class="amazon-inline-card">
   {{- $raw := "" -}}
