@@ -2,7 +2,7 @@
 title: "Why Is My Cat Sneezing? Common Causes and When to Worry"
 date: 2026-11-16T15:59:48.608050+00:00
 draft: false
-description: "Learn what causes cat sneezing, from allergies to infections. Find out when it's normal and when you should call your vet."
+description: "Cat sneezing a lot is usually an upper respiratory infection, but household irritants and dental disease can also be to blame. See when to call the vet."
 image: "/img/heroes/24821709.jpg"
 categories: ["Symptoms"]
 tags: ["sneezing"]
