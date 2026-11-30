@@ -3,23 +3,25 @@
 {{- range .Params.tags -}}{{- $pageKw = $pageKw | append (lower .) -}}{{- end -}}
 {{- range .Params.keywords -}}{{- $pageKw = $pageKw | append (lower .) -}}{{- end -}}
 {{- $products := $.Site.Data.amazon_products.products | default slice -}}
-{{- $matches := slice -}}
+{{- $scored := slice -}}
 {{- range $products -}}
-  {{- $prod := . -}}
   {{- $prodTags := slice -}}
   {{- range .tags -}}{{- $prodTags = $prodTags | append (lower .) -}}{{- end -}}
-  {{- $overlap := intersect $pageKw $prodTags -}}
-  {{- if $overlap -}}{{- $matches = $matches | append $prod -}}{{- end -}}
+  {{- $n := len (intersect $pageKw $prodTags) -}}
+  {{- if gt $n 0 -}}{{- $scored = $scored | append (dict "s" $n "p" .) -}}{{- end -}}
 {{- end -}}
-{{- $toShow := $matches | first 3 -}}
+{{- $ranked := slice -}}
+{{- range sort $scored "s" "desc" -}}{{- $ranked = $ranked | append .p -}}{{- end -}}
+{{- $toShow := $ranked | first 3 -}}
 {{- if lt (len $toShow) 1 -}}{{- $toShow = $products | first 3 -}}{{- end -}}
 {{- with $toShow -}}
 <div class="amazon-products">
   <h3 class="amazon-products-heading">Recommended Products</h3>
   <div class="amazon-products-grid">
     {{- range $ci, $p := . -}}
-    <a href="https://www.amazon.com/dp/{{ .asin }}/?tag={{ site.Params.amazon_tag | default "contentportfo-20" }}" target="_blank" rel="nofollow sponsored noopener" class="amazon-card">
-      {{- if lt $ci 3 }}<span class="amazon-rank" style="display:block;font-size:.66rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--accent,#c2410c);margin-bottom:6px">{{ index (slice "Top Pick" "Best Value" "Also Great") $ci }}</span>{{ end -}}
+    {{- $raw := "" -}}
+    {{- if .asin -}}{{- $raw = printf "https://www.amazon.com/dp/%s/" .asin -}}{{- else -}}{{- $raw = printf "https://www.amazon.com/s?k=%s" (.query | urlquery) -}}{{- end -}}
+    <a href="{{ partial "amazon-url.html" $raw | safeURL }}" target="_blank" rel="nofollow sponsored noopener" class="amazon-card">
       <strong class="amazon-card-title">{{ .title }}</strong>
       <p class="amazon-card-desc">{{ .desc }}</p>
       <span class="amazon-btn">Check Price on Amazon</span>

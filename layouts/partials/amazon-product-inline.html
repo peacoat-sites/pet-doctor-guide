@@ -1,21 +1,24 @@
 {{- if not site.Params.hide_amazon -}}
-{{- /* amazon-product-inline.html
-     Renders ONE tag-matched product card inline (mid-article, after 2nd H2).
-     Falls back to first product if no tag matches.
-*/ -}}
 {{- $pageKw := slice -}}
 {{- range .Params.tags -}}{{- $pageKw = $pageKw | append (lower .) -}}{{- end -}}
 {{- range .Params.keywords -}}{{- $pageKw = $pageKw | append (lower .) -}}{{- end -}}
 {{- $products := $.Site.Data.amazon_products.products | default slice -}}
-{{- $pick := index $products 0 -}}
+{{- $scored := slice -}}
 {{- range $products -}}
   {{- $prodTags := slice -}}
   {{- range .tags -}}{{- $prodTags = $prodTags | append (lower .) -}}{{- end -}}
-  {{- if intersect $pageKw $prodTags -}}{{- $pick = . -}}{{- break -}}{{- end -}}
+  {{- $n := len (intersect $pageKw $prodTags) -}}
+  {{- if gt $n 0 -}}{{- $scored = $scored | append (dict "s" $n "p" .) -}}{{- end -}}
 {{- end -}}
+{{- $ranked := slice -}}
+{{- range sort $scored "s" "desc" -}}{{- $ranked = $ranked | append .p -}}{{- end -}}
+{{- $pick := index $products 0 -}}
+{{- if gt (len $ranked) 3 -}}{{- $pick = index $ranked 3 -}}{{- else if $ranked -}}{{- $pick = index $ranked 0 -}}{{- end -}}
 {{- with $pick -}}
 <div class="amazon-inline-card">
-  <a href="https://www.amazon.com/dp/{{ .asin }}/?tag={{ site.Params.amazon_tag | default "contentportfo-20" }}" target="_blank" rel="nofollow sponsored noopener" class="amazon-inline-link">
+  {{- $raw := "" -}}
+    {{- if .asin -}}{{- $raw = printf "https://www.amazon.com/dp/%s/" .asin -}}{{- else -}}{{- $raw = printf "https://www.amazon.com/s?k=%s" (.query | urlquery) -}}{{- end -}}
+    <a href="{{ partial "amazon-url.html" $raw | safeURL }}" target="_blank" rel="nofollow sponsored noopener" class="amazon-inline-link">
     <div class="amazon-inline-body">
       <span class="amazon-inline-label">Recommended</span>
       <strong class="amazon-inline-title">{{ .title }}</strong>

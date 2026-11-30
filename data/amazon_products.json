@@ -1,1 +1,749 @@
-{"products":[{"asin":"B0B1W5R11Y","title":"Vet-Approved Dog First Aid Kit with Tick Remover","desc":"Essential pet emergency kit with first aid guide, slip leash, and medical supplies for home, car, and camping.","tags":["pet first aid","dog health","pet emergency","tick removal"]},{"asin":"B0DDXFZC4B","title":"EVERLIT 95-Piece Vet-Approved Pet First Aid Kit","desc":"Comprehensive 95-piece pet first aid kit in a compact travel bag for dogs and cats.","tags":["pet first aid","cat first aid","dog emergency","veterinary supplies"]},{"asin":"B0002J1FN0","title":"FRONTLINE Plus Flea and Tick Treatment Medium Dogs","desc":"Vet-recommended monthly topical treatment killing fleas, flea eggs, larvae, and ticks for dogs 23-44 lbs.","tags":["flea prevention","tick prevention","dog parasite","pet health"]},{"asin":"B006W6YHHI","title":"Greenies Original Dog Dental Treats 36-Count","desc":"VOHC-accepted dental chews that clean down to the gumline and reduce plaque and tartar buildup.","tags":["dog dental health","dental chews","pet oral care","teeth cleaning"]},{"asin":"B07794YMY7","title":"AUVON 7-Day Pill Organizer Arthritis-Friendly","desc":"Large spring-open pill organizer to manage your pet's weekly medications and supplements.","tags":["pet medication","pill organizer","medication management","pet health routine"]},{"asin":"B0DN5ZMQ51","title":"OMRON Iron Upper Arm Blood Pressure Monitor","desc":"Monitor your own health while keeping up with your pet's care demands.","tags":["pet owner health","health tracking","senior pet owner","wellness"]}]}
+{
+  "products": [
+    {
+      "asin": "B0B1W5R11Y",
+      "title": "Vet-Approved Dog First Aid Kit with Tick Remover",
+      "desc": "Essential pet emergency kit with first aid guide, slip leash, and medical supplies for home, car, and camping.",
+      "tags": [
+        "pet first aid",
+        "dog health",
+        "pet emergency",
+        "tick removal"
+      ]
+    },
+    {
+      "asin": "B0DDXFZC4B",
+      "title": "EVERLIT 95-Piece Vet-Approved Pet First Aid Kit",
+      "desc": "Comprehensive 95-piece pet first aid kit in a compact travel bag for dogs and cats.",
+      "tags": [
+        "pet first aid",
+        "cat first aid",
+        "dog emergency",
+        "veterinary supplies"
+      ]
+    },
+    {
+      "asin": "B0002J1FN0",
+      "title": "FRONTLINE Plus Flea and Tick Treatment Medium Dogs",
+      "desc": "Vet-recommended monthly topical treatment killing fleas, flea eggs, larvae, and ticks for dogs 23-44 lbs.",
+      "tags": [
+        "flea prevention",
+        "tick prevention",
+        "dog parasite",
+        "pet health"
+      ]
+    },
+    {
+      "asin": "B006W6YHHI",
+      "title": "Greenies Original Dog Dental Treats 36-Count",
+      "desc": "VOHC-accepted dental chews that clean down to the gumline and reduce plaque and tartar buildup.",
+      "tags": [
+        "dog dental health",
+        "dental chews",
+        "pet oral care",
+        "teeth cleaning"
+      ]
+    },
+    {
+      "asin": "B07794YMY7",
+      "title": "AUVON 7-Day Pill Organizer Arthritis-Friendly",
+      "desc": "Large spring-open pill organizer to manage your pet's weekly medications and supplements.",
+      "tags": [
+        "pet medication",
+        "pill organizer",
+        "medication management",
+        "pet health routine"
+      ]
+    },
+    {
+      "asin": "B0DN5ZMQ51",
+      "title": "OMRON Iron Upper Arm Blood Pressure Monitor",
+      "desc": "Monitor your own health while keeping up with your pet's care demands.",
+      "tags": [
+        "pet owner health",
+        "health tracking",
+        "senior pet owner",
+        "wellness"
+      ]
+    },
+    {
+      "query": "dog flea and tick prevention",
+      "title": "Flea and Tick Prevention for Dogs",
+      "desc": "Topical treatment for controlling fleas and ticks on dogs.",
+      "tags": [
+        "dogs",
+        "treatment",
+        "prevention"
+      ]
+    },
+    {
+      "query": "cat flea and tick treatment",
+      "title": "Flea and Tick Treatment for Cats",
+      "desc": "Topical treatment designed for flea and tick control in cats.",
+      "tags": [
+        "cats",
+        "treatment",
+        "prevention"
+      ]
+    },
+    {
+      "query": "dog ear cleaning solution",
+      "title": "Dog Ear Cleaning Solution",
+      "desc": "Veterinary-formulated solution for dog ear care.",
+      "tags": [
+        "dogs",
+        "cleaning",
+        "care"
+      ]
+    },
+    {
+      "query": "cat ear cleaning drops",
+      "title": "Cat Ear Cleaning Drops",
+      "desc": "Drops for cleaning and maintaining feline ear health.",
+      "tags": [
+        "cats",
+        "cleaning",
+        "care"
+      ]
+    },
+    {
+      "query": "dog eye wash solution",
+      "title": "Dog Eye Wash Solution",
+      "desc": "Rinse solution for cleansing dog eyes.",
+      "tags": [
+        "dogs",
+        "care",
+        "health"
+      ]
+    },
+    {
+      "query": "cat eye drops",
+      "title": "Cat Eye Drops",
+      "desc": "Lubricating drops for dry or irritated cat eyes.",
+      "tags": [
+        "cats",
+        "care",
+        "health"
+      ]
+    },
+    {
+      "query": "dog paw balm protection",
+      "title": "Dog Paw Balm",
+      "desc": "Protective balm for dog paws and noses.",
+      "tags": [
+        "dogs",
+        "care",
+        "health"
+      ]
+    },
+    {
+      "query": "pet wound care spray",
+      "title": "Pet Wound Care Spray",
+      "desc": "Antiseptic spray for minor pet wounds.",
+      "tags": [
+        "treatment",
+        "home",
+        "care"
+      ]
+    },
+    {
+      "query": "dog weight management food",
+      "title": "Dog Weight Management Food",
+      "desc": "Formulated dog food for healthy weight maintenance.",
+      "tags": [
+        "dogs",
+        "diet",
+        "weight"
+      ]
+    },
+    {
+      "query": "cat weight control food",
+      "title": "Cat Weight Control Food",
+      "desc": "Specialized cat food for weight management.",
+      "tags": [
+        "cats",
+        "diet",
+        "weight"
+      ]
+    },
+    {
+      "query": "dog senior food formula",
+      "title": "Dog Senior Food Formula",
+      "desc": "Nutritionally balanced food for older dogs.",
+      "tags": [
+        "dogs",
+        "senior",
+        "food"
+      ]
+    },
+    {
+      "query": "cat senior food",
+      "title": "Cat Senior Food",
+      "desc": "Formulated nutrition for aging cats.",
+      "tags": [
+        "cats",
+        "senior",
+        "food"
+      ]
+    },
+    {
+      "query": "dog limited ingredient food",
+      "title": "Dog Limited Ingredient Food",
+      "desc": "Food with limited ingredients for sensitive dogs.",
+      "tags": [
+        "dogs",
+        "allergies",
+        "food"
+      ]
+    },
+    {
+      "query": "cat limited ingredient diet",
+      "title": "Cat Limited Ingredient Diet",
+      "desc": "Restricted ingredient food for cats with sensitivities.",
+      "tags": [
+        "cats",
+        "allergies",
+        "food"
+      ]
+    },
+    {
+      "query": "dog diabetes diet food",
+      "title": "Dog Diabetes Diet Food",
+      "desc": "Low-glycemic food for diabetic dogs.",
+      "tags": [
+        "dogs",
+        "diabetes",
+        "diet"
+      ]
+    },
+    {
+      "query": "cat diabetes food",
+      "title": "Cat Diabetes Food",
+      "desc": "Specialized nutrition for cats with diabetes.",
+      "tags": [
+        "cats",
+        "diabetes",
+        "diet"
+      ]
+    },
+    {
+      "query": "pet thermometer digital",
+      "title": "Pet Digital Thermometer",
+      "desc": "Quick-reading thermometer for taking pet temperatures.",
+      "tags": [
+        "health",
+        "symptoms",
+        "care"
+      ]
+    },
+    {
+      "query": "pet stain and odor remover",
+      "title": "Pet Stain and Odor Remover",
+      "desc": "Enzymatic cleaner for pet accidents.",
+      "tags": [
+        "home",
+        "care",
+        "health"
+      ]
+    },
+    {
+      "query": "dog calming bed",
+      "title": "Dog Calming Bed",
+      "desc": "Orthopedic bed designed for anxious dogs.",
+      "tags": [
+        "dogs",
+        "anxiety",
+        "care"
+      ]
+    },
+    {
+      "query": "cat calming bed",
+      "title": "Cat Calming Bed",
+      "desc": "Cozy bed to help reduce cat stress.",
+      "tags": [
+        "cats",
+        "anxiety",
+        "care"
+      ]
+    },
+    {
+      "query": "dog tick removal tool",
+      "title": "Dog Tick Removal Tool",
+      "desc": "Precision tool for safely removing ticks from dogs.",
+      "tags": [
+        "dogs",
+        "treatment",
+        "prevention"
+      ]
+    },
+    {
+      "query": "pet grooming brush",
+      "title": "Pet Grooming Brush",
+      "desc": "Brush for removing loose hair from pets.",
+      "tags": [
+        "dogs",
+        "grooming",
+        "care"
+      ]
+    },
+    {
+      "query": "dog nail clippers",
+      "title": "Dog Nail Clippers",
+      "desc": "Guillotine or scissor-style clippers for dog nails.",
+      "tags": [
+        "dogs",
+        "grooming",
+        "care"
+      ]
+    },
+    {
+      "query": "cat nail clippers",
+      "title": "Cat Nail Clippers",
+      "desc": "Clippers designed for trimming cat nails.",
+      "tags": [
+        "cats",
+        "grooming",
+        "care"
+      ]
+    },
+    {
+      "query": "pet pill crusher",
+      "title": "Pet Pill Crusher",
+      "desc": "Device for crushing and hiding pet medications.",
+      "tags": [
+        "treatment",
+        "care",
+        "health"
+      ]
+    },
+    {
+      "query": "dog pill organizer",
+      "title": "Dog Pill Organizer",
+      "desc": "Weekly organizer for managing dog medications.",
+      "tags": [
+        "dogs",
+        "treatment",
+        "care"
+      ]
+    },
+    {
+      "query": "cat pill organizer",
+      "title": "Cat Pill Organizer",
+      "desc": "Organizer for tracking feline medications.",
+      "tags": [
+        "cats",
+        "treatment",
+        "care"
+      ]
+    },
+    {
+      "query": "dog heating pad",
+      "title": "Dog Heating Pad",
+      "desc": "Warm pad for arthritic or senior dogs.",
+      "tags": [
+        "dogs",
+        "senior",
+        "pain"
+      ]
+    },
+    {
+      "query": "cat heating pad",
+      "title": "Cat Heating Pad",
+      "desc": "Electric pad for warming cats.",
+      "tags": [
+        "cats",
+        "senior",
+        "care"
+      ]
+    },
+    {
+      "query": "pet ice pack",
+      "title": "Pet Ice Pack",
+      "desc": "Reusable ice pack for reducing pet swelling.",
+      "tags": [
+        "treatment",
+        "pain",
+        "care"
+      ]
+    },
+    {
+      "query": "dog cone collar",
+      "title": "Dog Cone Collar",
+      "desc": "Recovery collar to prevent wound licking.",
+      "tags": [
+        "dogs",
+        "recovery",
+        "surgery"
+      ]
+    },
+    {
+      "query": "cat cone collar",
+      "title": "Cat Cone Collar",
+      "desc": "Protective collar for cats during recovery.",
+      "tags": [
+        "cats",
+        "recovery",
+        "surgery"
+      ]
+    },
+    {
+      "query": "dog surgical recovery suit",
+      "title": "Dog Surgical Recovery Suit",
+      "desc": "Protective clothing for post-surgery recovery.",
+      "tags": [
+        "dogs",
+        "recovery",
+        "surgery"
+      ]
+    },
+    {
+      "query": "cat recovery suit",
+      "title": "Cat Recovery Suit",
+      "desc": "Post-operative suit for cats.",
+      "tags": [
+        "cats",
+        "recovery",
+        "surgery"
+      ]
+    },
+    {
+      "query": "dog pee pads",
+      "title": "Dog Pee Pads",
+      "desc": "Absorbent pads for indoor dog toileting.",
+      "tags": [
+        "dogs",
+        "indoor",
+        "care"
+      ]
+    },
+    {
+      "query": "pet enzyme cleaner",
+      "title": "Pet Enzyme Cleaner",
+      "desc": "Enzymatic formula for breaking down pet waste.",
+      "tags": [
+        "home",
+        "care",
+        "health"
+      ]
+    },
+    {
+      "query": "dog crate",
+      "title": "Dog Crate",
+      "desc": "Enclosure for dog training and containment.",
+      "tags": [
+        "dogs",
+        "home",
+        "care"
+      ]
+    },
+    {
+      "query": "cat litter box",
+      "title": "Cat Litter Box",
+      "desc": "Container for cat litter.",
+      "tags": [
+        "cats",
+        "home",
+        "care"
+      ]
+    },
+    {
+      "query": "dog food storage container",
+      "title": "Dog Food Storage Container",
+      "desc": "Airtight container for storing dry dog food.",
+      "tags": [
+        "dogs",
+        "food",
+        "care"
+      ]
+    },
+    {
+      "query": "pet water fountain",
+      "title": "Pet Water Fountain",
+      "desc": "Circulating water dispenser for pets.",
+      "tags": [
+        "health",
+        "care",
+        "prevention"
+      ]
+    },
+    {
+      "query": "dog water bowl",
+      "title": "Dog Water Bowl",
+      "desc": "Bowl for water and food for dogs.",
+      "tags": [
+        "dogs",
+        "care",
+        "health"
+      ]
+    },
+    {
+      "query": "cat water bowl",
+      "title": "Cat Water Bowl",
+      "desc": "Shallow bowl for feline water.",
+      "tags": [
+        "cats",
+        "care",
+        "health"
+      ]
+    },
+    {
+      "query": "dog food dispenser",
+      "title": "Dog Food Dispenser",
+      "desc": "Automatic feeder for portion-controlled dog meals.",
+      "tags": [
+        "dogs",
+        "food",
+        "care"
+      ]
+    },
+    {
+      "query": "cat food timer",
+      "title": "Cat Food Timer",
+      "desc": "Automated feeder for scheduled cat meals.",
+      "tags": [
+        "cats",
+        "food",
+        "care"
+      ]
+    },
+    {
+      "query": "pet microchip scanner",
+      "title": "Pet Microchip Scanner",
+      "desc": "Device for reading pet identification microchips.",
+      "tags": [
+        "health",
+        "care",
+        "prevention"
+      ]
+    },
+    {
+      "query": "dog collar GPS tracker",
+      "title": "Dog GPS Tracker Collar",
+      "desc": "GPS collar for tracking lost dogs.",
+      "tags": [
+        "dogs",
+        "first",
+        "care"
+      ]
+    },
+    {
+      "query": "cat ID tag",
+      "title": "Cat ID Tag",
+      "desc": "Identification tag for cat collar.",
+      "tags": [
+        "cats",
+        "first",
+        "care"
+      ]
+    },
+    {
+      "query": "dog leash",
+      "title": "Dog Leash",
+      "desc": "Cordage for controlling dogs on walks.",
+      "tags": [
+        "dogs",
+        "care",
+        "first"
+      ]
+    },
+    {
+      "query": "cat harness and leash",
+      "title": "Cat Harness and Leash",
+      "desc": "Safety harness with leash for cats.",
+      "tags": [
+        "cats",
+        "care",
+        "first"
+      ]
+    },
+    {
+      "query": "dog collar",
+      "title": "Dog Collar",
+      "desc": "Collar for dog identification and control.",
+      "tags": [
+        "dogs",
+        "care",
+        "first"
+      ]
+    },
+    {
+      "query": "pet hair remover",
+      "title": "Pet Hair Remover",
+      "desc": "Tool for removing pet hair from furniture.",
+      "tags": [
+        "grooming",
+        "care",
+        "home"
+      ]
+    },
+    {
+      "query": "dog poop bags",
+      "title": "Dog Poop Bags",
+      "desc": "Disposal bags for dog waste.",
+      "tags": [
+        "dogs",
+        "home",
+        "care"
+      ]
+    },
+    {
+      "query": "pet enzyme shampoo",
+      "title": "Pet Enzyme Shampoo",
+      "desc": "Enzymatic shampoo for pet bathing.",
+      "tags": [
+        "grooming",
+        "care",
+        "health"
+      ]
+    },
+    {
+      "query": "dog dry shampoo",
+      "title": "Dog Dry Shampoo",
+      "desc": "No-rinse shampoo for quick dog cleaning.",
+      "tags": [
+        "dogs",
+        "grooming",
+        "care"
+      ]
+    },
+    {
+      "query": "cat dry shampoo",
+      "title": "Cat Dry Shampoo",
+      "desc": "Waterless shampoo for cats.",
+      "tags": [
+        "cats",
+        "grooming",
+        "care"
+      ]
+    },
+    {
+      "query": "dog toothbrush and paste",
+      "title": "Dog Toothbrush and Paste",
+      "desc": "Toothbrush and pet-safe paste for dog teeth.",
+      "tags": [
+        "dogs",
+        "dental",
+        "cleaning"
+      ]
+    },
+    {
+      "query": "cat toothbrush",
+      "title": "Cat Toothbrush",
+      "desc": "Soft toothbrush for feline dental care.",
+      "tags": [
+        "cats",
+        "dental",
+        "cleaning"
+      ]
+    },
+    {
+      "query": "dog tick and flea comb",
+      "title": "Dog Tick and Flea Comb",
+      "desc": "Fine-tooth comb for removing parasites from dogs.",
+      "tags": [
+        "dogs",
+        "prevention",
+        "grooming"
+      ]
+    },
+    {
+      "query": "pet restraint harness",
+      "title": "Pet Restraint Harness",
+      "desc": "Safety harness for restraining pets in vehicles.",
+      "tags": [
+        "care",
+        "first"
+      ]
+    },
+    {
+      "query": "dog travel crate",
+      "title": "Dog Travel Crate",
+      "desc": "Portable crate for transporting dogs.",
+      "tags": [
+        "dogs",
+        "care",
+        "first"
+      ]
+    },
+    {
+      "query": "cat travel carrier",
+      "title": "Cat Travel Carrier",
+      "desc": "Portable carrier for transporting cats.",
+      "tags": [
+        "cats",
+        "care",
+        "first"
+      ]
+    },
+    {
+      "query": "pet emergency kit",
+      "title": "Pet Emergency Kit",
+      "desc": "Supplies for emergency pet care situations.",
+      "tags": [
+        "emergency",
+        "first",
+        "care"
+      ]
+    },
+    {
+      "query": "dog cough and cold remedy",
+      "title": "Dog Cough and Cold Remedy",
+      "desc": "Natural remedy for dog respiratory symptoms.",
+      "tags": [
+        "dogs",
+        "cough",
+        "remedies"
+      ]
+    },
+    {
+      "query": "pet saline eye drops",
+      "title": "Pet Saline Eye Drops",
+      "desc": "Saline solution for pet eye care.",
+      "tags": [
+        "care",
+        "health",
+        "symptoms"
+      ]
+    },
+    {
+      "query": "dog itching relief spray",
+      "title": "Dog Itching Relief Spray",
+      "desc": "Spray to soothe scratching and itching.",
+      "tags": [
+        "dogs",
+        "scratching",
+        "remedies"
+      ]
+    },
+    {
+      "query": "cat scratch deterrent spray",
+      "title": "Cat Scratch Deterrent Spray",
+      "desc": "Spray to discourage inappropriate scratching.",
+      "tags": [
+        "cats",
+        "scratching",
+        "care"
+      ]
+    },
+    {
+      "query": "pet tick prevention collar",
+      "title": "Pet Tick Prevention Collar",
+      "desc": "Collar that repels ticks and fleas.",
+      "tags": [
+        "prevention",
+        "treatment",
+        "health"
+      ]
+    },
+    {
+      "query": "pet enzyme powder",
+      "title": "Pet Enzyme Powder",
+      "desc": "Digestive enzyme powder for pets.",
+      "tags": [
+        "health",
+        "food",
+        "care"
+      ]
+    }
+  ]
+}
