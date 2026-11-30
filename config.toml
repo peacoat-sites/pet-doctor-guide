@@ -20,7 +20,8 @@ enableEmoji = true
   pagerSize = 12
 
 [params]
-  hide_amazon = true
+  hide_amazon = false
+  amazon_tag = "contentportfo-20"
   beams_url = "https://playgama.ai/play/tjefnosq46dadt"
   youtube_channel = "UCIICdgx_JrbgZiO_nnCGRRw"
   page_bg = "#ecfdff"

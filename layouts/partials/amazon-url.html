@@ -1,0 +1,8 @@
+{{- $u := . -}}
+{{- if strings.Contains $u "amazon.com" -}}
+{{- $tag := site.Params.amazon_tag | default "contentportfo-20" -}}
+{{- $u = replaceRE `([?&])tag=[^&#]*(&|$)` "$1" $u -}}
+{{- $u = strings.TrimRight "?&" $u -}}
+{{- $u = printf "%s%stag=%s" $u (cond (strings.Contains $u "?") "&" "?") $tag -}}
+{{- end -}}
+{{- return $u -}}

@@ -15,7 +15,7 @@
 {{- end -}}
 {{- with $pick -}}
 <div class="amazon-inline-card">
-  <a href="https://www.amazon.com/dp/{{ .asin }}/?tag=contentportfo-20" target="_blank" rel="nofollow sponsored noopener" class="amazon-inline-link">
+  <a href="https://www.amazon.com/dp/{{ .asin }}/?tag={{ site.Params.amazon_tag | default "contentportfo-20" }}" target="_blank" rel="nofollow sponsored noopener" class="amazon-inline-link">
     <div class="amazon-inline-body">
       <span class="amazon-inline-label">Recommended</span>
       <strong class="amazon-inline-title">{{ .title }}</strong>
