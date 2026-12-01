@@ -69,6 +69,7 @@
   {
     "label": "Medication Side Effect Reports",
     "url": "/pet-medication-side-effects/",
+    "spotlight": true,
     "icon": "📊",
     "match": [
       "flea",
