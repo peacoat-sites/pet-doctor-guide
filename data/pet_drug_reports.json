@@ -1,0 +1,386 @@
+{
+ "title": "Pet Medication Side Effect Reports to FDA, 2021-2025",
+ "as_of": "openFDA animal adverse event reports received 2021-2025, retrieved 2026-12-01",
+ "source": "U.S. Food and Drug Administration, Center for Veterinary Medicine adverse event reports (openFDA)",
+ "source_url": "https://open.fda.gov/apis/animalandveterinary/event/",
+ "findings": [
+  "FDA received 298,515 adverse event reports for dogs and cats from 2021 through 2025; 83% involved dogs.",
+  "The most-reported medicines on our list were sarolaner (58,765), moxidectin (35,380) and ivermectin (32,986). High counts mostly reflect how many pets take a drug, not how risky it is.",
+  "Many reports are about a product not working rather than a side effect: lack of effect was reported in 73% of reports for ivermectin and 57% for milbemycin.",
+  "Seizures appeared in 7.3% of reports for the isoxazoline flea and tick drugs (fluralaner, afoxolaner, sarolaner and lotilaner), compared with 4.9% of all dog and cat reports. In 2018 FDA asked the makers of this drug class to add neurologic warnings to their labels.",
+  "Reports ending in death or euthanasia were most common for maropitant at 23%, bedinvetmab at 20% and meloxicam at 17%, a share that also reflects how old or sick the treated animals tend to be."
+ ],
+ "bars": {
+  "title": "Dog and cat adverse event reports by medicine, 2021-2025",
+  "items": [
+   {
+    "label": "Sarolaner",
+    "value": 58765,
+    "display": "58,765"
+   },
+   {
+    "label": "Moxidectin",
+    "value": 35380,
+    "display": "35,380"
+   },
+   {
+    "label": "Ivermectin",
+    "value": 32986,
+    "display": "32,986"
+   },
+   {
+    "label": "Fluralaner",
+    "value": 32506,
+    "display": "32,506"
+   },
+   {
+    "label": "Milbemycin",
+    "value": 29940,
+    "display": "29,940"
+   },
+   {
+    "label": "Afoxolaner",
+    "value": 25252,
+    "display": "25,252"
+   },
+   {
+    "label": "Praziquantel",
+    "value": 24955,
+    "display": "24,955"
+   },
+   {
+    "label": "Bedinvetmab",
+    "value": 17770,
+    "display": "17,770"
+   },
+   {
+    "label": "Oclacitinib",
+    "value": 9699,
+    "display": "9,699"
+   },
+   {
+    "label": "Selamectin",
+    "value": 9331,
+    "display": "9,331"
+   },
+   {
+    "label": "Lotilaner",
+    "value": 8263,
+    "display": "8,263"
+   },
+   {
+    "label": "Spinosad",
+    "value": 8173,
+    "display": "8,173"
+   }
+  ]
+ },
+ "note": "Counts are adverse event reports received by FDA that list the active ingredient for a dog or cat, including reports where other drugs were also given. A report means someone saw a problem after a pet received the drug; it does not prove the drug caused it, and report counts are not rates because FDA does not publish how many pets take each drug. Lack of effect is the share of reports saying the product did not work. Died or euthanized is the share of reports with that outcome for at least one animal. Brand names are examples and may include combination products. Topical flea and tick products such as Frontline and Seresto collars are regulated by the EPA, and vaccines and some biologics such as Cytopoint by USDA, so most of their reports are not in this FDA database.",
+ "search_placeholder": "Search a medicine or brand…",
+ "columns": [
+  {
+   "key": "drug",
+   "label": "Medicine",
+   "primary": true
+  },
+  {
+   "key": "brand",
+   "label": "Brand examples"
+  },
+  {
+   "key": "use",
+   "label": "Used for"
+  },
+  {
+   "key": "n",
+   "label": "Reports"
+  },
+  {
+   "key": "dogs",
+   "label": "Dogs"
+  },
+  {
+   "key": "cats",
+   "label": "Cats"
+  },
+  {
+   "key": "noeff",
+   "label": "Lack of effect"
+  },
+  {
+   "key": "died",
+   "label": "Died or euthanized"
+  },
+  {
+   "key": "signs",
+   "label": "Most reported signs",
+   "wide": true
+  }
+ ],
+ "rows": [
+  {
+   "drug": "Sarolaner",
+   "brand": "Simparica, Simparica Trio, Revolution Plus",
+   "use": "Fleas and ticks",
+   "n": "58,765",
+   "dogs": "53,066",
+   "cats": "5,699",
+   "noeff": "50%",
+   "died": "2%",
+   "signs": "vomiting, seizures, diarrhea"
+  },
+  {
+   "drug": "Moxidectin",
+   "brand": "ProHeart, Simparica Trio, Advantage Multi",
+   "use": "Heartworm",
+   "n": "35,380",
+   "dogs": "31,919",
+   "cats": "3,461",
+   "noeff": "53%",
+   "died": "3%",
+   "signs": "vomiting, diarrhea, lethargy"
+  },
+  {
+   "drug": "Ivermectin",
+   "brand": "Heartgard",
+   "use": "Heartworm",
+   "n": "32,986",
+   "dogs": "32,934",
+   "cats": "52",
+   "noeff": "73%",
+   "died": "3%",
+   "signs": "vomiting, diarrhea, seizures"
+  },
+  {
+   "drug": "Fluralaner",
+   "brand": "Bravecto",
+   "use": "Fleas and ticks",
+   "n": "32,506",
+   "dogs": "25,383",
+   "cats": "7,123",
+   "noeff": "47%",
+   "died": "3%",
+   "signs": "vomiting, diarrhea, seizures"
+  },
+  {
+   "drug": "Milbemycin oxime",
+   "brand": "Interceptor, Sentinel, Trifexis",
+   "use": "Heartworm, worms",
+   "n": "29,940",
+   "dogs": "29,847",
+   "cats": "93",
+   "noeff": "57%",
+   "died": "4%",
+   "signs": "vomiting, diarrhea, lethargy"
+  },
+  {
+   "drug": "Afoxolaner",
+   "brand": "NexGard",
+   "use": "Fleas and ticks",
+   "n": "25,252",
+   "dogs": "25,216",
+   "cats": "36",
+   "noeff": "49%",
+   "died": "3%",
+   "signs": "vomiting, diarrhea, seizures"
+  },
+  {
+   "drug": "Praziquantel",
+   "brand": "Drontal, Interceptor Plus",
+   "use": "Tapeworms",
+   "n": "24,955",
+   "dogs": "19,797",
+   "cats": "5,158",
+   "noeff": "46%",
+   "died": "4%",
+   "signs": "vomiting, diarrhea, lethargy"
+  },
+  {
+   "drug": "Bedinvetmab",
+   "brand": "Librela",
+   "use": "Arthritis pain (dogs)",
+   "n": "17,770",
+   "dogs": "17,763",
+   "cats": "7",
+   "noeff": "12%",
+   "died": "20%",
+   "signs": "lethargy, excessive thirst, loss of coordination"
+  },
+  {
+   "drug": "Oclacitinib",
+   "brand": "Apoquel",
+   "use": "Itching and allergies",
+   "n": "9,699",
+   "dogs": "9,430",
+   "cats": "269",
+   "noeff": "23%",
+   "died": "6%",
+   "signs": "vomiting, diarrhea, lethargy"
+  },
+  {
+   "drug": "Selamectin",
+   "brand": "Revolution",
+   "use": "Fleas, heartworm",
+   "n": "9,331",
+   "dogs": "1,941",
+   "cats": "7,390",
+   "noeff": "29%",
+   "died": "3%",
+   "signs": "hair loss where applied, vomiting, skin reaction where applied"
+  },
+  {
+   "drug": "Lotilaner",
+   "brand": "Credelio",
+   "use": "Fleas and ticks",
+   "n": "8,263",
+   "dogs": "7,454",
+   "cats": "809",
+   "noeff": "35%",
+   "died": "3%",
+   "signs": "vomiting, diarrhea, lethargy"
+  },
+  {
+   "drug": "Spinosad",
+   "brand": "Comfortis, Trifexis",
+   "use": "Fleas",
+   "n": "8,173",
+   "dogs": "7,761",
+   "cats": "412",
+   "noeff": "41%",
+   "died": "6%",
+   "signs": "vomiting, lethargy, seizures"
+  },
+  {
+   "drug": "Frunevetmab",
+   "brand": "Solensia",
+   "use": "Arthritis pain (cats)",
+   "n": "7,241",
+   "dogs": "6",
+   "cats": "7,235",
+   "noeff": "13%",
+   "died": "11%",
+   "signs": "skin scab, vomiting, lethargy"
+  },
+  {
+   "drug": "Carprofen",
+   "brand": "Rimadyl",
+   "use": "Pain and arthritis",
+   "n": "6,736",
+   "dogs": "6,701",
+   "cats": "35",
+   "noeff": "12%",
+   "died": "17%",
+   "signs": "vomiting, diarrhea, lethargy"
+  },
+  {
+   "drug": "Maropitant",
+   "brand": "Cerenia",
+   "use": "Vomiting, motion sickness",
+   "n": "6,439",
+   "dogs": "4,519",
+   "cats": "1,920",
+   "noeff": "15%",
+   "died": "23%",
+   "signs": "vomiting, lethargy, loss of appetite"
+  },
+  {
+   "drug": "Nitenpyram",
+   "brand": "Capstar",
+   "use": "Fleas",
+   "n": "6,016",
+   "dogs": "3,200",
+   "cats": "2,816",
+   "noeff": "52%",
+   "died": "3%",
+   "signs": "panting, hyperactivity, scratching"
+  },
+  {
+   "drug": "Melarsomine",
+   "brand": "Immiticide",
+   "use": "Heartworm treatment",
+   "n": "4,139",
+   "dogs": "4,136",
+   "cats": "3",
+   "noeff": "43%",
+   "died": "3%",
+   "signs": "vomiting, injection site reaction, diarrhea"
+  },
+  {
+   "drug": "Trilostane",
+   "brand": "Vetoryl",
+   "use": "Cushing's disease",
+   "n": "4,018",
+   "dogs": "4,014",
+   "cats": "4",
+   "noeff": "12%",
+   "died": "10%",
+   "signs": "vomiting, high potassium, weight loss"
+  },
+  {
+   "drug": "Grapiprant",
+   "brand": "Galliprant",
+   "use": "Arthritis pain",
+   "n": "3,189",
+   "dogs": "3,183",
+   "cats": "6",
+   "noeff": "14%",
+   "died": "12%",
+   "signs": "vomiting, diarrhea, lethargy"
+  },
+  {
+   "drug": "Meloxicam",
+   "brand": "Metacam",
+   "use": "Pain and arthritis",
+   "n": "1,886",
+   "dogs": "1,340",
+   "cats": "546",
+   "noeff": "10%",
+   "died": "17%",
+   "signs": "vomiting, lethargy, diarrhea"
+  },
+  {
+   "drug": "Cyclosporine",
+   "brand": "Atopica",
+   "use": "Allergies, immune disease",
+   "n": "1,692",
+   "dogs": "973",
+   "cats": "719",
+   "noeff": "13%",
+   "died": "7%",
+   "signs": "vomiting, diarrhea, lethargy"
+  },
+  {
+   "drug": "Ilunocitinib",
+   "brand": "Zenrelia",
+   "use": "Itching and allergies",
+   "n": "1,360",
+   "dogs": "1,359",
+   "cats": "1",
+   "noeff": "21%",
+   "died": "6%",
+   "signs": "lethargy, diarrhea, vomiting"
+  },
+  {
+   "drug": "Phenylpropanolamine",
+   "brand": "Proin",
+   "use": "Urinary incontinence",
+   "n": "785",
+   "dogs": "785",
+   "cats": "0",
+   "noeff": "23%",
+   "died": "7%",
+   "signs": "vomiting, diarrhea, lethargy"
+  },
+  {
+   "drug": "Deracoxib",
+   "brand": "Deramaxx",
+   "use": "Pain and arthritis",
+   "n": "452",
+   "dogs": "452",
+   "cats": "0",
+   "noeff": "12%",
+   "died": "17%",
+   "signs": "vomiting, diarrhea, lethargy"
+  }
+ ]
+}

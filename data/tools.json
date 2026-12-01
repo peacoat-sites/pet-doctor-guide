@@ -65,5 +65,20 @@
       "bleeding"
     ],
     "desc": "Supplies, numbers and records for a pet emergency, with a free PDF."
+  },
+  {
+    "label": "Medication Side Effect Reports",
+    "url": "/pet-medication-side-effects/",
+    "icon": "📊",
+    "match": [
+      "flea",
+      "tick",
+      "heartworm",
+      "medication",
+      "side effect",
+      "apoquel",
+      "parasite"
+    ],
+    "desc": "What FDA reports show for 24 common dog and cat medicines."
   }
 ]

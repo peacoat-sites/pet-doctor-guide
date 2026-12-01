@@ -35,7 +35,7 @@ The broadest selling point is the parasite range. One application handles:
 | Roundworms | Per application |
 | Tapeworms | Per application |
 
-That's four doses per year total. The math works out to roughly one application every 13 weeks for the flea and black-legged tick coverage, with the lone star tick protection running slightly shorter at 8 weeks per dose.
+That's four doses per year total. The math works out to roughly one application every 13 weeks for the flea and black-legged tick coverage, with the lone star tick protection running slightly shorter at 8 weeks per dose. To see what owners and vets report to FDA about other flea, tick and heartworm medicines, see our [pet medication side effects](/pet-medication-side-effects/) table built from FDA data.
 
 What Felpreva does not cover: heartworm. If your cat is in a heartworm-endemic region, that's a separate conversation with your vet. Felpreva also doesn't cover hookworms. For cats who go outdoors in areas with high hookworm exposure, that gap is worth discussing explicitly when your vet is evaluating whether Felpreva fits your specific cat's risk profile.
 
