@@ -104,11 +104,10 @@ A common scenario involves an owner facing a Grade II MCT diagnosis, $1,800 for 
 
 ## Sources
 
-- Kiupel M, et al. (2011): "Proposal of a 2-tier histologic grading system for canine cutaneous mast cell tumors to more accurately predict biological behavior." Veterinary Pathology.
-- Patnaik AK, et al. (1984): Original three-tier MCT grading system. Veterinary Pathology.
+- [Kiupel et al. (2010), Veterinary Pathology: Proposal of a 2-Tier Histologic Grading System for Canine Cutaneous Mast Cell Tumors to More Accurately Predict Biological Behavior](https://doi.org/10.1177/0300985810386469): Two-tier grading system for canine mast cell tumors
+- [Patnaik et al. (1984), Veterinary Pathology: Canine Cutaneous Mast Cell Tumor: Morphologic Grading and Survival Time in 83 Dogs](https://doi.org/10.1177/030098588402100503): Original three-tier grading of canine mast cell tumors
 - [Veterinary Cancer Society](https://vetcancersociety.org/): Resources on staging, treatment protocols, and specialist referral guidance.
-- London CA, et al. (2009): Clinical trial data for toceranib phosphate (Palladia) in canine MCT. Clinical Cancer Research.
-- Welle MM, et al. (2008): "Canine mast cell tumours: a review of the pathogenesis, clinical features, pathology and treatment." Veterinary Dermatology.
+- [Welle et al. (2008), Veterinary Dermatology: Canine mast cell tumours: a review of the pathogenesis, clinical features, pathology and treatment](https://doi.org/10.1111/j.1365-3164.2008.00694.x): Review of canine mast cell tumours
 
 *Photo: [Tima Miroshnichenko](https://www.pexels.com/@tima-miroshnichenko) via Pexels*
 

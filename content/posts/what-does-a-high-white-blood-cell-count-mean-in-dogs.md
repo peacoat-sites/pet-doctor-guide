@@ -94,11 +94,10 @@ If there's any question about toxin exposure alongside abnormal bloodwork, [the 
 
 ## Sources
 
-- Merck Veterinary Manual: "Leukocyte Disorders in Dogs and Cats", comprehensive clinical reference on WBC interpretation
-- Ettinger & Feldman, *Textbook of Veterinary Internal Medicine* (8th ed.): Hematology chapters covering differential interpretation and bone marrow response
-- ASPCA Animal Poison Control Center: Clinical toxicology resource for veterinary professionals and pet owners
-- Vaden, Knoll, Smith & Tilley, *Blackwell's Five-Minute Veterinary Consult*: Quick-reference differential diagnosis for leukocytosis
-- Cornell University College of Veterinary Medicine, Animal Health Diagnostic Center: Canine CBC reference ranges and interpretive guidelines
+- [Merck Veterinary Manual: Leukogram Abnormalities in Animals](https://www.merckvetmanual.com/circulatory-system/leukocyte-disorders/leukogram-abnormalities-in-animals): Clinical reference on leukogram abnormalities, within the leukocyte disorders section
+- [ASPCA Animal Poison Control Center](https://www.aspca.org/pet-care/aspca-poison-control): Poison control resource for pet owners and veterinary professionals
+- [Vaden et al. (eds), Blackwell's Five-Minute Veterinary Consult: Laboratory Tests and Diagnostic Procedures, Canine and Feline (Wiley)](https://www.wiley.com/en-us/blackwell's-five-minute-veterinary-consult-laboratory-tests-and-diagnostic-procedures-canine-and-feline-p-9780813817484): Veterinary laboratory test reference.
+- [Cornell University College of Veterinary Medicine, Animal Health Diagnostic Center](https://www.vet.cornell.edu/animal-health-diagnostic-center): Veterinary diagnostic laboratory of Cornell University
 
 ---
 

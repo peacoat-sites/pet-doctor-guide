@@ -104,11 +104,11 @@ Never combine Rimadyl with other NSAIDs (including aspirin) or with corticostero
 
 ## Sources
 
-- Zoetis Rimadyl (carprofen) prescribing information (current label): Full pharmacological data, dosing guidelines, and labeled indications for carprofen in dogs.
+- [Zoetis Rimadyl (carprofen) chewable tablets prescribing information](https://www.zoetisus.com/content/_assets/docs/vmips/package-inserts/rimadyl-chewable-tablets-prescribing-information.pdf): Official label with indications and dosing
 - AAHA Canine Life Stage Guidelines and Pain Management Resources: [aaha.org](https://www.aaha.org/), Includes recommendations for monitoring protocols in dogs on chronic NSAID therapy.
-- KuKanich, B. et al., "Clinical pharmacology of nonsteroidal anti-inflammatory drugs in dogs," *Veterinary Anaesthesia and Analgesia* (2012): Foundational research on COX inhibition and hepatotoxicity risk in canine patients.
+- [KuKanich et al. (2012), Veterinary Anaesthesia and Analgesia: Clinical pharmacology of nonsteroidal anti-inflammatory drugs in dogs](https://doi.org/10.1111/j.1467-2995.2011.00675.x): Review of NSAID clinical pharmacology in dogs
 - PetMD Veterinary Resource Library: [petmd.com](https://www.petmd.com/), Accessible, vet-reviewed overviews of carprofen and NSAID alternatives including grapiprant.
-- FDA Freedom of Information Summary for Rimadyl: Available through the FDA's veterinary drug database; includes adverse event reporting data from original approval process.
+- [FDA Freedom of Information Summary, NADA 141-053 Rimadyl Caplets (carprofen)](https://animaldrugsatfda.fda.gov/adafda/app/search/public/document/downloadFoi/586): FDA summary in Animal Drugs@FDA, including an adverse reactions section
 
 ---
 

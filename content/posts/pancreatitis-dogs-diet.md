@@ -86,11 +86,11 @@ Speaking of omega-3s: fish oil is often recommended for its anti-inflammatory pr
 
 ## Sources
 
-- Xenoulis, P.G. & Steiner, J.M. (2010): "Lipid metabolism and hyperlipidemia in dogs," *The Veterinary Journal*, foundational work on triglycerides and pancreatitis risk in dogs
-- Mansfield, C. & Beths, T. (2015): "Management of acute pancreatitis in dogs," *In Practice*, covers early enteral nutrition guidance that shifted the field away from strict food withdrawal
+- [Xenoulis and Steiner (2010), The Veterinary Journal: Lipid metabolism and hyperlipidemia in dogs](https://doi.org/10.1016/j.tvjl.2008.10.011): Review of lipid metabolism and hyperlipidemia in dogs
+- [Mansfield and Beths (2015), Journal of Small Animal Practice: Management of acute pancreatitis in dogs: a critical appraisal with focus on feeding and analgesia](https://doi.org/10.1111/jsap.12296): Appraisal of acute pancreatitis management, feeding and analgesia
 - [Tufts Cummings School of Veterinary Medicine Clinical Nutrition Service](https://vetnutrition.tufts.edu): board-certified nutritionist consultations for custom diet formulation
 - [AAHA Canine Life Stage Guidelines](https://www.aaha.org/): references for nutritional management standards in clinical practice
-- Pápa, K. et al. (2011): "Occurrence, clinical features and outcome of canine pancreatitis," *Acta Veterinaria Hungarica*, epidemiological data on breed predispositions and dietary triggers
+- [Papa et al. (2011), Acta Veterinaria Hungarica: Occurrence, clinical features and outcome of canine pancreatitis (80 cases)](https://doi.org/10.1556/avet.59.2011.1.4): Study of canine pancreatitis occurrence, clinical features and outcome
 
 ---
 

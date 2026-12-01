@@ -52,5 +52,4 @@ Owners sometimes bristle at rabies being the one mandatory vaccine, so it is wor
 ## Sources
 
 - [Animal Legal & Historical Center (Michigan State University): table of state rabies vaccination laws](https://www.animallaw.info/topic/table-rabies-vaccination-laws) (2026)
-- [NASPHV: Compendium of Animal Rabies Prevention and Control](https://www.nasphv.org/documentsCompendiaRabies.html) (current)
 - [CDC: rabies vaccination and control in domestic animals](https://www.cdc.gov/rabies/) (2026)

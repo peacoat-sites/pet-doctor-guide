@@ -93,11 +93,11 @@ For dogs recovering from pneumonia at home, keeping a [pet first aid kit](https:
 
 ## Sources
 
-- [American Veterinary Medical Association (AVMA)]: General guidelines on respiratory disease in companion animals
-- [Merck Veterinary Manual]: "Pneumonia in Small Animals" chapter, covering bacterial, aspiration, and fungal forms
+- [American Veterinary Medical Association (AVMA)](https://www.avma.org/): Veterinary association with guidance on animal health topics.
+- [Merck Veterinary Manual, Pneumonia in Dogs and Cats](https://www.merckvetmanual.com/respiratory-system/respiratory-diseases-of-small-animals/pneumonia-in-dogs-and-cats): Chapter on pneumonia in small animals.
 - [PetMD Veterinary Resource Library](https://www.petmd.com/): Veterinarian-reviewed articles on canine respiratory illness
 - [ASPCA Animal Poison Control Center](https://www.aspca.org/pet-care/animal-poison-control): Reference for toxin-related aspiration risks
-- [Veterinary Information Network (VIN)]: Clinician-level case discussions on canine pneumonia diagnosis and treatment
+- [Veterinary Information Network (VIN)](https://www.vin.com/vin/): Online community and resource for veterinarians.
 
 ---
 

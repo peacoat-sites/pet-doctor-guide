@@ -109,11 +109,11 @@ Once you've cleared the mites, keep your dog on a monthly parasite prevention pr
 
 ## Sources
 
-- **American Veterinary Medical Association (AVMA)**: Companion animal parasite resources and antiparasitic drug guidance, available at avma.org
-- **Companion Animal Parasite Council (CAPC)**: Current parasite prevalence maps and treatment protocols for ear mites and other parasites, at capcvet.org
-- **Merck Veterinary Manual**: Otodectes cynotis (ear mite) chapter, covering biology, diagnosis, and treatment options
-- **ASPCA Animal Poison Control Center**: Guidance on medication safety and toxicity in dogs and cats, at aspca.org/pet-care/animal-poison-control
-- **FDA Center for Veterinary Medicine**: Approval and safety information for antiparasitic medications including selamectin and fluralaner products
+- [American Veterinary Medical Association (AVMA)](https://www.avma.org/): Veterinary professional organization with resources on companion animal parasites and antiparasitic drug guidance
+- [Companion Animal Parasite Council (CAPC)](https://capcvet.org/): Parasite prevalence information and treatment guidance for ear mites and other parasites
+- [Merck Veterinary Manual: Mite Infestations Affecting the Pinna in Animals](https://www.merckvetmanual.com/ear-disorders/diseases-of-the-pinna/mite-infestations-in-animals): Covers Otodectes cynotis (ear mite) and treatment options
+- [ASPCA Animal Poison Control Center](https://www.aspca.org/pet-care/aspca-poison-control): Poison control guidance on medication safety and toxicity in dogs and cats
+- [FDA Center for Veterinary Medicine](https://www.fda.gov/animal-veterinary): FDA animal and veterinary resources, including approval and safety information for animal drugs
 
 ---
 

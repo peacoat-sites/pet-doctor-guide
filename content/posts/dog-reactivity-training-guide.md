@@ -114,9 +114,9 @@ One more thing: board-and-train programs for reactivity deserve skepticism. Reac
 ## Sources
 
 - [PetMD Veterinary Resource Library](https://www.petmd.com/): Behavioral guidance on reactivity, desensitization, and counter-conditioning reviewed by licensed veterinarians.
-- Overall KL, "Manual of Clinical Behavioral Medicine for Dogs and Cats" (Mosby, 2013): Primary clinical reference for DS/CC protocols in fear-based reactivity.
+- [Overall KL (2013), Manual of Clinical Behavioral Medicine for Dogs and Cats](https://shop.elsevier.com/books/manual-of-clinical-behavioral-medicine-for-dogs-and-cats/overall/978-0-323-00890-7): Clinical behavioral medicine reference (Mosby/Elsevier, 2013).
 - AAHA Canine and Feline Behavior Management Guidelines (2015, updated guidance ongoing): [aaha.org](https://www.aaha.org/), covers tool selection, humane methods, and behavioral wellness standards.
-- Herron ME, Shofer FS, Reisner IR, "Survey of the use and outcome of confrontational and non-confrontational training methods in client-owned dogs showing undesired behaviors" (Applied Animal Behaviour Science, 2009): Found that aversive methods increased aggression and fear responses in a significant percentage of dogs studied.
+- [Herron et al. (2009), Applied Animal Behaviour Science: Survey of the use and outcome of confrontational and non-confrontational training methods in client-owned dogs showing undesired behaviors](https://doi.org/10.1016/j.applanim.2008.12.011): Survey of training methods and outcomes in dogs.
 - IAABC (International Association of Animal Behavior Consultants): [iaabc.org](https://iaabc.org/), credentialing body for CBCC-KA certified behavior consultants.
 
 ---

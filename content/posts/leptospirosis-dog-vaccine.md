@@ -89,8 +89,8 @@ If your dog has had a prior reaction to a vaccine (any vaccine), definitely disc
 
 - [American Veterinary Medical Association (AVMA)](https://www.avma.org/): Ongoing pharmacovigilance data and zoonotic disease resources, including leptospirosis guidelines for practitioners
 - [AAHA Canine Vaccination Guidelines (2022)](https://www.aaha.org/): Classification of leptospirosis as a non-core vaccine with lifestyle-based risk stratification recommendations
-- Sykes JE et al. (2011). *2010 ACVIM Small Animal Consensus Statement on Leptospirosis: Diagnosis, Epidemiology, Treatment, and Prevention.* Journal of Veterinary Internal Medicine. Referenced for serovar coverage and clinical management
-- Moore GE et al. (2005). *Adverse events diagnosed within three days of vaccine administration in dogs.* JAVMA. Foundational data on comparative vaccine reaction rates by product type
+- [Sykes et al. (2011), Journal of Veterinary Internal Medicine: 2010 ACVIM Small Animal Consensus Statement on Leptospirosis: Diagnosis, Epidemiology, Treatment, and Prevention](https://doi.org/10.1111/j.1939-1676.2010.0654.x): Consensus statement on leptospirosis
+- [Moore et al. (2005), JAVMA: Adverse events diagnosed within three days of vaccine administration in dogs](https://doi.org/10.2460/javma.2005.227.1102): Data on vaccine adverse events in dogs
 - CDC Leptospirosis Surveillance: [cdc.gov/leptospirosis](https://www.cdc.gov/leptospirosis/) for human and animal case tracking by region
 
 ---

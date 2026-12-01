@@ -104,9 +104,8 @@ These are real-world ranges, not guaranteed costs. Your geography and clinic pri
 
 - [AAHA Dermatology Guidelines](https://www.aaha.org/): The American Animal Hospital Association's standards for managing skin disease in companion animals, including allergy protocols.
 - [PetMD Veterinary Resource Library](https://www.petmd.com/): Clinically reviewed articles on canine dermatitis, mange diagnosis, and atopic dermatitis management.
-- Hensel P, Santoro D, Favrot C, et al. "Canine atopic dermatitis: detailed guidelines for diagnosis and allergen identification." BMC Veterinary Research, 2015: Foundational paper on diagnostic criteria for atopy that still shapes how dermatologists approach the workup.
-- Mueller RS, Olivry T, Prélaud P. "Critically appraised topic on adverse food reactions of companion animals." BMC Veterinary Research, 2016: Comprehensive review of food allergy prevalence, common allergens, and elimination diet methodology in dogs.
-- Gram D. "Diagnosis and treatment of canine demodicosis and sarcoptic mange." Veterinary Clinics of North America, 2019: A detailed breakdown of mite differentiation and treatment response timelines.
+- [Hensel et al. (2015), BMC Veterinary Research: Canine atopic dermatitis: detailed guidelines for diagnosis and allergen identification](https://doi.org/10.1186/s12917-015-0515-5): Guidelines for diagnosing canine atopic dermatitis and identifying allergens
+- [Mueller et al. (2016), BMC Veterinary Research: Critically appraised topic on adverse food reactions of companion animals (2): common food allergen sources in dogs and cats](https://doi.org/10.1186/s12917-016-0633-8): Review of common food allergen sources in dogs and cats.
 
 ---
 

@@ -104,8 +104,8 @@ For example, if a 7-year-old Golden Retriever presents with generalized hair los
 - [Companion Animal Parasite Council (CAPC)](https://capcvet.org/): Guidelines on ectoparasites including sarcoptic and demodectic mites, mite life cycle data.
 - [Merck Veterinary Manual](https://www.merckvetmanual.com/): Clinical criteria for localized vs. generalized demodicosis, treatment protocols, breed predispositions.
 - [PetMD Veterinary Resource Library](https://www.petmd.com/): Environmental survival data for *Sarcoptes scabiei*, owner-facing clinical guidance.
-- Mueller RS, Bensignor E, Ferrer L, et al. (2012): "Treatment of demodicosis in dogs: 2011 clinical practice guidelines." *Veterinary Dermatology*. Peer-reviewed protocol reference for modern demodicosis management.
-- Beugnet F, Halos L, et al. (2016): Efficacy of oral afoxolaner for the treatment of canine generalised demodicosis. *Parasites & Vectors*. Key early isoxazoline efficacy study.
+- [Mueller et al. (2012), Veterinary Dermatology: Treatment of demodicosis in dogs: 2011 clinical practice guidelines](https://doi.org/10.1111/j.1365-3164.2011.01026.x): Clinical practice guidelines for canine demodicosis treatment
+- [Beugnet et al. (2016), Parasite: Efficacy of oral afoxolaner for the treatment of canine generalised demodicosis](https://doi.org/10.1051/parasite/2016014): Study of oral afoxolaner efficacy against canine generalised demodicosis
 
 ---
 

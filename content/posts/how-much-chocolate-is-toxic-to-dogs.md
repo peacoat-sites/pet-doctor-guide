@@ -95,7 +95,7 @@ As of July 2026, the most reliable starting point for a quick initial estimate i
 - [Merck Veterinary Manual, Theobromine Toxicity](https://www.merckvetmanual.com/): Primary reference for theobromine mg/kg dose thresholds and expected clinical signs by dose level.
 - [ASPCA Animal Poison Control Center](https://www.aspca.org/pet-care/animal-poison-control): Clinical guidance resource for real-time toxicity assessment; 888-426-4435.
 - [American Veterinary Medical Association (AVMA)](https://www.avma.org/): Veterinary standards and guidance on toxic substance management in companion animals.
-- Stidworthy MF, et al. "Chocolate poisoning in dogs." *Veterinary Record* (1997): One of the earlier systematic reviews of clinical presentations and outcomes in confirmed chocolate ingestion cases.
+- [Stidworthy et al. (1997), Veterinary Record: Chocolate poisoning in dogs](https://pubmed.ncbi.nlm.nih.gov/9248028/): Paper on chocolate poisoning in dogs.
 - [Pet Poison Helpline](https://www.petpoisonhelpline.com/): Clinical toxicology service for veterinary professionals and pet owners; includes dose-specific risk assessment.
 
 ---
