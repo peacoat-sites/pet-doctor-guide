@@ -107,7 +107,7 @@ Doxycycline can cause nausea in some dogs. Give it with a small amount of food, 
 
 ---
 
-## Prevention: The Part I Feel Strongly About
+## Prevention: The Part That Matters Most
 
 Year-round tick prevention is essential for dogs living in or regularly visiting endemic areas (the Northeast, Mid-Atlantic, upper Midwest, and increasingly, Pacific coast ranges). Oral isoxazoline products like NexGard (afoxolaner) or Simparica Trio (sarolaner) consistently outperform topicals in real-world use because owners actually give them. No parting the fur, no keeping kids away from the dog for 24 hours, no worrying about rain.
 

@@ -60,7 +60,7 @@ Let's get specific, because vague warnings don't help you at 10pm on a Saturday.
 
 ---
 
-## Foods That Surprise People (Including Me)
+## Foods That Surprise People (Even Experienced Owners)
 
 Many borderline or commonly misunderstood foods show up in emergency cases.
 

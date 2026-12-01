@@ -49,7 +49,7 @@ The catch is that most over-the-counter dog chews are underdosed. A 60-pound dog
 
 Cosequin DS (Double Strength) is the product I recommend most consistently. It's been around for decades, the formulation is solid, and it's one of the few that actually matches label claims on independent testing. [You can find it on Amazon](https://www.amazon.com/s?k=Cosequin+DS+for+dogs&tag=contentportfo-20) (note: this site may earn a small commission on purchases). For a large dog, you'll often need the loading dose on the packaging for the first four to six weeks before you'll notice anything. Give it eight weeks before you call it a failure.
 
-## Omega-3 Fatty Acids: The One I'd Fight You Over
+## Omega-3 Fatty Acids: The One Worth Arguing Over
 
 If I could get every arthritic senior dog owner to add exactly one supplement, it would be omega-3 fatty acids from fish oil. Not flaxseed oil. Fish oil. Dogs don't efficiently convert ALA (the omega-3 in flaxseed) into the EPA and DHA their bodies actually use. You want EPA and DHA directly.
 

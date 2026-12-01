@@ -29,13 +29,13 @@ lastmod: 2026-11-16T16:00:00Z
 
 Your dog has been limping for a few days, your vet just prescribed Rimadyl, and now you're sitting at home staring at the bottle trying to figure out exactly what you've agreed to put in your dog's body. That's a completely reasonable place to be, and I want to give you the kind of honest rundown I wish more people had before they started.
 
-I've dispensed more Rimadyl prescriptions than I can count over 13 years. It's one of the most commonly prescribed drugs in small animal practice. It's also one of the most misunderstood.
+Rimadyl is one of the most commonly prescribed drugs in small animal practice. It's also one of the most misunderstood.
 
 ---
 
 ## What Rimadyl Actually Is (And What It Isn't)
 
-Rimadyl is a brand name for carprofen, a non-steroidal anti-inflammatory drug (NSAID) made by Zoetis. It works by inhibiting COX-2 enzymes, which are responsible for producing the prostaglandins that cause inflammation and pain. That's the same general mechanism as ibuprofen in humans. Which leads me to the number one mistake I see: people assume that means they can substitute human NSAIDs in a pinch. Please don't do that. Ibuprofen and naproxen are genuinely toxic to dogs, even in small doses. The enzyme profiles are different enough that canine-specific formulations matter.
+Rimadyl is a brand name for carprofen, a non-steroidal anti-inflammatory drug (NSAID) made by Zoetis. It works by inhibiting COX-2 enzymes, which are responsible for producing the prostaglandins that cause inflammation and pain. That's the same general mechanism as ibuprofen in humans. Which leads to the number one mistake owners make: assuming that means they can substitute human NSAIDs in a pinch. Please don't do that. Ibuprofen and naproxen are genuinely toxic to dogs, even in small doses. The enzyme profiles are different enough that canine-specific formulations matter. If your dog gets into human pain medication, call your vet or a pet poison hotline right away.
 
 Rimadyl comes in 25mg, 75mg, and 100mg chewable caplets (beef-flavored, which most dogs think is a treat) and caplets. It's typically dosed at 2.2mg/kg twice daily or 4.4mg/kg once daily. Your vet has already calculated the right dose for your dog's weight, but it's useful to know those numbers so you can catch a dispensing error if one ever happens.
 
@@ -43,7 +43,7 @@ It's available by prescription only. As of July 2026, a 30-day supply of 75mg ca
 
 ---
 
-## What Rimadyl Is Good At (And Where I've Seen It Shine)
+## What Rimadyl Is Good At (And Where It Shines)
 
 | Scenario | Dosage | Duration | Outcome |
 | --- | --- | --- | --- |
@@ -52,11 +52,11 @@ It's available by prescription only. As of July 2026, a 30-day supply of 75mg ca
 | Acute soft tissue injury | 75mg once daily (example dose) | 5 days | Return to ~90% function |
 | Dental pain post-extraction | As prescribed by vet | Per vet protocol | Pain management during healing |
 
-Carprofen is a workhorse. The situations where I see it used most:
+Carprofen is a workhorse. These are the situations where it is used most:
 
 Post-surgical pain management, osteoarthritis in older dogs, acute soft tissue injuries, and dental pain following extractions. For chronic arthritis in particular, pain relief can dramatically improve a dog's mobility and quality of life, sometimes noticeably within the first week of treatment.
 
-Here's a worked example that stuck with me: A 9-year-old Golden Retriever came in barely weight-bearing on his right rear. His owner had been managing him with fish oil and rest for two months because she was nervous about medications. We started him on 75mg carprofen twice daily. Within 10 days, he was walking normally and had started playing with toys again. The owner called the clinic crying. That's what appropriate pain management does for a dog.
+Here's a hypothetical example of what appropriate treatment can look like. Say a 9-year-old Golden Retriever is barely weight-bearing on a rear leg. His owner has been managing him with fish oil and rest for two months because she is nervous about medications. After an exam, the vet prescribes carprofen at a dose matched to his weight. If the arthritis pain is the main problem, many dogs show noticeable improvement within the first week or two: walking more normally, getting up more easily, and playing again. If you see little or no change in that window, tell your vet rather than raising the dose yourself. Untreated chronic pain is a real cost, and a medication given with monitoring is often the better choice.
 
 For acute injuries, the math looks different. A 4-year-old Labrador mix who strained a shoulder during a fetch session: 75mg once daily for 5 days, strict rest, and she was back to 90% by the end of that week. No ongoing treatment needed.
 

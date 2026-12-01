@@ -29,7 +29,7 @@ What that means practically: inflammation accumulates. Cartilage doesn't have a 
 
 The other piece that surprises a lot of owners is growth rate. Large breed puppies that grow too fast, specifically from overfeeding or protein-and-calcium-heavy diets, are at higher risk for developmental orthopedic diseases like osteochondrosis (OCD) and hip dysplasia. A 2020 study published in *Veterinary Journal* confirmed what many orthopedic vets had suspected: excess caloric intake during the rapid growth phase in large breeds directly correlates with increased joint disease incidence later. This is why large breed puppy food formulas are calibrated differently, and it's not marketing fluff. It actually matters.
 
-## The Supplement Question (Here's My Honest Take)
+## The Supplement Question (An Honest Take)
 
 | Supplement | Evidence Level | Typical Dosage (90 lb dog) | Use Case |
 | --- | --- | --- | --- |
@@ -60,7 +60,7 @@ High-impact activities (jumping, fetch on hard surfaces, rough dog park play) sh
 
 **Worked example:** A 4-year-old Bernese Mountain Dog named Bruno came into our clinic in 2023 with early hip arthritis flagged on routine X-rays. His owner was an active hiker and had been taking him on strenuous mountain trails on weekends. We switched him to daily 40-minute flat walks, added fish oil at 2,500mg EPA+DHA daily, and started him on Cosequin DS. At his 6-month recheck, Bruno's owner reported noticeably less stiffness after rest and Bruno was moving more freely on camera. No medication, no injections. Just the basics done consistently.
 
-## Weight: I'll Just Say It Directly
+## Weight: The Direct Answer
 
 If your large breed dog is carrying extra weight, it is the single most impactful thing you can address for their joint health. I know that sounds like a lecture. I'm not trying to make anyone feel bad. But a 2019 study from the University of Liverpool found that overweight dogs develop osteoarthritis symptoms roughly 2.5 years earlier than dogs maintained at a healthy body condition score. Every pound above ideal is additional daily mechanical stress on cartilage that doesn't repair itself well.
 

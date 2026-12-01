@@ -51,7 +51,7 @@ The label trick: the guaranteed analysis lists percentages "as fed," which inclu
 
 Named animal proteins should be the first ingredient or two. Chicken, beef, salmon, turkey meal, all fine. "Poultry by-product meal" isn't necessarily bad (it contains organs, which are nutrient dense), but if it's paired with corn or wheat as the second and third ingredients, you're looking at a formula leaning hard on grain protein to inflate that number. Grain protein doesn't have the same amino acid profile as animal protein, and your dog's body knows the difference.
 
-## The Foods I'd Actually Recommend
+## The Foods Actually Worth Recommending
 
 I want to be upfront: the research on whether any single brand outperforms others for canine weight loss is mixed. What I'm recommending here is based on formulation quality, ingredient sourcing, and what I've actually seen work clinically over thirteen years.
 

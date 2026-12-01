@@ -64,7 +64,7 @@ A lot of people switch to a rotary nail grinder like the Dremel 7300-PT after a 
 
 If you go the grinder route, the same desensitization steps apply. You need to introduce the sound and vibration gradually before you ever touch it to a nail. Start with the grinder running on the floor near the dog, reward heavily, work up to touching it to the back of your hand so the dog can see it, then to a nail briefly. Rushing this step is how you trade one fear for a different one.
 
-My actual preference for most dogs: sharp, high-quality clippers and a slow approach beat any tool used carelessly. Dull clippers crush and pinch the nail before they cut it, which is uncomfortable even when you don't hit the quick. If you're using clippers, use ones that are actually sharp. The Millers Forge Professional Nail Clip (around $15) holds an edge well and is what I've recommended for years.
+For most dogs, sharp, high-quality clippers and a slow approach beat any tool used carelessly. Dull clippers crush and pinch the nail before they cut it, which is uncomfortable even when you don't hit the quick. If you're using clippers, use ones that are actually sharp, and replace or sharpen them once you notice the nail splitting or flattening instead of cutting cleanly. The Millers Forge Professional Nail Clip (around $15) is a good option for holding an edge.
 
 ## When to Ask for Help
 

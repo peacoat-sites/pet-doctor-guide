@@ -23,7 +23,7 @@ faqs:
     a: "The consequences are far more serious for an unvaccinated dog. Depending on the state, an unvaccinated dog involved in a bite may face a long strict quarantine or, in the worst case, euthanasia for testing, whereas a currently vaccinated dog typically faces a short observation period at home. Keeping the vaccine current is the single best legal and medical protection."
 ---
 
-Rabies is almost always fatal once symptoms appear, in animals and in people, which is why it is one of the very few medical treatments that governments make mandatory by law rather than leaving to an owner's judgment. As a veterinarian I get asked constantly whether the annual reminder card is really the law or just the clinic's preference, and the honest answer is that it depends entirely on your state, and often on your county on top of that.
+Rabies is almost always fatal once symptoms appear, in animals and in people, which is why it is one of the very few medical treatments that governments make mandatory by law rather than leaving to an owner's judgment. Dog owners often wonder whether the annual reminder card is really the law or just the clinic's preference, and the honest answer is that it depends entirely on your state, and often on your county on top of that. To find out which applies to you, check your state's rule, then ask your county animal-control office or your veterinarian what is required at your address.
 
 This table lays out, for every state plus DC, whether rabies vaccination is required statewide, the longest booster interval the state recognizes, and whether a medical exemption exists. Use it to know what the law actually requires, then confirm the local specifics with your own veterinarian.
 

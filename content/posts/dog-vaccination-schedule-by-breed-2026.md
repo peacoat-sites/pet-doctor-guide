@@ -24,7 +24,7 @@ categories: ["Preventive Care"]
 keywords: ["dog vaccination schedule", "puppy shots", "vaccine boosters", "breed-specific vaccine risk", "senior dog vaccines"]
 featured_depth: true
 ---
- For example, an 8-year-old Dachshund brought in for annual vaccines could have a severe reaction three days later, with fever, lethargy, and barely eating for a week. The vet said it was probably just a coincidence, but later I learned Dachshunds have a 49.4-per-10,000 adverse event rate. That dog didn't need annual boosters anyway. That reaction was preventable.
+ Consider a hypothetical case: an 8-year-old Dachshund goes in for annual vaccines and three days later develops a fever, lethargy, and barely eats for a week. A vet might call that a coincidence, but Dachshunds have a 49.4-per-10,000 adverse event rate, so timing like this deserves to be taken seriously and reported. A healthy adult dog like this one doesn't need annual boosters anyway, so the reaction was likely avoidable. If your dog is a Dachshund or another small breed, ask your vet whether a shot is actually due before agreeing to it.
 
 Vaccination guidelines have evolved significantly in recent years. The 2022 AAHA update threw out annual boosters for good reason: studies consistently show core vaccine immunity lasts at least 3 years after the initial puppy series plus one booster. Yet plenty of clinics still recommend yearly shots out of habit, not science.
 

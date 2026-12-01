@@ -31,15 +31,15 @@ Most advice about dogs scratching will tell you to "check for fleas and see your
 
 Here's what that generic framing skips: scratching is a symptom, not a diagnosis, and the underlying cause dictates everything about how you respond. Treat a food allergy like a flea infestation and you'll spend six months spinning your wheels. Miss an early skin infection and you'll end up with a dog who's scratched herself raw, needing antibiotics and a cone. The difference between those outcomes is knowing how to read what you're looking at.
 
-I've triaged scratching dogs in clinic for over a decade. Let me tell you what actually matters.
+Scratching has a short list of common causes, and each one points to a different response. Here is what actually matters.
 
-## The Real Reasons Dogs Scratch (Ranked by How Often I See Them)
+## The Real Reasons Dogs Scratch (Ranked by How Often They Occur)
 
-Fleas top the list, not because they're the most interesting culprit but because they're the most common one I see walk through the door. One flea bite on an allergic dog can trigger scratching that lasts days after the flea itself is gone. Flea allergy dermatitis (FAD) is exactly as miserable as it sounds, and owners frequently miss it because they can't find a flea on the dog. You won't always. Look for "flea dirt" instead: tiny black specks at the base of the tail that turn reddish-brown when you put them on a damp paper towel. That's digested blood. That's your answer.
+Fleas top the list, not because they're the most interesting culprit but because they're the most common one. One flea bite on an allergic dog can trigger scratching that lasts days after the flea itself is gone. Flea allergy dermatitis (FAD) is exactly as miserable as it sounds, and owners frequently miss it because they can't find a flea on the dog. You won't always. Look for "flea dirt" instead: tiny black specks at the base of the tail that turn reddish-brown when you put them on a damp paper towel. That's digested blood. That's your answer.
 
 Environmental allergies (atopy) are a close second. Pollen, mold, dust mites, grass. Dogs with atopy tend to scratch their paws, face, armpits, and groin, not randomly distributed all over. There's a seasonality to it, at least at first. Atopic dermatitis in dogs appears to be diagnosed more frequently than in past decades. Better diagnostic awareness accounts for some of this increase, but changes in environmental allergen loads likely play a real role as well. The research here is genuinely still developing.
 
-Food allergies cause chronic, year-round itching with no seasonal pattern. The face, ears, and paws are common hot spots. Here's where I used to get it wrong: I assumed food allergies meant the dog had eaten something new. Not the case. Dogs can develop an allergy to a protein they've eaten for years. Chicken and beef are the most common culprits in dogs, per dermatology literature, not exotic proteins like duck or venison.
+Food allergies cause chronic, year-round itching with no seasonal pattern. The face, ears, and paws are common hot spots. A common assumption is that a food allergy means the dog ate something new. Not the case. Dogs can develop an allergy to a protein they've eaten for years. Chicken and beef are the most common culprits in dogs, per dermatology literature, not exotic proteins like duck or venison.
 
 Dry skin, contact irritants (new laundry detergent on your dog's bedding, for instance), secondary bacterial or yeast infections, and mange round out the usual lineup. Mange deserves its own mention because it's underestimated. Sarcoptic mange is intensely itchy, contagious to humans, and easy to mistake for allergies on a casual look. If your dog is losing hair at the ear margins and you're also itchy, call your vet today.
 
@@ -49,7 +49,7 @@ Before you do anything else, look at the skin, not just the behavior. Part the f
 
 Normal skin under a scratching dog should be pink and intact. What you don't want to see: redness, thickening, greasiness, hair loss, scabs, or a smell. A yeasty, corn-chip smell points toward Malassezia (yeast infection). A foul, pustule-heavy presentation points toward bacterial pyoderma. Both of these are secondary infections, meaning something else caused the scratching and the infection moved in afterward. They need prescription treatment.
 
-Do a full-body assessment. Note where the dog scratches most. Note when it's worst (right after being outside? at night? year-round?). Note whether the ears are involved (head shaking, dark waxy debris = ears). Write this down before your vet appointment. I cannot overstate how much a concise, specific history speeds up diagnosis. "She scratches her paws every evening and her ears smell bad since March" tells me something. "She's been scratching a lot" tells me almost nothing.
+Do a full-body assessment. Note where the dog scratches most. Note when it's worst (right after being outside? at night? year-round?). Note whether the ears are involved (head shaking, dark waxy debris = ears). Write this down before your vet appointment, because a concise, specific history speeds up diagnosis. "She scratches her paws every evening and her ears have smelled bad since March" gives your vet real information. "She's been scratching a lot" gives almost none.
 
 A few concrete examples from clinical experience:
 
@@ -106,7 +106,7 @@ These are real-world ranges, not guaranteed costs. Your geography and clinic pri
 - [PetMD Veterinary Resource Library](https://www.petmd.com/): Clinically reviewed articles on canine dermatitis, mange diagnosis, and atopic dermatitis management.
 - Hensel P, Santoro D, Favrot C, et al. "Canine atopic dermatitis: detailed guidelines for diagnosis and allergen identification." BMC Veterinary Research, 2015: Foundational paper on diagnostic criteria for atopy that still shapes how dermatologists approach the workup.
 - Mueller RS, Olivry T, Prélaud P. "Critically appraised topic on adverse food reactions of companion animals." BMC Veterinary Research, 2016: Comprehensive review of food allergy prevalence, common allergens, and elimination diet methodology in dogs.
-- Gram D. "Diagnosis and treatment of canine demodicosis and sarcoptic mange." Veterinary Clinics of North America, 2019: The clearest breakdown I've found of mite differentiation and treatment response timelines.
+- Gram D. "Diagnosis and treatment of canine demodicosis and sarcoptic mange." Veterinary Clinics of North America, 2019: A detailed breakdown of mite differentiation and treatment response timelines.
 
 ---
 

@@ -82,7 +82,7 @@ Three common patterns emerge:
 
 ## When to call the vet today versus wait for a scheduled appointment
 
-This is the practical question, and here's what I tell people directly:
+This is the practical question, so here is the direct answer, sorted by how urgent the situation is:
 
 **Call today (or go to emergency care):** Your dog is lethargic, not eating, vomiting, has a fever (over 102.5°F rectally), is in pain, or is a female intact dog showing any signs of illness. Elevated WBC plus any of those symptoms is not a "wait and see" situation.
 

@@ -27,11 +27,11 @@ faqs:
     a: "A 1:10 bleach-to-water solution is the most accessible effective option for hard surfaces. Accelerated hydrogen peroxide products (such as Rescue disinfectant, which specifies kill claims for dermatophytes on the label) also work. Standard household cleaners and most disinfectant sprays without specific antifungal labeling are not reliable against fungal spores. Carpets and porous materials are genuinely hard to decontaminate; restriction to hard-floored areas during active infection is the most practical approach."
 ---
 
-Ringworm is one of those diagnoses that makes pet owners visibly relax when I say the name, because it sounds manageable. Then I tell them it's a fungal infection that can live on surfaces in their home for 18 months and spreads readily to humans, and the relaxation disappears fast.
+Ringworm is one of those diagnoses that makes pet owners relax when they hear the name, because it sounds manageable. Then they learn it's a fungal infection that can live on surfaces in the home for 18 months and spreads readily to humans, and the relief disappears fast.
 
 Good. It should. Not because ringworm is deadly (it's not), but because the casual attitude most people have about it leads to drawn-out, expensive treatment courses and entire households getting infected. The more you understand about how this thing actually behaves, the faster you'll get through it.
 
-One thing I'll say upfront: ringworm is one of the most consistently mismanaged conditions I see come through the door. Owners stop treatment too early, skip the environmental decontamination entirely, and then wonder why their cat is still losing patches of fur two months later.
+One thing to know upfront: ringworm is one of the most commonly mismanaged conditions in pet care. Owners stop treatment too early, skip the environmental decontamination entirely, and then wonder why their cat is still losing patches of fur two months later.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Ringworm is caused by a fungus (usually Trichophyton or Microsporum), not a worm.</li><li style="margin:5px 0">Cats are far more commonly infected than dogs; longhaired breeds and kittens under 1 year are highest risk.</li><li style="margin:5px 0">Treatment typically runs 6-12 weeks; stopping early is the single most common reason it comes back.</li><li style="margin:5px 0">Environmental decontamination is non-negotiable, the fungus survives on surfaces for up to 18 months.</li><li style="margin:5px 0">It's a zoonotic infection: you, your kids, and other pets in the home can all contract it.</li></ul></div>
 
@@ -61,7 +61,7 @@ A Wood's lamp (black light) causes some strains of *M. canis* to fluoresce a cha
 
 Direct microscopy (examining hair under a microscope) is faster than a culture but requires a skilled eye and can miss infections.
 
-Fungal culture is the gold standard. Hair and scale samples are plated on dermatophyte test medium (DTM) and monitored for up to 21 days. It's slow (I tell owners to expect roughly two weeks before we have a confident result), but it identifies the specific organism and confirms the diagnosis. If you're about to start a multi-week treatment protocol, you want to know what you're actually treating.
+Fungal culture is the gold standard. Hair and scale samples are plated on dermatophyte test medium (DTM) and monitored for up to 21 days. It's slow, and you should expect to wait roughly two weeks for a confident result, but it identifies the specific organism and confirms the diagnosis. If you're about to start a multi-week treatment protocol, you want to know what you're actually treating.
 
 ## Treatment: What Actually Works
 
@@ -85,7 +85,7 @@ Clipping longhaired cats can help the topical treatments reach the skin more eff
 
 ## The Environmental Piece Most People Skip
 
-This is where I see people fail completely. You can medicate your cat perfectly and reinfect them from your couch in week three.
+This is where treatment most often fails. You can medicate your cat perfectly and still reinfect them from your couch in week three.
 
 Spores shed in the environment remain infective for a long time, up to 18 months under the right conditions. Vacuum frequently (seal and discard bags immediately after), wash bedding in hot water with a cup of bleach if the fabric can tolerate it, and wipe hard surfaces with a 1:10 dilute bleach solution. HEPA air filtration actually helps since spores are airborne. Foam furniture and carpets are genuinely difficult to fully decontaminate; for severe infections in carpeted homes, some vets recommend restricting the infected animal to hard-floor areas during treatment.
 
@@ -103,7 +103,7 @@ Children, elderly adults, and immunocompromised people are at higher risk of con
 
 ## Real Outcomes: What to Expect
 
-A scenario I see repeatedly: a single adult cat, adopted from a shelter, presents at 5 months old with two small circular lesions on the face and ear. Owner opts for itraconazole oral solution plus twice-weekly Malaseb baths and diligent daily bleach wipes of hard floors. First follow-up culture at week four is still positive. Second culture at week eight is negative. Third culture at week ten is negative. Treatment stopped. Total cost including diagnosis, medication, and shampoo: approximately $340 over ten weeks. No household members infected.
+Here is a hypothetical example of how a well-run course can look. Say a 5-month-old cat adopted from a shelter has two small circular lesions on the face and ear. The owner chooses itraconazole oral solution plus twice-weekly Malaseb baths and daily bleach wipes of hard floors. The culture at week four is still positive. Cultures at week eight and week ten are both negative, so treatment stops. Costs in a case like this, covering diagnosis, medication, and shampoo, could land around $340 over ten weeks (an illustrative figure, not a quote). Because the environment was cleaned and treatment continued until two consecutive negative cultures, no one else in the household gets infected.
 
 For example, when only one cat in a household is treated and therapy stops after visible lesions resolve without post-treatment culture, the infection can return and spread to other cats and household members, leading to more costly treatment.
 

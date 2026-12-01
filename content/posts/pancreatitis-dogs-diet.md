@@ -20,7 +20,7 @@ faqs:
   - q: "Is grain-free food safe for dogs with pancreatitis?"
     a: "Grain status isn't the relevant variable here. Fat content is. A grain-free food can be perfectly appropriate if it's genuinely low in fat, or completely wrong if it's high in fat. There's also an ongoing investigation by the FDA into a potential link between grain-free diets and dilated cardiomyopathy in dogs, so for most pancreatitis dogs, a prescription GI diet without that added complexity is the cleaner choice."
   - q: "How do I know if my dog is having a pancreatitis flare?"
-    a: "The classic signs are vomiting, abdominal pain (often a 'prayer position' where the dog stretches front legs out with rear elevated), lethargy, and loss of appetite. Some dogs run a fever. A hunched posture when walking is something I've seen frequently that owners miss. If your dog shows two or more of these signs, call your vet the same day. Don't wait."
+    a: "The classic signs are vomiting, abdominal pain (often a 'prayer position' where the dog stretches front legs out with rear elevated), lethargy, and loss of appetite. Some dogs run a fever. A hunched posture when walking is another sign that owners often miss, so watch how your dog moves as well as how it eats. If your dog shows two or more of these signs, call your vet the same day. Don't wait."
   - q: "Are sweet potatoes and pumpkin okay for pancreatitis dogs?"
     a: "Plain canned pumpkin (not pie filling) is a low-fat, high-fiber option that many GI vets recommend in small amounts for digestive support. Sweet potato is generally fine too, given in moderation, baked plain. Neither is high in fat. Just don't add butter, oil, or any seasoning."
   - q: "Should I give my dog probiotics if they have pancreatitis?"

@@ -77,7 +77,7 @@ Surgery (removing the thyroid gland) works and can be curative, but it's become 
 
 If you're in an area without I-131 access and your cat's struggling with medication, surgery deserves discussion. It's not a bad option. Just the most resource-intensive one.
 
-## The Diet Option (And Why I Have Opinions About It)
+## The Diet Option (And Why It Invites Strong Opinions)
 
 Hill's Prescription Diet y/d is an iodine-restricted food that controls hyperthyroidism by limiting the raw material the thyroid needs to make T4. It actually works, and for cats who won't tolerate medication, it's a reasonable tool. My honest take though: it only works if it's the exclusive diet. Every bite has to be this formula. No treats, no sneaking the other cat's food, no licking your tuna sandwich. The compliance bar is high enough that it's unrealistic for most multi-cat households or cats with strong food preferences.
 

@@ -66,7 +66,7 @@ Rather than the liability-safe "always call your vet immediately" answer that is
 
 The gum color check is one vets recommend every owner learn. Press your finger against your dog's upper gum, lift it for one second, release. The color should return from white to pink within 2 seconds. If it's slow, or if the gums look pale, white, blue, or brick-red rather than bubblegum pink, something is wrong with circulation or oxygenation and that's an emergency.
 
-## What I'd actually do at home first
+## What to actually do at home first
 
 Before you spiral, run through these.
 
