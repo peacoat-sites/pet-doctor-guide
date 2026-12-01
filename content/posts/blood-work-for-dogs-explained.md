@@ -2,7 +2,7 @@
 title: "Why Your Vet Wants Blood Work For Your Dog"
 date: 2026-05-20T23:06:45.296745+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn what blood work for dogs reveals about their health, why vets recommend it, and how to understand your dog's test results with confidence."
 image: "/img/heroes/4040561.jpg"
 categories: ["Diagnostics"]

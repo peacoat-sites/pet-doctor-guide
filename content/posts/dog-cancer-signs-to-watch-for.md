@@ -3,7 +3,7 @@ title: "50% of Dogs Get Cancer: Signs to Watch For"
 date: 2026-08-16T17:37:32.355644+00:00
 googlebot_noindex: true
 lastmod: 2026-11-16T16:00:00Z
-draft: false
+draft: true
 description: "Learn the warning signs of dog cancer and what pet owners need to know about detection, treatment costs, and when to see a vet."
 image: "/img/heroes/6816858.jpg"
 categories: ["Common Conditions"]

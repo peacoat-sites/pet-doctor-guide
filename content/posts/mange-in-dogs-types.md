@@ -95,7 +95,7 @@ The isoxazoline class of drugs (fluralaner, sarolaner, afoxolaner) has genuinely
 
 For example, if a 4-month-old Bulldog presents with two small bald patches around the left eye, a vet might diagnose localized demodicosis via skin scraping and recommend monitoring plus benzoyl peroxide shampoo to open follicles, with lesions potentially resolving within 8 weeks without any systemic treatment.
 
-[Rescue dog](/what-to-check-before-adopting-a-rescue-dog-health/), adult, unknown history, intense scratching at ears and elbows for 3 weeks. → Vet suspects sarcoptic mange (negative scraping, positive pedal-pinna reflex). Empirical treatment with two doses of Bravecto 4 weeks apart, plus treatment of the one cat in the household. → Itching 80% improved within 2 weeks, fully resolved by week 6. Owner developed mild arm rash that cleared after 10 days without treatment.
+Rescue dog, adult, unknown history, intense scratching at ears and elbows for 3 weeks. → Vet suspects sarcoptic mange (negative scraping, positive pedal-pinna reflex). Empirical treatment with two doses of Bravecto 4 weeks apart, plus treatment of the one cat in the household. → Itching 80% improved within 2 weeks, fully resolved by week 6. Owner developed mild arm rash that cleared after 10 days without treatment.
 
 For example, if a 7-year-old Golden Retriever presents with generalized hair loss, low energy, and a positive Demodex scraping, a vet might initiate isoxazoline treatment while also running a thyroid panel, potentially confirming hypothyroidism and resolving the mange over 12 weeks with combined Simparica and levothyroxine, with long-term management of the thyroid disease becoming the ongoing priority.
 

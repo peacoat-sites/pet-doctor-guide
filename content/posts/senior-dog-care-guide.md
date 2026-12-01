@@ -2,7 +2,7 @@
 title: "Keep Your Senior Dog Healthy: Essential Care Tips"
 date: 2026-05-28T14:10:34.715292+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Senior dog care guide: Learn essential tips for nutrition, exercise, health monitoring, and comfort to keep your aging dog happy and healthy in their golden yea"
 image: "/img/heroes/5008567.jpg"
 categories: ["Senior Pets"]

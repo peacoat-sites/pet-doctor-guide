@@ -2,7 +2,7 @@
 title: "What Your Cat's Annual Vet Visit Will Include"
 date: 2026-05-20T18:54:03.393837+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn what happens during your cat's annual vet visit, from physical exams and vaccinations to bloodwork and parasite prevention, so you can feel fully prepared"
 image: "/img/heroes/6130974.jpg"
 categories: ["Preventive Care"]

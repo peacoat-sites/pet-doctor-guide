@@ -2,7 +2,7 @@
 title: "Healing a Torn ACL in Dogs: Treatment Options Explained"
 date: 2026-06-16T20:23:05.742512+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn about torn ACL in dogs treatment options including surgery and conservative care to help your dog recover and regain mobility."
 image: "/img/heroes/19202649.jpg"
 categories: ["Orthopedic"]

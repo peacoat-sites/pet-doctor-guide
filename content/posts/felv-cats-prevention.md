@@ -2,7 +2,7 @@
 title: "How to Protect Cats From FeLV Infection"
 date: 2026-06-19T19:14:35.558708+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn how to protect your cats from feline leukemia virus with vaccines, testing, and safe housing practices to keep your feline companions healthy."
 image: "/img/heroes/6816869.jpg"
 categories: ["Infectious Disease"]

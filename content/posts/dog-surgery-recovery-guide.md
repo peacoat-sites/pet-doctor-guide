@@ -2,7 +2,7 @@
 title: "Help Your Dog Heal: Post-Surgery Recovery Steps"
 date: 2026-05-27T06:37:35.240560+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Help your dog heal faster with our complete surgery recovery guide. Learn post-op care tips, pain management, and when to call your vet for peace of mind."
 image: "/img/heroes/14336463.jpg"
 categories: ["Surgery"]

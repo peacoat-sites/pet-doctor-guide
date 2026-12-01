@@ -2,7 +2,7 @@
 title: "Indoor Cat Deworming: How Often and on What Schedule"
 date: 2026-06-05T19:14:29.845419+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Find out how often you should deworm your indoor cat, which worms to watch for, signs of infection, and the best treatment options to keep your cat healthy."
 image: "/img/heroes/32464783.jpg"
 categories: ["Preventive Care"]

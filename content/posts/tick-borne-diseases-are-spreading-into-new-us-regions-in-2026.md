@@ -2,7 +2,7 @@
 title: "Tick-Borne Diseases Are Spreading Into New U.S. Regions in 2026"
 date: 2026-07-07T19:19:30.381165+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Tick-borne diseases are expanding across new U.S. regions in 2026. Learn which areas are affected, what symptoms to watch for, and how to stay protected."
 image: "/img/heroes/30226410.jpg"
 categories: ["trending"]

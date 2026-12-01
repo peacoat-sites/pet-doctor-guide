@@ -2,7 +2,7 @@
 title: "Does Gabapentin Really Work For Your Dog's Pain?"
 date: 2026-06-29T19:19:50.424216+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn how gabapentin helps dogs manage pain, anxiety, and seizures. Discover proper dosing, side effects, and what to expect from this medication."
 image: "/img/heroes/6235124.jpg"
 categories: ["Medications"]

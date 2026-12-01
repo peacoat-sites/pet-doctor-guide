@@ -2,7 +2,7 @@
 title: "Dog Anxiety Treatment Options That Work"
 date: 2026-05-29T11:36:42.863528+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Dog anxiety can be managed through training, medication, supplements, and behavioral therapy. Learn effective treatment options to help your anxious pet feel ca"
 image: "/img/heroes/16664940.jpg"
 categories: ["Behavior"]

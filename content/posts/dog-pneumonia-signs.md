@@ -27,7 +27,7 @@ faqs:
 
 Pneumonia in dogs can turn life-threatening within 48 hours. If your dog is breathing with visible effort, has a fever over 104°F, or seems weak and won't eat, don't wait for a Monday appointment. Get to a vet or emergency clinic now. For dogs who are coughing but eating normally and acting fairly alert, you have a bit more time, though still measured in hours, not days.
 
-That said, recognizing pneumonia early is genuinely hard. The early signs overlap with simple kennel cough, allergies, and even [heart disease](/a-cheaper-generic-for-dogs-with-heart-disease-is-now-available/). Here's how to tell the difference, what to watch at home, and exactly when to escalate.
+That said, recognizing pneumonia early is genuinely hard. The early signs overlap with simple kennel cough, allergies, and even heart disease. Here's how to tell the difference, what to watch at home, and exactly when to escalate.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Breathing effort (not just coughing) is the most reliable emergency sign in dogs with pneumonia.</li><li style="margin:5px 0">Fever above 104°F with respiratory symptoms = same-day vet visit, no exceptions.</li><li style="margin:5px 0">Aspiration pneumonia (from vomiting or anesthesia) can develop within hours; don't wait to see if it clears.</li><li style="margin:5px 0">Puppies, seniors, and immunocompromised dogs get critically ill faster than healthy adults.</li><li style="margin:5px 0">Antibiotics must be prescribed by a vet; there's nothing safe or effective to give at home.</li></ul></div>
 
@@ -87,7 +87,7 @@ A humidifier in the room can help loosen secretions (cool mist, not hot steam ne
 
 If your dog is on antibiotics and you're giving them pills wrapped in food, make sure they're eating them completely. Partial dosing is worse than no dosing in terms of bacterial resistance development.
 
-If your dog's condition worsens at any point, including at 2 a.m., call an [emergency vet](/when-to-take-your-dog-to-the-emergency-vet/). ASPCA Poison Control won't help here, but many emergency clinics have triage nurses who can tell you over the phone whether to come in immediately.
+If your dog's condition worsens at any point, including at 2 a.m., call an emergency vet. ASPCA Poison Control won't help here, but many emergency clinics have triage nurses who can tell you over the phone whether to come in immediately.
 
 For dogs recovering from pneumonia at home, keeping a [pet first aid kit](https://www.amazon.com/s?k=pet+first+aid+kit&tag=contentportfo-20) on hand means you're ready to monitor and document symptoms accurately. (This site may earn a commission from qualifying purchases.)
 

@@ -2,7 +2,7 @@
 title: "Signs of Hip Dysplasia in Large Breed Puppies"
 date: 2026-06-17T19:34:42.819916+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn the early signs of hip dysplasia in large breed puppies so you can get your dog the help they need before joint damage worsens."
 image: "/img/heroes/37197497.jpg"
 categories: ["Orthopedic"]

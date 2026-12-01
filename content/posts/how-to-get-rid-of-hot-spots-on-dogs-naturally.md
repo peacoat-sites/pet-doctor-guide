@@ -2,7 +2,7 @@
 title: "Natural Relief For Hot Spots On Dogs"
 date: 2026-06-06T18:44:06.967306+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Help your dog find relief with natural hot spot remedies. Learn gentle, effective treatments using ingredients from home to soothe irritated skin and promote he"
 image: "/img/heroes/30160750.jpg"
 categories: ["Skin Conditions"]

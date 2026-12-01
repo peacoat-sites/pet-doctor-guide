@@ -2,7 +2,7 @@
 title: "Raw Pet Food Recalls Are Piling Up: What Owners Need to Know"
 date: 2026-06-26T19:08:11.639131+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Raw pet food recalls are increasing due to bacterial contamination risks. Learn what recalls mean for your pet, how to check affected products, and steps to kee"
 image: "/img/heroes/7980680.jpg"
 categories: ["trending"]

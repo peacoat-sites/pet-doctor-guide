@@ -2,7 +2,7 @@
 title: "Dog ACL Surgery: Recovery Timeline And True Costs"
 date: 2026-06-10T19:46:48.196414+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn about dog ACL surgery recovery time, typical costs, and what to expect during rehabilitation to help your pet heal faster and get back on their feet."
 image: "/img/heroes/30810890.jpg"
 categories: ["Surgery"]

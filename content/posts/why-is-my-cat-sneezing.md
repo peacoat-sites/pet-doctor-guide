@@ -33,7 +33,7 @@ Here's how to tell the difference.
 
 ## The Most Likely Culprit: Upper Respiratory Infections
 
-Feline URIs account for the overwhelming majority of cat sneezing, especially in cats who've spent any time around other cats, shelters, catteries, multi-cat households. The two biggest offenders are feline herpesvirus type 1 (FHV-1) and feline calicivirus (FCV). Between them, they cause the vast majority of feline [upper respiratory](/cat-upper-respiratory-infection/) disease.
+Feline URIs account for the overwhelming majority of cat sneezing, especially in cats who've spent any time around other cats, shelters, catteries, multi-cat households. The two biggest offenders are feline herpesvirus type 1 (FHV-1) and feline calicivirus (FCV). Between them, they cause the vast majority of feline upper respiratory disease.
 
 FHV-1 is particularly stubborn. Once a cat is infected, the virus stays dormant in nerve tissue for life. Stress, illness, or steroid use can reactivate it, which is why some cats sneeze for a week every time the household routine changes. This isn't a failure of treatment, it's just how the virus works. The [American Veterinary Medical Association (AVMA)](https://www.avma.org/) recognizes FHV-1 as one of the core pathogens covered by routine feline vaccination, and while the vaccine doesn't prevent infection entirely, it typically reduces the severity of signs.
 
@@ -51,7 +51,7 @@ A less obvious irritant source: dusty cat litter. Some clumping litters produce 
 
 This one surprises most owners: tooth root infections in the upper jaw, particularly the upper carnassial teeth (the large cheek teeth), sit directly below the nasal cavity. An abscess there can cause unilateral nasal discharge and sneezing that doesn't respond to anything because nobody's treating the actual problem.
 
-If your cat's sneezing is accompanied by facial swelling, pawing at the mouth, or drooling, [dental disease](/cat-dental-disease-signs/) belongs at the top of your list. A vet can often identify the problem on physical exam, though a dental X-ray confirms it.
+If your cat's sneezing is accompanied by facial swelling, pawing at the mouth, or drooling, dental disease belongs at the top of your list. A vet can often identify the problem on physical exam, though a dental X-ray confirms it.
 
 Nasal polyps are fleshy benign growths that develop in the nasal passages or nasopharynx. They're more common in young cats and in cats who've had recurrent URIs. The sneezing they cause tends to be noisy, often accompanied by stertor (that low snoring or congested sound), and it doesn't respond to antibiotics or antivirals because it's mechanical, not infectious. Diagnosis requires rhinoscopy or imaging.
 

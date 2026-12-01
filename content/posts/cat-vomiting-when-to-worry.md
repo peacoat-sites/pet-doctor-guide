@@ -2,7 +2,7 @@
 title: "When Your Cat's Vomiting Needs Immediate Vet Care"
 date: 2026-05-25T06:01:16.598370+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Wondering if your cat's vomiting is serious? Learn the warning signs, common causes, and when to call your vet to keep your feline friend safe and healthy."
 image: "/img/heroes/10790434.jpg"
 categories: ["Symptoms"]

@@ -2,7 +2,7 @@
 title: "Keep Your Cat Safe: 25 Common Toxic Plants"
 date: 2026-05-28T01:21:58.056344+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Keep your cat safe with our complete toxic plants for cats list. Learn which common household and garden plants to avoid and protect your feline friend today."
 image: "/img/heroes/33024522.jpg"
 categories: ["Emergency Care"]

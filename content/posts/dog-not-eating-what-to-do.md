@@ -2,7 +2,7 @@
 title: "Why Your Dog Stopped Eating and How to Help"
 date: 2026-05-25T05:42:28.032027+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Help your dog regain their appetite. Discover common reasons why dogs stop eating and learn practical tips to get your furry friend back to their food bowl fast"
 image: "/img/heroes/9509757.jpg"
 categories: ["Symptoms"]

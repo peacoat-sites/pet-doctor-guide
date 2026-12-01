@@ -2,7 +2,7 @@
 title: "Why Small Dogs Need Special Dental Care"
 date: 2026-06-23T19:23:27.104128+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Small breed dogs face unique dental challenges. Learn how to protect your tiny dog's teeth with brushing tips, vet care, and the best dental products."
 image: "/img/heroes/30586500.jpg"
 categories: ["Breed Info"]

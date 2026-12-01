@@ -2,7 +2,7 @@
 title: "Why Your Cat Is Not Using the Litter Box: Causes"
 date: 2026-05-27T05:54:20.919286+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Discover the most common reasons your cat is avoiding the litter box and learn simple, effective solutions to solve the problem and restore good litter habits f"
 image: "/img/heroes/14782023.jpg"
 categories: ["Behavior"]

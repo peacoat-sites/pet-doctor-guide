@@ -2,7 +2,7 @@
 title: "How to Brush a Dog's Teeth That Hates It: What Works"
 date: 2026-06-14T19:06:59.817658+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn how to brush a dog's teeth that hates it with gentle techniques, tasty toothpaste, and a step-by-step approach that makes the process stress-free for you "
 image: "/img/heroes/6816865.jpg"
 categories: ["Dental Health"]

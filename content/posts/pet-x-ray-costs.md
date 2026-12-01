@@ -2,7 +2,7 @@
 title: "How Much Should Pet X-Rays Really Cost?"
 date: 2026-05-27T15:52:48.103660+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Find out how much pet X-rays cost, what factors affect the price, and how to save money on your furry friend's diagnostic imaging needs."
 image: "/img/heroes/10972100.jpg"
 categories: ["Diagnostics"]

@@ -2,7 +2,7 @@
 title: "Keep Your Large Dog's Joints Healthy for Life"
 date: 2026-06-30T19:12:45.652437+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Help your large breed dog stay active and pain-free with expert tips on joint health, nutrition, supplements, and exercise for breeds like Labs and Shepherds."
 image: "/img/heroes/18058228.jpg"
 categories: ["Breed Info"]

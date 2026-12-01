@@ -2,7 +2,7 @@
 title: "Stop Destructive Behavior: Proven Ways To Ease Dog Separation Anxiety"
 date: 2026-06-27T18:37:55.278818+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn effective separation anxiety dog treatment options including training techniques, calming aids, and vet advice to help your dog feel safe when alone."
 image: "/img/heroes/12388486.jpg"
 categories: ["Behavior"]

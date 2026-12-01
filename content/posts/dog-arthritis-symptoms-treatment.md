@@ -2,7 +2,7 @@
 title: "Dog Arthritis Symptoms and Treatment: A Practical Guide"
 date: 2026-05-21T00:43:16.741117+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Dog arthritis can cause limping, stiffness, and reduced mobility in older pets. Learn about common symptoms, pain management options, and treatments to improve "
 image: "/img/heroes/15977118.jpg"
 categories: ["Common Conditions"]

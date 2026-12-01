@@ -2,7 +2,7 @@
 title: "Multi-Pet Household Tips for Health and Harmony"
 date: 2026-06-24T19:02:15.731570+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Keep dogs, cats, and small pets happy under one roof with feeding, space, and intro tips that reduce stress for every animal in your home."
 image: "/img/heroes/16440218.jpg"
 categories: ["Behavior"]

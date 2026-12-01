@@ -2,7 +2,7 @@
 title: "Stop Furniture Damage: Why Cats Scratch And How To Stop It"
 date: 2026-07-04T18:15:19.457588+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Discover effective cat scratching furniture solutions to protect your home. Learn why cats scratch and how to redirect this natural behavior today."
 image: "/img/heroes/38321659.jpg"
 categories: ["Behavior"]

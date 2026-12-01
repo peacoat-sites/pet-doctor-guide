@@ -2,7 +2,7 @@
 title: "Adequan Canine Recalled: Glass Fibers Found in Injection Vials"
 date: 2026-08-15T17:39:04.552682+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Adequan Canine recalled due to glass fibers discovered in injection vials. Learn about the safety issue, affected batches, and what pet owners should know."
 image: "/img/heroes/6235116.jpg"
 categories: ["trending"]

@@ -2,7 +2,7 @@
 title: "H5N1 Bird Flu in Cats: What the First Cat-to-Human Case Means"
 date: 2026-07-15T18:34:44.643227+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn about the first confirmed H5N1 bird flu case in cats and what it means for human transmission risk. Expert insights on prevention and safety measures."
 image: "/img/heroes/11497474.jpg"
 categories: ["trending"]

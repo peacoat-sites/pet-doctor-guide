@@ -2,7 +2,7 @@
 title: "Distemper in Dogs: Signs, Treatment, and Prevention"
 date: 2026-07-05T18:18:27.904020+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn the signs, causes, and prevention of distemper in dogs. Discover how this serious viral disease spreads and how to protect your dog with vaccination."
 image: "/img/heroes/7474857.jpg"
 categories: ["Infectious Disease"]

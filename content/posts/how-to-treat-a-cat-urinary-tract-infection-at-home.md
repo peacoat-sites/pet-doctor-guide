@@ -2,7 +2,7 @@
 title: "How to Treat a Cat Urinary Tract Infection at Home"
 date: 2026-06-16T20:21:02.890077+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn safe home remedies to help treat a cat urinary tract infection, including diet changes, hydration tips, and when to see a vet fast."
 image: "/img/heroes/18027604.jpg"
 categories: ["Common Conditions"]

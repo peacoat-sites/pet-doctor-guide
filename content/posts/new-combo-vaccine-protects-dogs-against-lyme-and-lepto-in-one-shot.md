@@ -2,7 +2,7 @@
 title: "New Combo Vaccine Protects Dogs Against Lyme and Lepto in One Shot"
 date: 2026-06-23T19:21:45.876166+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Discover the new combo vaccine that shields your dog from both Lyme disease and leptospirosis in a single shot, simplifying protection and boosting your pet's h"
 image: "/img/heroes/7582551.jpg"
 categories: ["trending"]

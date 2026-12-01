@@ -2,7 +2,7 @@
 title: "Dog Breed Health Issues: How to Research Before You Commit"
 date: 2026-06-22T20:19:12.141402+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Discover common health issues by dog breed, from hip dysplasia in large breeds to breathing problems in flat-faced dogs. Keep your pet healthy and happy."
 image: "/img/heroes/6235020.jpg"
 categories: ["Breed Info"]

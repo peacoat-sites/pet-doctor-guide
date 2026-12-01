@@ -2,7 +2,7 @@
 title: "Cat Hiding Behavior Explained: Normal vs. Concerning Signs"
 date: 2026-05-29T20:24:17.809165+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Discover why cats hide and what their behavior means. Learn common triggers, when to worry, and how to help your cat feel safe and secure at home."
 image: "/img/heroes/16278261.jpg"
 categories: ["Behavior"]

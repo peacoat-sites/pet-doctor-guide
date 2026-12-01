@@ -2,7 +2,7 @@
 title: "Feline Asthma Explained: Symptoms, Diagnosis, and Treatment"
 date: 2026-06-15T20:35:41.069940+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Discover what feline asthma is, what causes it, how to spot the signs in your cat, and the treatment options vets recommend to keep your cat breathing easy."
 image: "/img/heroes/35316211.jpg"
 categories: ["Respiratory"]

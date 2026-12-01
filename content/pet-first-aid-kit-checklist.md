@@ -55,10 +55,10 @@ First aid is not a substitute for veterinary care. Call your vet or an emergency
 
 ## Related guides
 
-- [Essential Pet First Aid Steps Every Owner Needs](/first-aid-for-pets-guide/)
-- [What To Do If Your Dog Eats Poison](/dog-poison-emergency-guide/)
-- [When Your Pet Needs Emergency Vet Care Now](/pet-emergency-vet-when-to-go/)
-- [7 Signs Your Dog Needs Emergency Vet Care Now](/when-to-take-your-dog-to-the-emergency-vet/)
+- Essential Pet First Aid Steps Every Owner Needs
+- What To Do If Your Dog Eats Poison
+- When Your Pet Needs Emergency Vet Care Now
+- 7 Signs Your Dog Needs Emergency Vet Care Now
 
 ## Sources
 

@@ -2,7 +2,7 @@
 title: "Dog Cataracts: Treatment Options That Restore Vision"
 date: 2026-07-02T18:53:04.345401+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn about cataracts in dogs, from early signs to surgical treatment options. Help restore your dogs vision and improve their quality of life."
 image: "/img/heroes/19907136.jpg"
 categories: ["Eye Health"]

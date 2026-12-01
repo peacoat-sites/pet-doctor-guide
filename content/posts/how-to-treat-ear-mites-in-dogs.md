@@ -70,7 +70,7 @@ Don't skip the cleaning step. All that dark discharge sitting in the ear canal w
 
 Here's the sequence:
 
-1. **Soften the debris first.** Use a veterinarian-approved [ear cleaning](/ear-cleaning-dogs-guide/) solution (not water, not hydrogen peroxide, not rubbing alcohol). Zymox Otic and Virbac Epi-Otic are both commonly recommended. Squeeze a small amount into the ear canal, fold the ear flap down, and gently massage the base of the ear for about 30 seconds. You'll hear a squishing sound. That's correct.
+1. **Soften the debris first.** Use a veterinarian-approved ear cleaning solution (not water, not hydrogen peroxide, not rubbing alcohol). Zymox Otic and Virbac Epi-Otic are both commonly recommended. Squeeze a small amount into the ear canal, fold the ear flap down, and gently massage the base of the ear for about 30 seconds. You'll hear a squishing sound. That's correct.
 
 2. **Let the dog shake.** Step back. The shaking brings loosened debris up to where you can reach it.
 

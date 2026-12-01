@@ -2,7 +2,7 @@
 title: "Stop Dog Ear Yeast Infections at Home"
 date: 2026-06-05T12:22:27.534871+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Discover effective home remedies for dog ear yeast infections. Learn natural treatments to relieve your pet's discomfort and prevent recurring infections safely"
 image: "/img/heroes/28992146.jpg"
 categories: ["Common Conditions"]

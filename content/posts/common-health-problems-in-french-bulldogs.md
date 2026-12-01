@@ -2,7 +2,7 @@
 title: "French Bulldog Health Issues: What Every Owner Needs To Know"
 date: 2026-06-05T19:16:29.405540+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Discover the most common health problems in French Bulldogs, from breathing issues to skin conditions, and learn how to keep your Frenchie happy and healthy."
 image: "/img/heroes/36831228.jpg"
 categories: ["Breed Info"]

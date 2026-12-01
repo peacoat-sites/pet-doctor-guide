@@ -34,7 +34,7 @@ Puppies are born with passive immunity from their mother's colostrum, the antibo
 
 This is also why "my breeder gave one vaccine at six weeks and said that was enough" falls short. One dose at six weeks in a litter setting provides some protection, but it almost certainly doesn't complete the series. Distemper and parvovirus especially need that full booster schedule to confer reliable protection.
 
-Beyond vaccines, the first year involves spay and neuter timing decisions, [heartworm prevention](/dog-heartworm-prevention-guide/), flea and tick control, dental health foundations, intestinal parasite screening, and socialization checkpoints that have real medical relevance. It's a lot. Let's break it down visit by visit.
+Beyond vaccines, the first year involves spay and neuter timing decisions, heartworm prevention, flea and tick control, dental health foundations, intestinal parasite screening, and socialization checkpoints that have real medical relevance. It's a lot. Let's break it down visit by visit.
 
 ## The Core Vaccine Schedule: What to Expect at Each Visit
 
@@ -75,8 +75,8 @@ A puppy wellness exam isn't just about shots. A good veterinarian is doing a ful
 |---|---|---|
 | 6-8 weeks | DHPP #1, fecal test | Heart murmur screen, hernia check, bite alignment |
 | 10-12 weeks | DHPP #2, bordetella | Eye and ear exam, lymph node palpation, skin and coat check |
-| 14-16 weeks | DHPP #3, rabies | Weight tracking, [microchip placement](/pet-microchipping-explained/), spay and neuter discussion |
-| 6 months | Rabies booster (some states) | Pre-surgical bloodwork if [spay and neuter](/spay-neuter-benefits-dogs-cats/) planned |
+| 14-16 weeks | DHPP #3, rabies | Weight tracking, microchip placement, spay and neuter discussion |
+| 6 months | Rabies booster (some states) | Pre-surgical bloodwork if spay and neuter planned |
 | 12 months | DHPP and rabies boosters | Heartworm test, full physical, dental assessment |
 
 That murmur screen at six to eight weeks isn't a formality. Congenital heart defects in puppies are occasionally caught at this stage, and early detection changes the management plan significantly. Congenital heart defects caught at this stage can change the management plan significantly and may lead to a referral to a cardiologist.

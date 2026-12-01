@@ -52,7 +52,7 @@ Free-catch is what most owners do at home, letting urine fall into a clean conta
 
 Catheterization collects urine directly from the bladder via a sterile catheter. It's cleaner than free-catch but still carries a small contamination risk, and it's more stressful for the dog.
 
-Cystocentesis is the gold standard. Your vet uses a small needle, [guided by ultrasound](/pet-ultrasound-explained/) or palpation, to collect urine straight from the bladder. It sounds alarming if you've never heard of it, but most dogs tolerate it well, and the sample is sterile. If your vet is trying to confirm a urinary tract infection and decide whether to prescribe antibiotics, a cystocentesis sample gives you the most reliable culture result.
+Cystocentesis is the gold standard. Your vet uses a small needle, guided by ultrasound or palpation, to collect urine straight from the bladder. It sounds alarming if you've never heard of it, but most dogs tolerate it well, and the sample is sterile. If your vet is trying to confirm a urinary tract infection and decide whether to prescribe antibiotics, a cystocentesis sample gives you the most reliable culture result.
 
 Contaminated free-catch samples can lead to unnecessary UTI treatment, which is why vets may recommend other collection methods. If your vet recommends a "cysto," it's not overkill.
 

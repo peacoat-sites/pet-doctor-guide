@@ -2,7 +2,7 @@
 title: "How to Know When to Euthanize a Dog: Quality of Life Guide"
 date: 2026-06-04T12:19:06.563705+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Discover how to use a dog quality of life scale to help you make the difficult decision of when to euthanize your dog with compassion and clarity."
 image: "/img/heroes/7210317.jpg"
 categories: ["Emergency Care"]

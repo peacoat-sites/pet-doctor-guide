@@ -2,7 +2,7 @@
 title: "Stop Heartworm Before It Starts: A Dog Owner's Guide"
 date: 2026-05-18T16:44:41.801462+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Protect your dog from deadly heartworms with our complete prevention guide. Learn about medications, treatment options, and how to keep your pet safe year-round"
 image: "/img/heroes/16299046.jpg"
 categories: ["Preventive Care"]

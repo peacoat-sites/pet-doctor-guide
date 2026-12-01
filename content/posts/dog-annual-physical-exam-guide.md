@@ -2,7 +2,7 @@
 title: "What Your Vet Checks During Your Dog's Annual Exam"
 date: 2026-05-26T13:56:57.632184+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Regular dog annual exams catch health issues early. Learn what to expect, how to prepare, and why yearly vet visits are vital for your dog's long-term health."
 image: "/img/heroes/7474855.jpg"
 categories: ["Preventive Care"]

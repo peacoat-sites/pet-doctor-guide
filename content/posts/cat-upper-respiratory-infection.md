@@ -2,7 +2,7 @@
 title: "Signs Your Cat Has an Upper Respiratory Infection"
 date: 2026-06-18T19:37:56.760807+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn how to recognize and treat cat upper respiratory infections, including common symptoms, causes, home care tips, and when to see a vet."
 image: "/img/heroes/4491602.jpg"
 categories: ["Respiratory"]

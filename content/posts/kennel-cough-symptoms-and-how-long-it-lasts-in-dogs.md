@@ -2,7 +2,7 @@
 title: "Kennel Cough in Dogs: Symptoms, Duration, and Recovery"
 date: 2026-06-12T19:26:36.669068+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn to spot kennel cough symptoms in dogs, including honking cough and runny nose, and find out how long it typically lasts before your dog fully recovers."
 image: "/img/heroes/13239223.jpg"
 categories: ["Infectious Disease"]

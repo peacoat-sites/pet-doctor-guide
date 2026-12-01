@@ -2,7 +2,7 @@
 title: "Your Dog's Vet Visit Schedule: How Often Is Enough?"
 date: 2026-05-21T10:43:21.292870+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Regular vet visits keep your dog healthy and happy. Learn how often puppies, adult dogs, and seniors should see the vet and what to expect at each checkup."
 image: "/img/heroes/7469229.jpg"
 categories: ["Preventive Care"]

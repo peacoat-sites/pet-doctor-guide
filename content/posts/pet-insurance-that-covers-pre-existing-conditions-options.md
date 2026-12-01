@@ -25,7 +25,7 @@ faqs:
     a: "Most insurers won't exclude a condition purely on breed predisposition if there's no documented diagnosis or symptoms. But if your vet noted in records that your Bulldog 'has conformation that may predispose to breathing issues,' some insurers may flag that as a pre-existing concern. Getting a pre-enrollment medical review in writing is the best way to know exactly where you stand before committing to a premium."
 ---
 
-Most [pet insurance](/pet-insurance-worth-it/) policies won't cover pre-existing conditions at all. That's the blunt reality, and it's why so many pet owners feel burned when they finally sign up after a diagnosis. But "most" isn't "all," and there are real options worth knowing about, some policies offer limited coverage, some conditions can be reclassified after a waiting period, and some programs are built specifically for pets with health histories.
+Most pet insurance policies won't cover pre-existing conditions at all. That's the blunt reality, and it's why so many pet owners feel burned when they finally sign up after a diagnosis. But "most" isn't "all," and there are real options worth knowing about, some policies offer limited coverage, some conditions can be reclassified after a waiting period, and some programs are built specifically for pets with health histories.
 
 The key is understanding exactly what insurers mean by "pre-existing," because the definition varies more than you'd expect.
 
@@ -35,7 +35,7 @@ A condition is generally pre-existing if it showed clinical signs, was diagnosed
 
 ## What "curable" vs. "incurable" actually means for your wallet
 
-Here's where most guides gloss over the detail that matters. When an insurer calls a condition "curable," they mean it can be fully resolved with no residual disease. Ear infections, mild digestive upsets, [kennel cough](/dog-kennel-cough-treatment/), these generally qualify. If your dog had a single UTI two years ago and has been symptom-free since, some insurers will cover future UTIs after their lookback period clears.
+Here's where most guides gloss over the detail that matters. When an insurer calls a condition "curable," they mean it can be fully resolved with no residual disease. Ear infections, mild digestive upsets, kennel cough, these generally qualify. If your dog had a single UTI two years ago and has been symptom-free since, some insurers will cover future UTIs after their lookback period clears.
 
 Incurable conditions are another story. Allergies, epilepsy, cancer, orthopedic disease, heart disease, diabetes, these are lifetime exclusions at most companies. Some insurers also classify ligament injuries (like a torn CCL) as incurable, even when surgery is "successful," because the joint is considered permanently compromised.
 

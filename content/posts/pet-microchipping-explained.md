@@ -2,7 +2,7 @@
 title: "Why Every Pet Owner Needs Microchipping Now"
 date: 2026-05-20T08:57:01.410648+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Find out everything you need to know about pet microchipping, including how it works, the benefits, costs, and why it could help reunite you with a lost pet."
 image: "/img/heroes/6816871.jpg"
 categories: ["Preventive Care"]

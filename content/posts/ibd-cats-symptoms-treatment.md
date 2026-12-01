@@ -3,7 +3,7 @@ title: "IBD in Cats: 30% Don't Respond to Initial Treatment"
 date: 2026-08-13T18:10:21.570306+00:00
 googlebot_noindex: true
 lastmod: 2026-11-16T16:00:00Z
-draft: false
+draft: true
 description: "Learn about feline IBD symptoms, diagnosis, and treatment options. Discover why some cats need multiple approaches and what to expect."
 image: "/img/heroes/18342628.jpg"
 categories: ["Common Conditions"]

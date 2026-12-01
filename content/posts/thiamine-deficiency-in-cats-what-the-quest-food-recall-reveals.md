@@ -2,7 +2,7 @@
 title: "Thiamine Deficiency in Cats: What the Quest Food Recall Reveals"
 date: 2026-07-16T18:37:34.472276+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Thiamine deficiency in cats explained: Learn what the Quest food recall reveals about this critical vitamin deficiency, symptoms, and how to keep your cat safe."
 image: "/img/heroes/26612978.jpg"
 categories: ["trending"]

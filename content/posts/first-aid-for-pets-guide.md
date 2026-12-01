@@ -2,7 +2,7 @@
 title: "Essential Pet First Aid Steps Every Owner Needs"
 date: 2026-05-27T17:37:04.095931+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn essential first aid for pets with our comprehensive guide. Discover how to handle emergencies, treat injuries, and keep your furry friends safe and health"
 image: "/img/heroes/7469221.jpg"
 categories: ["Emergency Care"]

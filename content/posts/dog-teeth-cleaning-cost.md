@@ -2,7 +2,7 @@
 title: "How Much Does Professional Dog Teeth Cleaning Cost?"
 date: 2026-05-22T01:42:51.376870+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn how much dog teeth cleaning costs, what factors affect the price, and how to keep your pup's smile healthy without breaking the bank."
 image: "/img/heroes/7788597.jpg"
 categories: ["Dental Health"]

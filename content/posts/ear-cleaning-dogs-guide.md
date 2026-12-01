@@ -2,7 +2,7 @@
 title: "How to Safely Clean Your Dog's Ears at Home"
 date: 2026-07-03T18:43:07.060911+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn how to safely clean your dog's ears at home. Discover the best techniques, tools, and frequency to prevent infections and keep your pet comfortable."
 image: "/img/heroes/9635029.jpg"
 categories: ["Grooming"]

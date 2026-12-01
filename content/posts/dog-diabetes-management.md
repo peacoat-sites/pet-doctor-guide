@@ -2,7 +2,7 @@
 title: "Keeping Your Diabetic Dog Healthy and Happy"
 date: 2026-05-24T04:10:40.746428+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn how to manage dog diabetes with expert tips on insulin therapy, diet, monitoring blood sugar, and improving your diabetic dogs quality of life."
 image: "/img/heroes/29523396.jpg"
 categories: ["Common Conditions"]

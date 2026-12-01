@@ -2,7 +2,7 @@
 title: "Keep Your Dog at a Healthy Weight: A Smart Owner's Guide"
 date: 2026-05-27T18:07:23.661366+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Help your dog maintain a healthy weight with our comprehensive guide covering nutrition, exercise, and veterinary tips for optimal canine health."
 image: "/img/heroes/33370635.jpg"
 categories: ["Nutrition"]

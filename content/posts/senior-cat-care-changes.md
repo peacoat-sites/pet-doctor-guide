@@ -2,7 +2,7 @@
 title: "What Your Aging Cat Needs: A Senior Care Guide"
 date: 2026-05-26T06:52:16.844424+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Senior cat care changes: essential tips for managing health, nutrition, mobility, and comfort as your feline friend enters their golden years."
 image: "/img/heroes/7805775.jpg"
 categories: ["Senior Pets"]

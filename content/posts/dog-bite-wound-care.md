@@ -53,7 +53,7 @@ Write down the time it happened. This matters for medical documentation, rabies 
 
 ## Step-by-Step First Aid for Dog Bite Wounds
 
-This applies to wounds that are not life-threatening, not actively spurting blood, and not on the face, hands, or near joints. For those, [first aid](/first-aid-for-pets-guide/) buys you time in transit, nothing more.
+This applies to wounds that are not life-threatening, not actively spurting blood, and not on the face, hands, or near joints. For those, first aid buys you time in transit, nothing more.
 
 **Step 1: Wash. Aggressively.**
 

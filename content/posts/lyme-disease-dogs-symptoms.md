@@ -2,7 +2,7 @@
 title: "Is Your Dog Showing Early Signs Of Lyme Disease?"
 date: 2026-06-28T18:20:25.680334+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn to recognize Lyme disease symptoms in dogs including lameness, fever, fatigue, and joint swelling so you can get your pup treated fast."
 image: "/img/heroes/6604130.jpg"
 categories: ["Infectious Disease"]

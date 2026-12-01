@@ -2,7 +2,7 @@
 title: "Keep Your New Pet Healthy During the First Week Home"
 date: 2026-06-28T18:22:37.124044+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn how to introduce a new pet to your home with stress-free tips for a smooth transition that keeps every animal safe, calm, and comfortable."
 image: "/img/heroes/35764043.jpg"
 categories: ["Behavior"]

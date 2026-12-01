@@ -2,7 +2,7 @@
 title: "Spot Ear Infections in Dogs: Signs and Solutions"
 date: 2026-05-25T03:17:43.878186+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn to spot dog ear infection symptoms like scratching, odor, and discharge. Discover effective treatments to relieve your dog's discomfort and restore ear he"
 image: "/img/heroes/4587965.jpg"
 categories: ["Common Conditions"]

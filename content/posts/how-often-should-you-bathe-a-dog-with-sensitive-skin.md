@@ -3,7 +3,7 @@ title: "Bathing Dogs With Sensitive Skin: How Often Is Safe?"
 date: 2026-07-13T18:52:06.576590+00:00
 googlebot_noindex: true
 lastmod: 2026-11-16T16:00:00Z
-draft: false
+draft: true
 description: "Learn the right bathing frequency for dogs with sensitive skin, plus tips for choosing gentle products and preventing irritation."
 image: "/img/heroes/4432261.jpg"
 categories: ["Grooming"]

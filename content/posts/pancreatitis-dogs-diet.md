@@ -37,7 +37,7 @@ What follows covers what the current evidence supports and where the standard ad
 
 ## The Fat Threshold That Actually Matters
 
-A common mistake is buying a food labeled "light" or "[weight management](/dog-weight-management-guide/)" and assuming it is appropriate for a pancreatitis dog. Sometimes it is. Sometimes the fat content is still 14% on a dry matter basis, which for a dog who's had a severe acute episode, is genuinely too high.
+A common mistake is buying a food labeled "light" or "weight management" and assuming it is appropriate for a pancreatitis dog. Sometimes it is. Sometimes the fat content is still 14% on a dry matter basis, which for a dog who's had a severe acute episode, is genuinely too high.
 
 Fat content should be below 10% on a dry matter basis for dogs with a documented history of pancreatitis. For dogs who've had one mild episode with no recurrence, something in the 10-12% range may be fine. But for chronic cases or Miniature Schnauzers (a breed with a well-known predisposition), aim for 8-10% fat or lower.
 

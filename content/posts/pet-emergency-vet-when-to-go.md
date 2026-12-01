@@ -2,7 +2,7 @@
 title: "When Your Pet Needs Emergency Vet Care Now"
 date: 2026-05-21T05:02:12.073735+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Know when to rush your pet to an emergency vet. Learn the warning signs of life-threatening conditions in dogs and cats that require immediate veterinary care."
 image: "/img/heroes/7469224.jpg"
 categories: ["Emergency Care"]

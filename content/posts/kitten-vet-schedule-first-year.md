@@ -2,7 +2,7 @@
 title: "Your Kitten's First Year Vet Visit Checklist"
 date: 2026-05-27T21:43:16.959024+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Help your kitten thrive with our complete first-year vet schedule guide covering vaccinations, deworming, spaying or neutering, and essential wellness checkups."
 image: "/img/heroes/34698791.jpg"
 categories: ["Preventive Care"]

@@ -2,7 +2,7 @@
 title: "Why NSAIDs For Dogs Carry Hidden Health Risks"
 date: 2026-06-15T20:38:57.456080+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn the serious risks of NSAIDs in dogs, including kidney damage, GI bleeding, and toxicity signs every pet owner should recognize before medicating."
 image: "/img/heroes/35342695.jpg"
 categories: ["Medications"]

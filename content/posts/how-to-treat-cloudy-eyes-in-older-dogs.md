@@ -2,7 +2,7 @@
 title: "How to Treat Cloudy Eyes in Older Dogs"
 date: 2026-07-02T18:51:02.903078+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn how to treat cloudy eyes in older dogs with practical tips, causes, and care options to help protect your senior dogs vision and health."
 image: "/img/heroes/20635787.jpg"
 categories: ["Eye Health"]

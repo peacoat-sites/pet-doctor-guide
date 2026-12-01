@@ -2,7 +2,7 @@
 title: "Dog Limping Causes and Treatment: How to Help Your Dog"
 date: 2026-05-22T20:21:17.597267+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Find out why your dog is limping, from minor injuries to serious conditions, and discover the best treatment options to help your pet recover quickly and safely"
 image: "/img/heroes/14791463.jpg"
 categories: ["Symptoms"]

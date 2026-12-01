@@ -2,7 +2,7 @@
 title: "Why Regular Grooming Keeps Dogs Healthier"
 date: 2026-07-05T18:20:53.891120+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Discover the surprising health benefits of dog grooming, from healthier skin and coat to early detection of lumps, infections, and other medical issues."
 image: "/img/heroes/8498857.jpg"
 categories: ["Grooming"]

@@ -2,7 +2,7 @@
 title: "A Cheaper Generic for Dogs With Heart Disease Is Now Available"
 date: 2026-06-18T19:40:18.617016+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Discover the new affordable generic medication for dogs with heart disease. Learn how this cost-saving option can help manage your pet's condition without break"
 image: "/img/heroes/7474858.jpg"
 categories: ["trending"]

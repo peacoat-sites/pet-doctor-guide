@@ -2,7 +2,7 @@
 title: "Spay and Neuter Benefits for Dogs and Cats Explained"
 date: 2026-05-29T13:44:48.092114+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Discover the top health and behavioral benefits of spaying and neutering your dog or cat, including reduced cancer risk, longer life, and calmer temperament."
 image: "/img/heroes/37891868.jpg"
 categories: ["Preventive Care"]

@@ -2,7 +2,7 @@
 title: "Warning Signs Your Dog May Have Skin Cancer"
 date: 2026-06-20T18:52:05.930151+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn the warning signs of dog skin cancer including lumps, sores, and color changes. Early detection can save your dogs life."
 image: "/img/heroes/6234635.jpg"
 categories: ["Skin Conditions"]

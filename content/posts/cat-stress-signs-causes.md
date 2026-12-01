@@ -2,7 +2,7 @@
 title: "Cat Stress Signs and Causes: What You Need to Recognize"
 date: 2026-05-23T22:46:42.585850+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Recognizing cat stress signs is essential for pet health. Learn common causes like environmental changes, loud noises, and medical issues, plus how to help your"
 image: "/img/heroes/116835.jpg"
 categories: ["Behavior"]

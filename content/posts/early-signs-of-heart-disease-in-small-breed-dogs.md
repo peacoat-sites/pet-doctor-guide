@@ -2,7 +2,7 @@
 title: "Spot Heart Disease Early In Small Dogs"
 date: 2026-06-08T19:37:44.817656+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Spot early signs of heart disease in small breed dogs, including coughing, fatigue, and breathing changes, to protect your pet's health and extend their life."
 image: "/img/heroes/11944332.jpg"
 categories: ["Common Conditions"]

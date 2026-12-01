@@ -66,7 +66,7 @@ If your dog just ate grapes or raisins in the last 1–2 hours and is not showin
 
 4. **If your dog is already symptomatic**, treat it like a 911 call. Vomiting, lethargy, or abdominal pain after a known or suspected grape exposure means get to an emergency clinic now.
 
-What can go wrong at each step: waiting too long to call (the window for inducing vomiting closes fast), trying [home remedies](/home-remedies-for-dog-ear-yeast-infection/) instead of professional treatment, or assuming that because your dog ate grapes once before with no reaction, they'll be fine again. Prior tolerance means nothing with this toxin.
+What can go wrong at each step: waiting too long to call (the window for inducing vomiting closes fast), trying home remedies instead of professional treatment, or assuming that because your dog ate grapes once before with no reaction, they'll be fine again. Prior tolerance means nothing with this toxin.
 
 ## Foods That Secretly Contain Grapes or Raisins
 

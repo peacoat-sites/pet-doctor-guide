@@ -2,7 +2,7 @@
 title: "Pedigree Recall July 2026: What Dog Owners Need to Do Now"
 date: 2026-07-28T18:50:00.550733+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Pedigree dog food recall July 2026: Learn what products are affected, potential health risks, and immediate steps dog owners should take to protect their pets."
 image: "/img/heroes/8434641.jpg"
 categories: ["trending"]

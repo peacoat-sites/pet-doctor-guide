@@ -2,7 +2,7 @@
 title: "How To Clear Your Dog's Eye Infection Safely"
 date: 2026-06-25T19:21:36.971864+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn how to treat dog eye infections at home and when to see a vet. Discover symptoms, causes, and safe treatment options for your dogs eyes."
 image: "/img/heroes/35511914.jpg"
 categories: ["Eye Health"]

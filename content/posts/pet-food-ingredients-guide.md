@@ -2,7 +2,7 @@
 title: "What's Really in Your Pet's Food Bowl"
 date: 2026-05-18T21:30:48.342579+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Pet food ingredients guide: Learn what's in your pet's food, how to read labels, and choose nutritious options for your dog or cat's health and wellness."
 image: "/img/heroes/7086030.jpg"
 categories: ["Nutrition"]

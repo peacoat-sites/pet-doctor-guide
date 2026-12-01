@@ -2,7 +2,7 @@
 title: "Heartworm Is Spreading to Places Vets Never Expected"
 date: 2026-07-04T18:17:19.713534+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Heartworm disease is reaching new regions, putting more pets at risk. Learn why vets are alarmed, how transmission is spreading, and how to protect your pet."
 image: "/img/heroes/28171138.jpg"
 categories: ["trending"]

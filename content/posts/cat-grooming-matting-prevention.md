@@ -2,7 +2,7 @@
 title: "Stop Cat Matting Before It Starts: A Prevention Guide"
 date: 2026-06-22T20:17:12.617361+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn how to prevent painful mats in your cats fur with regular brushing routines, the right tools, and expert grooming tips for all coat types."
 image: "/img/heroes/32094616.jpg"
 categories: ["Grooming"]

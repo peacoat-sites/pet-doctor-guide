@@ -2,7 +2,7 @@
 title: "Fighting Feline Cancer: Treatment Options Explained"
 date: 2026-06-21T18:55:26.743370+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Explore cat cancer treatment options including surgery, chemotherapy, and radiation. Learn how to help your feline live longer with quality care."
 image: "/img/heroes/6816851.jpg"
 categories: ["Common Conditions"]

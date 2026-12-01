@@ -2,7 +2,7 @@
 title: "What To Do If Your Dog Eats Poison"
 date: 2026-05-29T01:01:05.584095+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn what to do if your dog ingests something toxic. Discover common poisons, warning signs, and emergency steps to take to keep your pet safe and act fast."
 image: "/img/heroes/30107321.jpg"
 categories: ["Emergency Care"]

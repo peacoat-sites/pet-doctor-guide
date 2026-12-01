@@ -2,7 +2,7 @@
 title: "Why Dogs Develop Luxating Patellas and How to Help"
 date: 2026-07-06T19:10:06.550772+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn about luxating patella in dogs, from causes and symptoms to treatment options and recovery tips to help your pup stay active and pain-free."
 image: "/img/heroes/37467772.jpg"
 categories: ["Orthopedic"]

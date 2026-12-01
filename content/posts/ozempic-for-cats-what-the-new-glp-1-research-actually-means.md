@@ -2,7 +2,7 @@
 title: "Ozempic for Cats: What the New GLP-1 Research Actually Means"
 date: 2026-06-27T18:40:03.070423+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Vets are exploring GLP-1 drugs like Ozempic for cats. Learn what the latest research actually shows about safety, weight loss, and what it means for your pet."
 image: "/img/heroes/7129043.jpg"
 categories: ["trending"]

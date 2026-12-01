@@ -2,7 +2,7 @@
 title: "Is Your Cat's Breath a Warning Sign of Dental Disease?"
 date: 2026-05-26T12:44:10.382744+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Spot the early signs of cat dental disease before pain sets in. Learn what to look for, from bad breath to red gums, to protect your cat's oral health."
 image: "/img/heroes/37197801.jpg"
 categories: ["Dental Health"]
