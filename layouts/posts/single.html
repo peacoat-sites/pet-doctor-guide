@@ -93,7 +93,7 @@
       {{ end }}
     {{ end }}
     <!-- Content with inline Amazon product after 2nd H2 -->
-    <div class="post-content">
+    <div class="post-content{{ with findRE `^\s*<p>[A-Za-z]` .Content 1 }} has-dropcap{{ end }}">
     {{- $content := .Content -}}
     {{- if not site.Params.hide_amazon -}}<p class="affiliate-note" style="font-size:.85rem;opacity:.75;margin:0 0 1.2em"><em>This article contains affiliate links. As an Amazon Associate we earn from qualifying purchases.</em></p>{{- end -}}
     {{- $parts := split $content "</h2>" -}}
