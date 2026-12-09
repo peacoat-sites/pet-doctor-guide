@@ -27,6 +27,13 @@
       <span class="amazon-btn">Check Price on Amazon</span>
     </a>
     {{- end -}}
+    {{- with site.Params.merch_query -}}{{- if le (now.Format "2006-01-02") (site.Params.merch_until | default "2026-12-15") -}}
+    <a href="{{ partial "amazon-url.html" (printf "https://www.amazon.com/s?k=%s&i=fashion-novelty" (. | urlquery)) | safeURL }}" target="_blank" rel="nofollow sponsored noopener" class="amazon-card">
+      <strong class="amazon-card-title">Holiday gift idea</strong>
+      <p class="amazon-card-desc">Themed shirts and hoodies, an easy gift for someone on your list.</p>
+      <span class="amazon-btn">Browse on Amazon</span>
+    </a>
+    {{- end -}}{{- end -}}
   </div>
   <p class="amazon-note"><em>As an Amazon Associate we earn from qualifying purchases.</em></p>
 </div>
