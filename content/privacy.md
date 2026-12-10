@@ -1,6 +1,6 @@
 ---
 title: "Privacy Policy"
-description: "Privacy Policy for Pet Doctor Guide,  how we collect, use, and protect your information."
+description: "Privacy Policy for Pet Doctor Guide: how we collect, use, and protect your information."
 layout: "page"
 lastmod: 2026-07-15
 ---

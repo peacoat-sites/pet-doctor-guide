@@ -84,7 +84,7 @@ Expect a hands-on orthopedic exam: watching your dog walk, feeling each joint fo
 
 One honest caveat: X-ray findings and pain don't always match. Some dogs have dramatic changes on film and move comfortably, while others have mild changes and hurt a lot. Your vet is treating the dog, not the picture.
 
-Other conditions can mimic arthritis, including cruciate ligament disease, [hip dysplasia](/dog-hip-dysplasia-treatment/), spinal disease, bone cancer, and tick-borne illness. That's why guessing at home is a poor plan.
+Other conditions can mimic arthritis, including cruciate ligament disease, hip dysplasia, spinal disease, bone cancer, and tick-borne illness. That's why guessing at home is a poor plan.
 
 ## Treatment options compared
 
