@@ -3,7 +3,7 @@ title: "Dog Ear Hematoma: When Surgery Is Needed and Alternatives"
 date: 2026-07-21T18:45:46.518447+00:00
 googlebot_noindex: true
 lastmod: 2026-11-16T16:00:00Z
-draft: true
+draft: false
 description: "Learn how vets treat dog ear hematomas, from surgical drainage to non-invasive options, and what to expect during recovery."
 image: "/img/heroes/37375370.jpg"
 categories: ["Common Conditions"]
@@ -87,11 +87,10 @@ Whether that tradeoff makes sense depends on your dog's age, your financial situ
 
 ## Sources
 
-- [AAHA (American Animal Hospital Association)](https://www.aaha.org/): Accreditation and treatment guidelines for small animal ear disease management
-- Fossum TW, *Small Animal Surgery* (5th ed., Elsevier): Standard surgical reference covering aural hematoma repair techniques and outcomes
-- Kuwahara J (1986): "Canine and feline aural hematomas: clinical, experimental, and clinicopathologic observations" in *American Journal of Veterinary Research* 47(10), foundational study on recurrence rates
-- [ASPCA Animal Poison Control Center](https://www.aspca.org/pet-care/animal-poison-control): Reference for home-treatment risks and toxic substance exposure in pets
-- Romatowski J (1994): Teat cannula drainage method outcomes published in *JAVMA*, supporting less-invasive drainage as viable alternative to full surgery
+- [AAHA, 2023 Management of Allergic Skin Diseases in Dogs and Cats Guidelines](https://www.aaha.org/wp-content/uploads/globalassets/02-guidelines/2023-aaha-management-of-allergic-skin-diseases-in-dogs-and-cats-guidelines/resources/2023-aaha-management-of-allergic-skin-diseases-guidelines.pdf): AAHA guidelines including an otitis externa section
+- [Kuwahara (1986), Am J Vet Res: Canine and feline aural hematoma: clinical, experimental, and clinicopathologic observations](https://www.semanticscholar.org/paper/Canine-and-feline-aural-hematoma:-clinical,-and-Kuwahara/0f78261f8e42da3e99e690a865d2ce554f96d22c): Study of aural hematomas in dogs and cats
+- [ASPCA Animal Poison Control Center](https://www.aspca.org/pet-care/aspca-poison-control): Reference for toxic substance exposure and poisoning risks in pets
+- [Romatowski (1994), Journal of the American Veterinary Medical Association](https://pubmed.ncbi.nlm.nih.gov/8050957/): Aural hematoma treatment with teat cannula drainage as a less invasive alternative to surgery
 
 ---
 

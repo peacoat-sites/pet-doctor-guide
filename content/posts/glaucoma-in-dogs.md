@@ -3,7 +3,7 @@ title: "Glaucoma in Dogs: Early Signs and Treatment Options"
 date: 2026-07-24T18:51:58.503174+00:00
 googlebot_noindex: true
 lastmod: 2026-11-16T16:00:00Z
-draft: true
+draft: false
 description: "Learn how to recognize glaucoma symptoms in dogs and understand treatment approaches to protect your pet's vision and eye health."
 image: "/img/heroes/24595746.jpg"
 categories: ["Eye Health"]
@@ -29,9 +29,9 @@ faqs:
 
 Most dog owners have no idea their dog has glaucoma until vision is already gone in one eye. A common reason for missed early signs is assuming squinting or redness is related to allergies.
 
-This is a common mistake even in clinical settings. For example, a 7-year-old Cocker Spaniel presenting with one eye slightly enlarged and cloudy, with an owner convinced it was a scratch, is a classic presentation. The ophthalmology consult came back with an intraocular pressure of 48 mmHg. Normal is 10 to 25. Biscuit lost vision in that eye within two weeks.
+Picture a 7-year-old Cocker Spaniel with one eye slightly enlarged and cloudy, and an owner convinced it's a scratch. That is a classic glaucoma presentation. If an eye exam measures the pressure inside that eye at 48 mmHg (normal is roughly 10 to 25), the eye can lose its vision within hours to days without emergency treatment.
 
-Cases like that underscore why it matters to talk to owners about eye symptoms early. Glaucoma in dogs is more common than most people assume, it progresses faster than almost any other eye condition, and the window to save vision is genuinely narrow. Here's what I wish every dog owner knew before they needed to know it.
+Cases like that show why eye symptoms deserve attention early. Glaucoma in dogs is more common than most people assume, it progresses faster than almost any other eye condition, and the window to save vision is genuinely narrow. Here is what every dog owner should know before they need to know it.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Intraocular pressure above 30 mmHg is an emergency; vision loss can occur within hours.</li><li style="margin:5px 0">Cocker Spaniels, Basset Hounds, and Shiba Inus face the highest inherited glaucoma risk.</li><li style="margin:5px 0">The earliest signs are subtle: squinting, a slightly enlarged eye, or redness that doesn't resolve in 24 hours.</li><li style="margin:5px 0">Primary glaucoma is genetic; secondary glaucoma follows another disease like uveitis or lens luxation.</li><li style="margin:5px 0">Surgery or long-term medication can preserve quality of life, but neither reverses vision already lost.</li></ul></div>
 
@@ -100,11 +100,8 @@ If you're managing costs, a [pet first aid kit](https://www.amazon.com/s?k=pet+f
 
 ## Sources
 
-- [American College of Veterinary Ophthalmologists (ACVO)](https://www.acvo.org/): Breed screening recommendations and glaucoma position statements
-- Gelatt KN, MacKay EO, "Prevalence of the breed-related glaucomas in pure-bred dogs in North America," *Veterinary Ophthalmology* (published online, widely cited): foundational prevalence data by breed
-- [PetMD Veterinary Resource Library](https://www.petmd.com/): Clinical overviews of glaucoma treatments including pharmacologic ablation
-- Sherk TE et al., "Glaucoma in dogs: clinical management strategies," *Veterinary Clinics of North America: Small Animal Practice*: treatment decision-making framework
-- [ASPCA Animal Poison Control Center](https://www.aspca.org/pet-care/animal-poison-control): Drug interaction guidance for pets on multiple medications
+- [American College of Veterinary Ophthalmologists (ACVO)](https://www.acvo.org/): Specialty college of board-certified veterinary ophthalmologists
+- [Gelatt & MacKay (2004), Veterinary Ophthalmology: Prevalence of the breed-related glaucomas in pure-bred dogs in North America](https://pubmed.ncbi.nlm.nih.gov/14982589/): Breed prevalence data from the Veterinary Medical Database
 
 ---
 
