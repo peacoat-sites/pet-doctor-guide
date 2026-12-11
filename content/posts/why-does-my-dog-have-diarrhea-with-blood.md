@@ -129,7 +129,6 @@ If episodes keep coming back, push for a real workup rather than accepting anoth
 ## Sources
 
 - [AAHA (American Animal Hospital Association)](https://www.aaha.org/): Hospital accreditation standards and pet owner resources.
-- [Pet
 
 *Photo: [Brunxs](https://www.pexels.com/@brunxs) via Pexels*
 

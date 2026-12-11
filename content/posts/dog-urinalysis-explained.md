@@ -86,8 +86,6 @@ For dogs with chronic findings that need monitoring, glucose, protein, or dilute
 
 A urinalysis is one of those tests that looks simple from the outside and turns out to be quietly sophisticated once you understand what's being measured. The more you know about what your vet is looking at and why, the better partner you can be in your dog's care. If something in your dog's results has you confused, write down your specific questions before the appointment. Ask what the number means, what the next step is if it stays elevated, and what signs at home should prompt a call. A good vet wants you asking those questions.
 
-## Sources
-
 ---
 
 *This article is for general informational purposes only and does not constitute veterinary advice. Pet health symptoms can have many causes and require professional evaluation. Always consult a licensed veterinarian for diagnosis and treatment specific to your pet.*

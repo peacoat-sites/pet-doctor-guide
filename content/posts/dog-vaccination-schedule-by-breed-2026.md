@@ -181,7 +181,6 @@ This guide synthesizes:
 - [2022 AAHA Canine Vaccination Guidelines](https://www.aaha.org/resources/2022-aaha-canine-vaccination-guidelines/)
 - [AAHA Vaccine Lifestyle Calculator](https://www.aaha.org/resources/2022-aaha-canine-vaccination-guidelines/vaccine-lifestyle-calculator/)
 - [AKC Puppy Vaccination Schedule](https://www.akc.org/expert-advice/health/puppy-shots-complete-guide/)
-- Peer-reviewed studies on vaccine duration of immunity and adverse event rates by breed
 
 **Current as of June 2026.** Vaccination guidelines evolve. Check with your vet annually for updates to your region and your dog's individual needs.
 
