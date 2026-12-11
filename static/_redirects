@@ -247,3 +247,11 @@
 # 2026-12-11 GA4 dead-end 301s
 /cat-cancer-treatment-options /categories/common-conditions/ 301
 /cat-cancer-treatment-options/ /categories/common-conditions/ 301
+
+# 2026-12-11 GA4 dead-end 301s (pruned drafts, batch 2)
+/brachycephalic-dog-health-problems /dog-breed-lifespan-health/ 301
+/brachycephalic-dog-health-problems/ /dog-breed-lifespan-health/ 301
+/new-aaha-guidelines-just-changed-how-vets-treat-cat-diabetes /how-to-manage-diabetes-in-cats-with-insulin/ 301
+/new-aaha-guidelines-just-changed-how-vets-treat-cat-diabetes/ /how-to-manage-diabetes-in-cats-with-insulin/ 301
+/cat-kidney-disease-diet /categories/common-conditions/ 301
+/cat-kidney-disease-diet/ /categories/common-conditions/ 301
