@@ -42,6 +42,7 @@ The other thing to be clear about: this product is not approved for cats. Full s
 
 Here's a side-by-side look at what the current Bravecto Quantum label covers and for how long, based on the FDA-approved label as reported by dvm360 in March 2026:
 
+{{< ib "ranges" >}}
 | Tick Species | Protection Duration |
 | --- | --- |
 | Black-legged tick (deer tick) | 12 months |
@@ -51,6 +52,7 @@ Here's a side-by-side look at what the current Bravecto Quantum label covers and
 | Gulf Coast tick | 12 months |
 | Lone star tick | 8 months |
 | Fleas | 12 months |
+{{< /ib >}}
 
 The lone star tick distinction is the one most people miss. If you're in the Southeast or mid-Atlantic where lone star ticks are dense, ask your vet what that 8-month window means for your specific situation. It may still be the best option available, but you deserve to know the full picture.
 

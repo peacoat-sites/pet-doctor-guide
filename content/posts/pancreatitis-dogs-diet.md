@@ -65,6 +65,7 @@ The acute phase and the maintenance phase are different animals, and conflating 
 
 ## Comparing Diet Options: The Real Trade-offs
 
+{{< ib "ranges" >}}
 | Diet Type | Approx. Fat (DM%) | Cost/Month (avg.) | Vet Rx Required | Best For |
 |---|---|---|---|---|
 | Hill's i/d Low Fat (dry) | ~6.8% | $90-$130 | Yes | Chronic or recovering dogs |
@@ -73,6 +74,7 @@ The acute phase and the maintenance phase are different animals, and conflating 
 | Home-cooked (nutritionist-designed) | Variable (~5-8%) | $150-$300+ | No (but consultation needed) | Complex multi-disease cases |
 | OTC "light" food (e.g., Hill's Light) | ~8-12% | $50-$80 | No | Mild history only, with vet guidance |
 | Boiled chicken/rice (recovery phase) | ~2-4% | $20-$40 | No | Short-term recovery only |
+{{< /ib >}}
 
 Prices are estimates current as of July 2026 and will vary by region and bag size. Always verify the current guaranteed analysis before buying, because formulations change.
 

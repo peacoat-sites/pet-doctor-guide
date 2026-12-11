@@ -1,0 +1,16 @@
+{
+ "steps": {
+  "title": "Collect a urine sample at home",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "watch": {
+   "1": "Contaminated free-catch samples can lead to unnecessary UTI treatment, which is why vets may recommend other collection methods."
+  }
+ }
+}

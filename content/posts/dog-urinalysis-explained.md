@@ -60,11 +60,13 @@ Contaminated free-catch samples can lead to unnecessary UTI treatment, which is 
 
 If your vet asks you to bring in a sample, here's how to do it properly.
 
+{{< ib "steps" >}}
 1. **Use a clean container.** A sterile urine cup from your vet's office is ideal. A clean Tupperware container works in a pinch, but rinse it with distilled water, not tap water (tap has minerals that can mess with the sediment exam).
 2. **Collect the mid-stream portion.** Let your dog start urinating, then slide the container into the stream. Avoid the first and last few seconds.
 3. **Get it to the clinic fast.** Urine degrades quickly. Crystals form, bacteria multiply, and cells break down. Aim for under two hours. If that's impossible, refrigerate the sample and get it in within four hours. Don't freeze it.
 4. **Label it clearly.** Your dog's name, time of collection, and collection method. Your vet will want all three.
 5. **Note anything unusual.** If you saw straining, blood-tinged puddles, or frequent small amounts, write it down and tell the front desk when you drop off the sample. That clinical history changes how the lab interprets findings.
+{{< /ib >}}
 
 ## Reading the Results: What the Numbers Mean
 
