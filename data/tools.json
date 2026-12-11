@@ -1,8 +1,8 @@
 [
   {
-    "label": "Chocolate Toxicity",
+    "label": "Chocolate Toxicity Calculator",
     "url": "/chocolate-toxicity-calculator-dogs/",
-    "icon": "🧮",
+    "icon": "🍫",
     "match": [
       "chocolate",
       "toxicity",
@@ -11,9 +11,9 @@
     "desc": "Check whether the chocolate your dog ate is a dangerous amount."
   },
   {
-    "label": "Dog Age Human Years",
+    "label": "Dog Age in Human Years",
     "url": "/dog-age-human-years/",
-    "icon": "🧮",
+    "icon": "🎂",
     "match": [
       "age",
       "human",
@@ -22,9 +22,9 @@
     "desc": "Convert your dog's age to human years by breed and size."
   },
   {
-    "label": "Dog Breed Lifespan",
+    "label": "Breed Lifespan and Health",
     "url": "/dog-breed-lifespan-health/",
-    "icon": "🧮",
+    "icon": "🐕",
     "match": [
       "breed",
       "lifespan",
@@ -33,18 +33,18 @@
     "desc": "See typical lifespan and common health issues for your dog's breed."
   },
   {
-    "label": "Dog Calorie Calc",
+    "label": "Dog Calorie Calculator",
     "url": "/dog-calorie-calculator/",
-    "icon": "🧮",
+    "icon": "🍖",
     "match": [
       "calorie"
     ],
     "desc": "Find how many calories your dog needs each day to stay healthy."
   },
   {
-    "label": "Cost Owning Dog Cat",
+    "label": "Cost of Owning a Pet",
     "url": "/cost-of-owning-a-dog-cat/",
-    "icon": "🧮",
+    "icon": "💵",
     "match": [
       "cost",
       "owning",
