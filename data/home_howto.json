@@ -1,0 +1,31 @@
+{
+ "title": "How to clean and treat a dog bite wound",
+ "steps": [
+  {
+   "icon": "search",
+   "title": "Assess the wound first",
+   "text": "Check where the bite is, how deep it looks, whether bleeding is controlled, and who was bitten before you start cleaning."
+  },
+  {
+   "icon": "droplets",
+   "title": "Wash for five minutes",
+   "text": "Run the wound under clean running water for a full 5 minutes, using mild liquid soap and a clean cloth or gauze."
+  },
+  {
+   "icon": "hand",
+   "title": "Press to control bleeding",
+   "text": "Apply firm pressure with clean gauze for 10 to 15 minutes without peeking, adding more gauze on top if blood soaks through."
+  },
+  {
+   "icon": "bandage",
+   "title": "Bandage it loosely",
+   "text": "Cover the wound with a non-adherent pad and rolled gauze, protecting it from contamination without making the wrap too tight."
+  },
+  {
+   "icon": "stethoscope",
+   "title": "Get medical care quickly",
+   "text": "Seek medical evaluation within hours, not days, even for superficial bites, because a physician decides on antibiotics and whether to close the wound."
+  }
+ ],
+ "url": "/dog-bite-wound-care/"
+}
