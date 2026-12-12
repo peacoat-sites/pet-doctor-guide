@@ -1,5 +1,5 @@
 ---
-title: "How Often Should Dogs Get Rabies Vaccine? State Laws"
+title: "Dog Rabies Vaccine Laws by State (2026): Requirements, 1-Year vs 3-Year, and Exemptions"
 slug: "rabies-vaccine-laws-by-state"
 date: 2026-07-19
 author: "Amanda Foster"
