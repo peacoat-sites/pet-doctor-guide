@@ -1,0 +1,15 @@
+{
+ "steps": {
+  "title": "Collect a urine sample",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "Catch urine midstream",
+   "Aim for a couple tablespoons",
+   "Refrigerate and report the wait"
+  ],
+  "watch": {
+   "1": "The common mistake is waiting until the dog has already started antibiotics. Treatment can make the culture come back negative and muddy the picture."
+  }
+ }
+}
