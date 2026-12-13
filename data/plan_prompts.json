@@ -1,0 +1,116 @@
+{
+  "kicker": "Plan it with Claude",
+  "title": "Get a clear pet care plan in two minutes",
+  "intro": "Pick a goal, add a few details, and open a ready-made prompt in Claude. You get a plan built around your pet, written the way an experienced veterinary nurse would explain it.",
+  "note": "This plan is a starting point only; check it with your veterinarian (or an animal poison control service in an emergency) and with official sources such as AVMA, AAHA or WSAVA before acting.",
+  "plans": [
+    {
+      "key": "toxin",
+      "label": "Respond to something my pet ate",
+      "fields": [
+        {
+          "k": "pet",
+          "l": "Pet, age and weight",
+          "ph": "Dog, 4 years, 18 kg"
+        },
+        {
+          "k": "item",
+          "l": "What was eaten, how much, and when",
+          "ph": "About 100 g dark chocolate, 40 minutes ago"
+        },
+        {
+          "k": "signs",
+          "l": "Signs right now",
+          "ph": "None yet, or vomiting, restless, shaking"
+        },
+        {
+          "k": "where",
+          "l": "Country or region",
+          "ph": "Ohio, USA"
+        }
+      ],
+      "prompt": "Act as an experienced emergency veterinary nurse helping a worried pet owner. If my pet may be in danger, say so first and tell me to call a vet or poison helpline right away rather than keep reading.\n\nAbout my situation:\n- Pet, age and weight: {pet}\n- What was eaten, how much, and when: {item}\n- Signs right now: {signs}\n- Country or region: {where}\n\nGive me:\n1. A clear read on how urgent this is, and who to call first (my vet, the nearest emergency clinic, or an animal poison control line that serves my region), plus the exact information to have ready for that call.\n2. What I should and should not do in the next hour. Do not tell me to induce vomiting or give any home remedy or medication unless a vet or poison line instructs it.\n3. A checklist of details to gather now: packaging or ingredient labels, estimated amount, time eaten, my pet's weight, and any medicines my pet takes.\n4. Warning signs to watch over the next 24 to 72 hours, and which ones mean I go to an emergency clinic immediately.\n5. What the vet may do and the questions I should ask, including expected follow-up care.\n6. How to prevent this from happening again at home.\n\nFlag anything that needs a licensed veterinarian, and point me to official sources to check (such as a poison control service, AVMA or FDA). Ask me up to 3 questions first if something important is missing. Do not invent doses, toxicity figures, prices or rules; tell me where to check."
+    },
+    {
+      "key": "symptom",
+      "label": "Decide if my pet needs a vet",
+      "fields": [
+        {
+          "k": "pet",
+          "l": "Pet, age and breed",
+          "ph": "Cat, 7 years, domestic shorthair"
+        },
+        {
+          "k": "symptom",
+          "l": "What you are seeing",
+          "ph": "Vomiting twice a day, dog limping on back leg, blood in stool"
+        },
+        {
+          "k": "since",
+          "l": "How long it has been happening",
+          "ph": "Since yesterday morning"
+        },
+        {
+          "k": "other",
+          "l": "Eating, drinking, energy, medicines",
+          "ph": "Drinking normally, eating less, tired, no medication"
+        }
+      ],
+      "prompt": "Act as an experienced veterinary nurse doing a careful phone triage for a pet owner. You cannot diagnose my pet, so help me decide what to do and how to prepare.\n\nAbout my pet:\n- Pet, age and breed: {pet}\n- What I am seeing: {symptom}\n- How long: {since}\n- Eating, drinking, energy, medicines: {other}\n\nGive me:\n1. The red flags for this symptom and this species that mean I should go to an emergency vet now, and say plainly if anything I have described already matches one.\n2. A suggested urgency level (emergency now, same-day vet, book within a few days, or monitor at home) with the reasoning, noting that a vet makes the final call.\n3. The most common causes vets consider for this symptom, presented as things to discuss with my vet and not as a diagnosis.\n4. A simple log to keep over the next 24 hours: what to record, how often, and what photos or video to take.\n5. Which supportive steps at home are generally considered safe while I wait, and what I should never give (for example human medicines or unvetted home remedies).\n6. A vet visit prep sheet: what to bring, what history to share, and questions to ask about tests and treatment options.\n\nFlag anything that needs a licensed veterinarian, and point me to official sources to check (such as AVMA, AAHA or my vet's own guidance). Ask me up to 3 questions first if something important is missing. Do not invent doses, statistics, prices or rules; tell me where to check."
+    },
+    {
+      "key": "firstyear",
+      "label": "Plan my puppy or kitten's first year",
+      "fields": [
+        {
+          "k": "pet",
+          "l": "Pet, breed and age today",
+          "ph": "Puppy, Labrador mix, 9 weeks"
+        },
+        {
+          "k": "history",
+          "l": "Vet care so far",
+          "ph": "One vaccine at the shelter, dewormed, no microchip"
+        },
+        {
+          "k": "life",
+          "l": "Home and lifestyle",
+          "ph": "Apartment, dog parks, other pets at home"
+        },
+        {
+          "k": "where",
+          "l": "Country or region",
+          "ph": "Ontario, Canada"
+        }
+      ],
+      "prompt": "Act as a veterinary nurse who coaches new pet owners through the first year of preventive care.\n\nAbout my pet:\n- Pet, breed and age today: {pet}\n- Vet care so far: {history}\n- Home and lifestyle: {life}\n- Country or region: {where}\n\nGive me:\n1. A month-by-month timeline of vet visits and preventive care for the first year, showing what to ask my vet about at each stage. Separate core vaccines from lifestyle-based ones and explain which factors in my situation affect the choice.\n2. A parasite prevention overview (fleas, ticks, intestinal worms, and heartworm where relevant to my region) with the questions to ask my vet about timing and products. Do not recommend specific doses.\n3. A checklist for other milestones to discuss with my vet: microchipping, spay or neuter timing, dental care habits, socialization, and diet changes as my pet grows.\n4. A budgeting worksheet listing the categories of first-year costs and how to get real quotes from local clinics, without guessing prices.\n5. A short list of questions for the first vet visit, and signs in a young pet that mean I should call the vet or an emergency clinic right away.\n\nFlag anything that needs a licensed veterinarian, and point me to official sources to check (such as AAHA, WSAVA or AVMA guidelines, and local regulations for licensing and rabies). Ask me up to 3 questions first if something important is missing. Do not invent figures, prices or rules; tell me where to check."
+    },
+    {
+      "key": "food",
+      "label": "Fix my pet's food or weight",
+      "fields": [
+        {
+          "k": "pet",
+          "l": "Pet, age and breed",
+          "ph": "Dog, 6 years, beagle"
+        },
+        {
+          "k": "body",
+          "l": "Weight and body shape",
+          "ph": "14 kg, ribs hard to feel, vet has not weighed in a year"
+        },
+        {
+          "k": "diet",
+          "l": "Current food, treats and amounts",
+          "ph": "Dry kibble twice a day, 3 dental chews, table scraps"
+        },
+        {
+          "k": "issue",
+          "l": "Main concern",
+          "ph": "Overweight, sensitive stomach, wet vs dry, kidney disease"
+        }
+      ],
+      "prompt": "Act as a veterinary nurse with extra training in pet nutrition helping me improve my pet's diet.\n\nAbout my pet:\n- Pet, age and breed: {pet}\n- Weight and body shape: {body}\n- Current food, treats and amounts: {diet}\n- Main concern: {issue}\n\nGive me:\n1. How to check my pet's body condition at home (what to see and feel), and what to ask my vet to confirm, including a healthy target weight and whether any health problem could be involved.\n2. A review of my current diet: what to look for on the label (such as a complete and balanced statement and the manufacturer's nutrition support), and how to compare options for my concern, including wet versus dry or grain-free questions where relevant. Explain the trade-offs without naming one brand as the answer.\n3. A gradual transition plan if a change is appropriate, with a day-by-day outline and signs that mean I should slow down or call my vet.\n4. A feeding and treat plan: how to work out daily calories with my vet, how to measure portions, and how to count treats.\n5. An 8-week tracking sheet for weight, stool, appetite and energy, with checkpoints for when to re-weigh and when to report back to my vet.\n6. Red flags (for example vomiting, refusing food, rapid weight change, or increased thirst) that mean I should see a vet promptly.\n\nFlag anything that needs a licensed veterinarian, especially for pets with medical conditions such as kidney disease, and point me to official sources to check (such as WSAVA nutrition guidelines, AAFCO, or my vet). Ask me up to 3 questions first if something important is missing. Do not invent calorie figures, prices or rules; tell me where to check."
+    }
+  ]
+}
