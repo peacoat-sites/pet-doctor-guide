@@ -1,5 +1,5 @@
 ---
-title: "Why Your Dog Fears Nail Trimming, And How to Help"
+title: "Why Your Dog Fears Nail Trimming and How to Help"
 date: 2026-06-12T19:24:57.123155+00:00
 googlebot_noindex: true
 draft: false

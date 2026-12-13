@@ -1,5 +1,5 @@
 ---
-title: "40 Days to Recovery: Recognizing Dog Pneumonia Signs"
+title: "Dog Pneumonia: Signs to Watch For and Recovery Time"
 date: 2026-11-17T00:52:18.019950+00:00
 draft: false
 description: "Learn to spot pneumonia symptoms in dogs early. Discover warning signs, when to seek veterinary care, and what recovery typically involves."
