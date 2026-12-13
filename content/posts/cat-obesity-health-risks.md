@@ -6,7 +6,7 @@ draft: true
 description: "Cat obesity increases risks of diabetes, joint problems, heart disease, and shortened lifespan. Learn how to keep your cat healthy and at ideal weight."
 image: "/img/heroes/32198599.jpg"
 categories: ["Nutrition"]
-tags: ["obesity", "health", "risks"]
+tags: ["weight management", "cat health", "diabetes"]
 slug: "cat-obesity-health-risks"
 affiliate_disclosure: true
 faqs:

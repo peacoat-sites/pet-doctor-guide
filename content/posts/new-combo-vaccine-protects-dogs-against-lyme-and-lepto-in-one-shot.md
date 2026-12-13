@@ -6,7 +6,7 @@ draft: true
 description: "Discover the new combo vaccine that shields your dog from both Lyme disease and leptospirosis in a single shot, simplifying protection and boosting your pet's h"
 image: "/img/heroes/7582551.jpg"
 categories: ["trending"]
-tags: ["combo", "vaccine", "protects", "dogs", "against"]
+tags: ["vaccinations", "tick-borne disease", "infectious disease"]
 author: "Tom Harris"
 author_slug: "tom-harris"
 author_title: "Exotic Pets"

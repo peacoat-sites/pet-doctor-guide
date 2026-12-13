@@ -5,7 +5,7 @@ draft: false
 description: "Cat sneezing a lot is usually an upper respiratory infection, but household irritants and dental disease can also be to blame. See when to call the vet."
 image: "/img/heroes/24821709.jpg"
 categories: ["Symptoms"]
-tags: ["sneezing"]
+tags: ["respiratory problems", "cat health", "dental care"]
 author: "James Whitfield"
 author_slug: "james-whitfield"
 author_title: "Pet Nutrition"

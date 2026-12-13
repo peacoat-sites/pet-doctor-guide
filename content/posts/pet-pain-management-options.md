@@ -7,7 +7,7 @@ draft: true
 description: "Explore evidence-based pain relief options for pets, from medications to physical therapy. Help your animal feel better today."
 image: "/img/heroes/7470634.jpg"
 categories: ["Common Conditions"]
-tags: ["pain", "management", "options"]
+tags: ["pain relief", "pet medications", "joint problems"]
 author: "Rachel Sanders"
 author_slug: "rachel-sanders"
 author_title: "Pet First Aid"

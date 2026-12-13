@@ -6,7 +6,7 @@ draft: true
 description: "Find out why your dog is limping, from minor injuries to serious conditions, and discover the best treatment options to help your pet recover quickly and safely"
 image: "/img/heroes/14791463.jpg"
 categories: ["Symptoms"]
-tags: ["limping", "causes", "treatment"]
+tags: ["joint problems", "pain relief"]
 slug: "dog-limping-causes-treatment"
 affiliate_disclosure: true
 faqs:

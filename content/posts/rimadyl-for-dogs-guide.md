@@ -6,7 +6,7 @@ draft: false
 description: "Learn how Rimadyl helps dogs manage pain and inflammation, proper dosing, side effects to watch for, and when to call your vet."
 image: "/img/heroes/6235650.jpg"
 categories: ["Medications"]
-tags: ["rimadyl", "dogs", "guide"]
+tags: ["pain relief", "pet medications", "dog health"]
 author: "Michelle Chen"
 author_slug: "michelle-chen"
 author_title: "Cat Behavior"

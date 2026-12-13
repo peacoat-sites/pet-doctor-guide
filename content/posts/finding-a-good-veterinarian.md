@@ -6,7 +6,7 @@ draft: true
 description: "Find tips on choosing the right vet for your pet. Learn what to look for, questions to ask, and how to ensure your furry friend gets the best possible care."
 image: "/img/heroes/6235232.jpg"
 categories: ["Vet Visits"]
-tags: ["finding", "good", "veterinarian"]
+tags: ["vet visits", "pet costs"]
 slug: "finding-a-good-veterinarian"
 affiliate_disclosure: true
 faqs:

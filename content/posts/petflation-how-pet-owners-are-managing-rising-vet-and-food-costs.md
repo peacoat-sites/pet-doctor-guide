@@ -5,7 +5,7 @@ draft: false
 description: "Petflation hits pet owners hard. Discover practical strategies for managing rising veterinary bills and pet food costs without compromising your pet's health an"
 image: "/img/heroes/6235650.jpg"
 categories: ["trending"]
-tags: ["petflation:", "owners", "managing", "rising", "food"]
+tags: ["pet costs", "pet nutrition", "vet visits"]
 author: "Tom Harris"
 author_slug: "tom-harris"
 author_title: "Exotic Pets"

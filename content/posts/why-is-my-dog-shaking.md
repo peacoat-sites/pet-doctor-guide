@@ -7,7 +7,7 @@ draft: true
 description: "Discover the most common reasons dogs shake or tremble, from cold and excitement to pain and illness, and learn when to call your vet."
 image: "/img/heroes/7210319.jpg"
 categories: ["Symptoms"]
-tags: ["shaking"]
+tags: ["dog health", "pain relief", "vet visits"]
 author: "James Whitfield"
 author_slug: "james-whitfield"
 author_title: "Pet Nutrition"

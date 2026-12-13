@@ -6,7 +6,7 @@ draft: true
 description: "Regular dog annual exams catch health issues early. Learn what to expect, how to prepare, and why yearly vet visits are vital for your dog's long-term health."
 image: "/img/heroes/7474855.jpg"
 categories: ["Preventive Care"]
-tags: ["annual", "physical", "exam", "guide"]
+tags: ["vet visits", "dog health"]
 slug: "dog-annual-physical-exam-guide"
 affiliate_disclosure: true
 faqs:

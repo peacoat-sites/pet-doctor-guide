@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to identify and treat ear mites in dogs at home and when to see a vet. Effective remedies and prevention tips."
 image: "/img/heroes/6125775.jpg"
 categories: ["Common Conditions"]
-tags: ["treat", "mites", "dogs"]
+tags: ["ear problems", "parasite prevention", "dog health"]
 author: "Karen Lopez"
 author_slug: "karen-lopez"
 author_title: "Dog Behavior"

@@ -7,7 +7,7 @@ draft: true
 description: "Learn how anaplasmosis affects dogs and what to expect during treatment. Early diagnosis and antibiotics are critical for recovery."
 image: "/img/heroes/6816871.jpg"
 categories: ["Infectious Disease"]
-tags: ["anaplasmosis", "dogs", "treatment"]
+tags: ["tick-borne disease", "dog health", "infectious disease"]
 author: "Amanda Foster"
 author_slug: "amanda-foster"
 author_title: "Pet Health"

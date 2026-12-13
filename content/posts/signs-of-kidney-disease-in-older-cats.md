@@ -6,7 +6,7 @@ draft: true
 description: "Discover the key signs of kidney disease in older cats, including increased thirst, weight loss, and lethargy. Early detection can help protect your cats health"
 image: "/img/heroes/1323326.jpg"
 categories: ["Common Conditions"]
-tags: ["signs", "kidney", "disease", "older", "cats"]
+tags: ["kidney disease", "cat health", "senior pets"]
 slug: "signs-of-kidney-disease-in-older-cats"
 affiliate_disclosure: true
 faqs:

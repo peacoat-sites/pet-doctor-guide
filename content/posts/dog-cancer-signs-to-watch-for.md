@@ -7,7 +7,7 @@ draft: true
 description: "Learn the warning signs of dog cancer and what pet owners need to know about detection, treatment costs, and when to see a vet."
 image: "/img/heroes/6816858.jpg"
 categories: ["Common Conditions"]
-tags: ["cancer", "signs", "watch"]
+tags: ["cancer", "dog health"]
 author: "Amanda Foster"
 author_slug: "amanda-foster"
 author_title: "Pet Health"

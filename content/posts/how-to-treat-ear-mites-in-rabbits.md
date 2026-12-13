@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to identify and treat ear mites in rabbits, including effective home remedies and when to see a veterinarian for relief."
 image: "/img/heroes/31114806.jpg"
 categories: ["Common Conditions"]
-tags: ["treat", "mites", "rabbits"]
+tags: ["ear problems", "parasite prevention"]
 author: "Michelle Chen"
 author_slug: "michelle-chen"
 author_title: "Cat Behavior"

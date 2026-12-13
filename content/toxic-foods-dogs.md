@@ -5,7 +5,7 @@ date: 2026-06-10
 author: "Amanda Foster"
 slug: "foods-toxic-to-dogs"
 categories: ["Pet Safety"]
-tags: ["dog safety", "toxic foods", "pet poison", "what dogs can't eat"]
+tags: ["toxic substances", "dog health", "pet nutrition"]
 faqs:
   - q: "What is the most toxic food for dogs?"
     a: "Xylitol (a sweetener in sugar-free products), grapes and raisins, and certain mushrooms are among the most acutely toxic foods for dogs. Even tiny amounts of xylitol can cause life-threatening hypoglycemia and liver failure."

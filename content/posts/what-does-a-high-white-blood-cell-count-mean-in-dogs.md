@@ -7,7 +7,7 @@ draft: false
 description: "Learn what elevated white blood cells mean for your dog's health, common causes like infection and inflammation, and when to see your vet."
 image: "/img/heroes/6235114.jpg"
 categories: ["Diagnostics"]
-tags: ["what", "does", "high", "white", "blood"]
+tags: ["diagnostics", "infectious disease", "dog health"]
 author: "James Whitfield"
 author_slug: "james-whitfield"
 author_title: "Pet Nutrition"

@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to treat dog eye infections at home and when to see a vet. Discover symptoms, causes, and safe treatment options for your dogs eyes."
 image: "/img/heroes/35511914.jpg"
 categories: ["Eye Health"]
-tags: ["infection", "treatment"]
+tags: ["eye problems", "infectious disease"]
 author: "Rachel Sanders"
 author_slug: "rachel-sanders"
 author_title: "Pet First Aid"

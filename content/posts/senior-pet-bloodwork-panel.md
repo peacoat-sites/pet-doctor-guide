@@ -6,7 +6,7 @@ draft: true
 description: "Regular bloodwork panels help detect hidden health issues in aging pets early. Learn what tests are included, what they reveal, and how often seniors should be "
 image: "/img/heroes/6285363.jpg"
 categories: ["Diagnostics"]
-tags: ["senior", "bloodwork", "panel"]
+tags: ["senior pets", "diagnostics"]
 slug: "senior-pet-bloodwork-panel"
 affiliate_disclosure: true
 faqs:

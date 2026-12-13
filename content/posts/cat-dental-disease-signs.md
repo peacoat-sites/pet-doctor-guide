@@ -6,7 +6,7 @@ draft: true
 description: "Spot the early signs of cat dental disease before pain sets in. Learn what to look for, from bad breath to red gums, to protect your cat's oral health."
 image: "/img/heroes/37197801.jpg"
 categories: ["Dental Health"]
-tags: ["dental", "disease", "signs"]
+tags: ["dental care", "cat health"]
 slug: "cat-dental-disease-signs"
 affiliate_disclosure: true
 faqs:

@@ -7,7 +7,7 @@ draft: true
 description: "Learn about feline immunodeficiency virus in cats, how it spreads, treatment options, and how to help infected cats live longer, healthier lives."
 image: "/img/heroes/39626.jpg"
 categories: ["Infectious Disease"]
-tags: ["cats", "explained"]
+tags: ["infectious disease", "cat health"]
 author: "Rachel Sanders"
 author_slug: "rachel-sanders"
 author_title: "Pet First Aid"

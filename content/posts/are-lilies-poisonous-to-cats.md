@@ -7,7 +7,7 @@ draft: true
 description: "Lilies are highly toxic to cats and can cause serious kidney damage. Learn which lily types are most dangerous and how to protect your pet."
 image: "/img/heroes/15549153.jpg"
 categories: ["Behavior"]
-tags: ["lilies", "poisonous", "cats"]
+tags: ["toxic substances", "cat health", "kidney disease"]
 author: "Rachel Sanders"
 author_slug: "rachel-sanders"
 author_title: "Pet First Aid"

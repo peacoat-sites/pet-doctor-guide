@@ -6,7 +6,7 @@ draft: true
 description: "Help your pup feel better fast with these safe and effective dog diarrhea home remedies, including bland diets, probiotics, and hydration tips."
 image: "/img/heroes/1000602.jpg"
 categories: ["Symptoms"]
-tags: ["diarrhea", "home", "remedies"]
+tags: ["digestive problems", "dog health"]
 slug: "dog-diarrhea-home-remedies"
 affiliate_disclosure: true
 faqs:

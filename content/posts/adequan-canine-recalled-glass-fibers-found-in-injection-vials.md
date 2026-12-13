@@ -6,7 +6,7 @@ draft: true
 description: "Adequan Canine recalled due to glass fibers discovered in injection vials. Learn about the safety issue, affected batches, and what pet owners should know."
 image: "/img/heroes/6235116.jpg"
 categories: ["trending"]
-tags: ["adequan", "canine", "recalled:", "glass", "fibers"]
+tags: ["pet medications", "joint problems", "dog health"]
 author: "Tom Harris"
 author_slug: "tom-harris"
 author_title: "Exotic Pets"

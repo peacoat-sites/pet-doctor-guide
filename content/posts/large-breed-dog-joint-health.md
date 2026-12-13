@@ -6,7 +6,7 @@ draft: true
 description: "Help your large breed dog stay active and pain-free with expert tips on joint health, nutrition, supplements, and exercise for breeds like Labs and Shepherds."
 image: "/img/heroes/18058228.jpg"
 categories: ["Breed Info"]
-tags: ["large", "breed", "joint", "health"]
+tags: ["joint problems", "breed health", "pet nutrition"]
 author: "Michelle Chen"
 author_slug: "michelle-chen"
 author_title: "Cat Behavior"

@@ -6,7 +6,7 @@ draft: true
 description: "Learn effective separation anxiety dog treatment options including training techniques, calming aids, and vet advice to help your dog feel safe when alone."
 image: "/img/heroes/12388486.jpg"
 categories: ["Behavior"]
-tags: ["separation", "anxiety", "dogs", "treatment"]
+tags: ["behavior problems", "dog health"]
 author: "James Whitfield"
 author_slug: "james-whitfield"
 author_title: "Pet Nutrition"

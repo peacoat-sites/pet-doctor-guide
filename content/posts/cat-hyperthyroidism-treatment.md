@@ -6,7 +6,7 @@ draft: true
 description: "Discover effective cat hyperthyroidism treatments including medication, radioactive iodine therapy, surgery, and dietary options to help your cat live a longer,"
 image: "/img/heroes/20548841.jpg"
 categories: ["Common Conditions"]
-tags: ["hyperthyroidism", "treatment"]
+tags: ["hormone disorders", "cat health", "pet medications"]
 slug: "cat-hyperthyroidism-treatment"
 affiliate_disclosure: true
 faqs:

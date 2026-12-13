@@ -6,7 +6,7 @@ draft: true
 description: "Help your dog maintain a healthy weight with our comprehensive guide covering nutrition, exercise, and veterinary tips for optimal canine health."
 image: "/img/heroes/33370635.jpg"
 categories: ["Nutrition"]
-tags: ["weight", "management", "guide"]
+tags: ["weight management", "pet nutrition"]
 slug: "dog-weight-management-guide"
 affiliate_disclosure: true
 faqs:

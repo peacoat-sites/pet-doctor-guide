@@ -6,7 +6,7 @@ draft: true
 description: "Discover the best high protein dog foods for weight loss to help your pup shed pounds, build lean muscle, and stay energized with our top picks."
 image: "/img/heroes/8434633.jpg"
 categories: ["Nutrition"]
-tags: ["best", "high", "protein", "food", "weight"]
+tags: ["pet nutrition", "weight management", "dog health"]
 slug: "best-high-protein-dog-food-for-weight-loss"
 affiliate_disclosure: true
 faqs:

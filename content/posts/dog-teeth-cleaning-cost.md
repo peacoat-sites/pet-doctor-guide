@@ -6,7 +6,7 @@ draft: true
 description: "Learn how much dog teeth cleaning costs, what factors affect the price, and how to keep your pup's smile healthy without breaking the bank."
 image: "/img/heroes/7788597.jpg"
 categories: ["Dental Health"]
-tags: ["teeth", "cleaning", "cost"]
+tags: ["dental care", "pet costs"]
 slug: "dog-teeth-cleaning-cost"
 affiliate_disclosure: true
 faqs:

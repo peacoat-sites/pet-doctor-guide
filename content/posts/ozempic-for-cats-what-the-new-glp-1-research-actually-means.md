@@ -6,7 +6,7 @@ draft: true
 description: "Vets are exploring GLP-1 drugs like Ozempic for cats. Learn what the latest research actually shows about safety, weight loss, and what it means for your pet."
 image: "/img/heroes/7129043.jpg"
 categories: ["trending"]
-tags: ["ozempic", "cats:", "what", "glp-1", "research"]
+tags: ["weight management", "cat health", "pet medications"]
 author: "Karen Lopez"
 author_slug: "karen-lopez"
 author_title: "Dog Behavior"

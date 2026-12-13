@@ -6,7 +6,7 @@ draft: true
 description: "Regular vet visits keep your dog healthy and happy. Learn how often puppies, adult dogs, and seniors should see the vet and what to expect at each checkup."
 image: "/img/heroes/7469229.jpg"
 categories: ["Preventive Care"]
-tags: ["often", "should"]
+tags: ["vet visits", "dog health", "senior pets"]
 slug: "how-often-should-dog-go-to-vet"
 affiliate_disclosure: true
 faqs:

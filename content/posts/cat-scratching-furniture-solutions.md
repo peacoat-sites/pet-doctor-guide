@@ -6,7 +6,7 @@ draft: true
 description: "Discover effective cat scratching furniture solutions to protect your home. Learn why cats scratch and how to redirect this natural behavior today."
 image: "/img/heroes/38321659.jpg"
 categories: ["Behavior"]
-tags: ["scratching", "furniture", "solutions"]
+tags: ["behavior problems", "cat health"]
 author: "Rachel Sanders"
 author_slug: "rachel-sanders"
 author_title: "Pet First Aid"

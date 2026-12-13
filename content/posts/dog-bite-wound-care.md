@@ -6,7 +6,7 @@ draft: false
 description: "Learn how to properly clean and treat a dog bite wound at home, when to seek medical care, and how to reduce the risk of infection and complications."
 image: "/img/heroes/6519904.jpg"
 categories: ["Emergency Care"]
-tags: ["bite", "wound", "care"]
+tags: ["emergency care", "dog health"]
 slug: "dog-bite-wound-care"
 affiliate_disclosure: true
 faqs:

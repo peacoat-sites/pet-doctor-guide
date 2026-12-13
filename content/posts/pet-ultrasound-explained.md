@@ -6,7 +6,7 @@ draft: true
 description: "Discover how pet ultrasound works, what to expect during the procedure, and how this safe, painless imaging tool helps vets diagnose your animals health issues."
 image: "/img/heroes/7089291.jpg"
 categories: ["Diagnostics"]
-tags: ["ultrasound", "explained"]
+tags: ["diagnostics", "vet visits"]
 slug: "pet-ultrasound-explained"
 affiliate_disclosure: true
 faqs:

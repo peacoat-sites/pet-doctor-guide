@@ -6,7 +6,7 @@ draft: true
 description: "Raw pet food recalls are increasing due to bacterial contamination risks. Learn what recalls mean for your pet, how to check affected products, and steps to kee"
 image: "/img/heroes/7980680.jpg"
 categories: ["trending"]
-tags: ["food", "recalls", "piling", "what", "owners"]
+tags: ["pet food recalls", "pet nutrition", "infectious disease"]
 author: "Tom Harris"
 author_slug: "tom-harris"
 author_title: "Exotic Pets"

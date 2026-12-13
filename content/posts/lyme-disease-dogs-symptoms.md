@@ -6,7 +6,7 @@ draft: true
 description: "Learn to recognize Lyme disease symptoms in dogs including lameness, fever, fatigue, and joint swelling so you can get your pup treated fast."
 image: "/img/heroes/6604130.jpg"
 categories: ["Infectious Disease"]
-tags: ["lyme", "disease", "dogs", "symptoms"]
+tags: ["tick-borne disease", "joint problems", "dog health"]
 author: "Michelle Chen"
 author_slug: "michelle-chen"
 author_title: "Cat Behavior"

@@ -6,7 +6,7 @@ draft: true
 description: "Learn about dog ACL surgery recovery time, typical costs, and what to expect during rehabilitation to help your pet heal faster and get back on their feet."
 image: "/img/heroes/30810890.jpg"
 categories: ["Surgery"]
-tags: ["surgery", "recovery", "time", "cost"]
+tags: ["surgery recovery", "joint problems", "pet costs"]
 slug: "dog-acl-surgery-recovery-time-and-cost"
 affiliate_disclosure: true
 author: "Michelle Chen"

@@ -5,7 +5,7 @@ draft: false
 description: "Learn what causes bloody diarrhea in dogs, from dietary issues to serious conditions, and find out when you need veterinary care."
 image: "/img/heroes/128817.jpg"
 categories: ["Emergency Care"]
-tags: ["does", "have", "diarrhea", "with", "blood"]
+tags: ["digestive problems", "dog health", "vet visits"]
 author: "Amanda Foster"
 author_slug: "amanda-foster"
 author_title: "Pet Health"

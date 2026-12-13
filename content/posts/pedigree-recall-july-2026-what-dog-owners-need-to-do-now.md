@@ -6,7 +6,7 @@ draft: true
 description: "Pedigree dog food recall July 2026: Learn what products are affected, potential health risks, and immediate steps dog owners should take to protect their pets."
 image: "/img/heroes/8434641.jpg"
 categories: ["trending"]
-tags: ["pedigree", "recall", "july", "2026:", "what"]
+tags: ["pet food recalls", "dog health", "pet nutrition"]
 author: "Tom Harris"
 author_slug: "tom-harris"
 author_title: "Exotic Pets"

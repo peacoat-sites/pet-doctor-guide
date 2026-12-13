@@ -7,7 +7,7 @@ draft: true
 description: "Learn about inflammatory bowel disease in dogs, treatment costs from $800-$3,000, and how diet changes help manage symptoms effectively."
 image: "/img/heroes/6578842.jpg"
 categories: ["Common Conditions"]
-tags: ["inflammatory", "bowel", "disease", "dogs"]
+tags: ["digestive problems", "dog health", "pet costs"]
 author: "Amanda Foster"
 author_slug: "amanda-foster"
 author_title: "Pet Health"

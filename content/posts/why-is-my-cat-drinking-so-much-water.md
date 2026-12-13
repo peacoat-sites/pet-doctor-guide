@@ -7,7 +7,7 @@ draft: true
 description: "Learn why your cat is drinking excessive water and when it signals a serious health problem like diabetes or kidney disease."
 image: "/img/heroes/723130.jpg"
 categories: ["Symptoms"]
-tags: ["drinking", "much", "water"]
+tags: ["diabetes", "kidney disease", "cat health"]
 author: "Amanda Foster"
 author_slug: "amanda-foster"
 author_title: "Pet Health"

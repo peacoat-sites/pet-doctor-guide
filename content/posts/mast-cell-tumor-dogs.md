@@ -7,7 +7,7 @@ draft: false
 description: "Learn what mast cell tumors are in dogs, how vets diagnose them, and what treatment options can help your pet live longer."
 image: "/img/heroes/6235017.jpg"
 categories: ["Common Conditions"]
-tags: ["mast", "cell", "tumor", "dogs"]
+tags: ["cancer", "dog health"]
 author: "James Whitfield"
 author_slug: "james-whitfield"
 author_title: "Pet Nutrition"

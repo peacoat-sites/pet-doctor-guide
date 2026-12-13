@@ -5,7 +5,7 @@ draft: false
 description: "Learn why grapes are dangerous for dogs, what symptoms to watch for, and what to do if your dog eats them."
 image: "/img/heroes/5529562.jpg"
 categories: ["Behavior"]
-tags: ["grapes", "toxic", "dogs"]
+tags: ["toxic substances", "dog health", "emergency care"]
 author: "Rachel Sanders"
 author_slug: "rachel-sanders"
 author_title: "Pet First Aid"

@@ -7,7 +7,7 @@ draft: true
 description: "Learn the essential stages of puppy socialization from 12 to 18 weeks. Expert tips for raising confident, well-adjusted dogs."
 image: "/img/heroes/9471937.jpg"
 categories: ["Behavior"]
-tags: ["puppy", "socialization", "guide"]
+tags: ["behavior problems", "dog health"]
 author: "Michelle Chen"
 author_slug: "michelle-chen"
 author_title: "Cat Behavior"

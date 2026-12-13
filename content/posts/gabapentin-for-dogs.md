@@ -6,7 +6,7 @@ draft: true
 description: "Learn how gabapentin helps dogs manage pain, anxiety, and seizures. Discover proper dosing, side effects, and what to expect from this medication."
 image: "/img/heroes/6235124.jpg"
 categories: ["Medications"]
-tags: ["gabapentin", "dogs"]
+tags: ["pain relief", "pet medications", "dog health"]
 author: "James Whitfield"
 author_slug: "james-whitfield"
 author_title: "Pet Nutrition"

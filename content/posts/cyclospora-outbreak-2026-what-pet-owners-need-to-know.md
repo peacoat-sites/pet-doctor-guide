@@ -7,7 +7,7 @@ draft: true
 description: "Cyclospora Outbreak 2026: What Pet Owners Need to Know. Learn how to protect your pets from cyclospora, recognize symptoms, and prevent transmission at home."
 image: "/img/heroes/6927894.jpg"
 categories: ["trending"]
-tags: ["cyclospora", "outbreak", "2026:", "what", "owners"]
+tags: ["infectious disease", "digestive problems"]
 author: "Karen Lopez"
 author_slug: "karen-lopez"
 author_title: "Dog Behavior"

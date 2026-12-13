@@ -5,7 +5,7 @@ draft: false
 description: "Discover pet insurance plans that cover pre-existing conditions. Compare options, eligibility requirements, and find the right policy for your pet's health need"
 image: "/img/heroes/6234608.jpg"
 categories: ["trending"]
-tags: ["insurance", "that", "covers", "existing", "conditions"]
+tags: ["pet insurance", "pet costs"]
 author: "Karen Lopez"
 author_slug: "karen-lopez"
 author_title: "Dog Behavior"

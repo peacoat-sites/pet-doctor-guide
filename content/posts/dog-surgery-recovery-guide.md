@@ -6,7 +6,7 @@ draft: true
 description: "Help your dog heal faster with our complete surgery recovery guide. Learn post-op care tips, pain management, and when to call your vet for peace of mind."
 image: "/img/heroes/14336463.jpg"
 categories: ["Surgery"]
-tags: ["surgery", "recovery", "guide"]
+tags: ["surgery recovery", "pain relief"]
 slug: "dog-surgery-recovery-guide"
 affiliate_disclosure: true
 faqs:

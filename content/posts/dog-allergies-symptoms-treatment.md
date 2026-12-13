@@ -6,7 +6,7 @@ draft: true
 description: "Dog allergies can cause itching, rashes, and ear infections. Learn to identify symptoms in your pet and discover effective treatment options from your vet."
 image: "/img/heroes/9365733.jpg"
 categories: ["Common Conditions"]
-tags: ["allergies", "symptoms", "treatment"]
+tags: ["skin problems", "ear problems", "dog health"]
 slug: "dog-allergies-symptoms-treatment"
 affiliate_disclosure: true
 faqs:

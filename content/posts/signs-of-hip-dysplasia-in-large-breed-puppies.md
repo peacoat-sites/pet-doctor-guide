@@ -6,7 +6,7 @@ draft: true
 description: "Learn the early signs of hip dysplasia in large breed puppies so you can get your dog the help they need before joint damage worsens."
 image: "/img/heroes/37197497.jpg"
 categories: ["Orthopedic"]
-tags: ["signs", "dysplasia", "large", "breed", "puppies"]
+tags: ["joint problems", "breed health", "dog health"]
 author: "Amanda Foster"
 author_slug: "amanda-foster"
 author_title: "Pet Health"

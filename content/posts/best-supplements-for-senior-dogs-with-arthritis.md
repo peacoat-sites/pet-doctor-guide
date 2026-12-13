@@ -6,7 +6,7 @@ draft: true
 description: "Help your aging dog move comfortably again. Discover the best supplements for senior dogs with arthritis, including glucosamine, fish oil, and more vet-recommen"
 image: "/img/heroes/35127942.jpg"
 categories: ["Senior Pets"]
-tags: ["best", "supplements", "senior", "dogs", "with"]
+tags: ["joint problems", "senior pets", "pet nutrition"]
 slug: "best-supplements-for-senior-dogs-with-arthritis"
 affiliate_disclosure: true
 faqs:

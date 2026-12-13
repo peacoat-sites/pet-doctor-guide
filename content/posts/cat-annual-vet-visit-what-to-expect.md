@@ -6,7 +6,7 @@ draft: true
 description: "Learn what happens during your cat's annual vet visit, from physical exams and vaccinations to bloodwork and parasite prevention, so you can feel fully prepared"
 image: "/img/heroes/6130974.jpg"
 categories: ["Preventive Care"]
-tags: ["annual", "visit", "what", "expect"]
+tags: ["vet visits", "vaccinations", "cat health"]
 slug: "cat-annual-vet-visit-what-to-expect"
 affiliate_disclosure: true
 faqs:

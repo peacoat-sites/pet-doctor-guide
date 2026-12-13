@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to protect your cats from feline leukemia virus with vaccines, testing, and safe housing practices to keep your feline companions healthy."
 image: "/img/heroes/6816869.jpg"
 categories: ["Infectious Disease"]
-tags: ["felv", "cats", "prevention"]
+tags: ["infectious disease", "vaccinations"]
 author: "Rachel Sanders"
 author_slug: "rachel-sanders"
 author_title: "Pet First Aid"

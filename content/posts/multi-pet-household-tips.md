@@ -6,7 +6,7 @@ draft: true
 description: "Keep dogs, cats, and small pets happy under one roof with feeding, space, and intro tips that reduce stress for every animal in your home."
 image: "/img/heroes/16440218.jpg"
 categories: ["Behavior"]
-tags: ["multi-pet", "household", "tips"]
+tags: ["behavior problems", "pet nutrition"]
 author: "James Whitfield"
 author_slug: "james-whitfield"
 author_title: "Pet Nutrition"

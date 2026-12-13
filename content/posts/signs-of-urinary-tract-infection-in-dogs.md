@@ -5,7 +5,7 @@ draft: false
 description: "Learn the warning signs of UTIs in dogs, including frequent urination, accidents indoors, and blood in urine. Early detection helps prevent complications."
 image: "/img/heroes/17892249.jpg"
 categories: ["Symptoms"]
-tags: ["signs", "urinary", "tract", "infection", "dogs"]
+tags: ["urinary tract infections", "dog health"]
 author: "James Whitfield"
 author_slug: "james-whitfield"
 author_title: "Pet Nutrition"

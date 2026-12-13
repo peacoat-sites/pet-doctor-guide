@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to brush a dog's teeth that hates it with gentle techniques, tasty toothpaste, and a step-by-step approach that makes the process stress-free for you "
 image: "/img/heroes/6816865.jpg"
 categories: ["Dental Health"]
-tags: ["brush", "dog's", "teeth", "that", "hates"]
+tags: ["dental care", "behavior problems"]
 author: "James Whitfield"
 author_slug: "james-whitfield"
 author_title: "Pet Nutrition"

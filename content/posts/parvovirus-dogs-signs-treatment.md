@@ -7,7 +7,7 @@ draft: true
 description: "Learn the 10 early warning signs of parvovirus in dogs, how 48-hour treatment windows matter, and what vets do to save your dog's life."
 image: "/img/heroes/6235650.jpg"
 categories: ["Infectious Disease"]
-tags: ["parvovirus", "dogs", "signs", "treatment"]
+tags: ["infectious disease", "dog health", "vaccinations"]
 author: "Michelle Chen"
 author_slug: "michelle-chen"
 author_title: "Cat Behavior"

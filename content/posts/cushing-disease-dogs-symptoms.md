@@ -7,7 +7,7 @@ draft: true
 description: "Learn the key symptoms of Cushing disease in dogs, how vets diagnose it, and treatment options that help dogs live longer, healthier lives."
 image: "/img/heroes/7470634.jpg"
 categories: ["Common Conditions"]
-tags: ["cushing", "disease", "dogs", "symptoms"]
+tags: ["hormone disorders", "dog health", "diagnostics"]
 author: "Michelle Chen"
 author_slug: "michelle-chen"
 author_title: "Cat Behavior"

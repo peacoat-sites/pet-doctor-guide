@@ -6,7 +6,7 @@ draft: true
 description: "Help your kitten thrive with our complete first-year vet schedule guide covering vaccinations, deworming, spaying or neutering, and essential wellness checkups."
 image: "/img/heroes/34698791.jpg"
 categories: ["Preventive Care"]
-tags: ["kitten", "schedule", "first", "year"]
+tags: ["vaccinations", "vet visits", "cat health"]
 slug: "kitten-vet-schedule-first-year"
 affiliate_disclosure: true
 faqs:

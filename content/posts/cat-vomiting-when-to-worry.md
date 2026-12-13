@@ -6,7 +6,7 @@ draft: true
 description: "Wondering if your cat's vomiting is serious? Learn the warning signs, common causes, and when to call your vet to keep your feline friend safe and healthy."
 image: "/img/heroes/10790434.jpg"
 categories: ["Symptoms"]
-tags: ["vomiting", "when", "worry"]
+tags: ["digestive problems", "emergency care", "cat health"]
 slug: "cat-vomiting-when-to-worry"
 affiliate_disclosure: true
 faqs:

@@ -5,7 +5,7 @@ draft: false
 description: "Learn the early warning signs of arthritis in dogs, including limping, stiffness, and behavioral changes. Spot joint pain before it worsens."
 image: "/img/heroes/35103604.jpg"
 categories: ["Symptoms"]
-tags: ["signs", "arthritis", "dogs"]
+tags: ["joint problems", "pain relief", "dog health"]
 author: "Rachel Sanders"
 author_slug: "rachel-sanders"
 author_title: "Pet First Aid"

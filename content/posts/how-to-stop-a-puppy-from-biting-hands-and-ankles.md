@@ -7,7 +7,7 @@ draft: true
 description: "Learn 10 effective training techniques to stop your puppy from biting hands and ankles. Proven methods for redirecting puppy biting behavior."
 image: "/img/heroes/15322829.jpg"
 categories: ["Behavior"]
-tags: ["stop", "puppy", "from", "biting", "hands"]
+tags: ["behavior problems", "dog health"]
 author: "Amanda Foster"
 author_slug: "amanda-foster"
 author_title: "Pet Health"

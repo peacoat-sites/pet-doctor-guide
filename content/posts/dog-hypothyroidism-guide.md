@@ -7,7 +7,7 @@ draft: true
 description: "Learn how to identify and treat canine hypothyroidism. Discover why early detection matters and what medication costs to expect for your dog."
 image: "/img/heroes/6235240.jpg"
 categories: ["Common Conditions"]
-tags: ["hypothyroidism", "guide"]
+tags: ["hormone disorders", "pet medications"]
 author: "Michelle Chen"
 author_slug: "michelle-chen"
 author_title: "Cat Behavior"

@@ -6,7 +6,7 @@ draft: false
 description: "Learn how to manage diabetes in cats with insulin, including dosing tips, monitoring blood sugar, and keeping your cat healthy and comfortable."
 image: "/img/heroes/33585487.jpg"
 categories: ["Common Conditions"]
-tags: ["manage", "diabetes", "cats", "with", "insulin"]
+tags: ["diabetes", "cat health", "pet medications"]
 author: "Rachel Sanders"
 author_slug: "rachel-sanders"
 author_title: "Pet First Aid"

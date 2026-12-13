@@ -6,7 +6,7 @@ draft: true
 description: "Discover why your dog is vomiting white foam and refusing food. Learn common causes, warning signs, and when to seek urgent veterinary care for your pet."
 image: "/img/heroes/30763315.jpg"
 categories: ["Symptoms"]
-tags: ["throwing", "white", "foam", "eating"]
+tags: ["digestive problems", "dog health", "emergency care"]
 slug: "why-is-my-dog-throwing-up-white-foam-and-not-eating"
 affiliate_disclosure: true
 faqs:

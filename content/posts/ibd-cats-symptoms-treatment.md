@@ -7,7 +7,7 @@ draft: true
 description: "Learn about feline IBD symptoms, diagnosis, and treatment options. Discover why some cats need multiple approaches and what to expect."
 image: "/img/heroes/18342628.jpg"
 categories: ["Common Conditions"]
-tags: ["cats", "symptoms", "treatment"]
+tags: ["digestive problems", "cat health"]
 author: "Michelle Chen"
 author_slug: "michelle-chen"
 author_title: "Cat Behavior"

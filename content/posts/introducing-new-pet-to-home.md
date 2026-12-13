@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to introduce a new pet to your home with stress-free tips for a smooth transition that keeps every animal safe, calm, and comfortable."
 image: "/img/heroes/35764043.jpg"
 categories: ["Behavior"]
-tags: ["introducing", "home"]
+tags: ["vet visits", "behavior problems"]
 author: "Rachel Sanders"
 author_slug: "rachel-sanders"
 author_title: "Pet First Aid"

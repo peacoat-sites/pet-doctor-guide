@@ -6,7 +6,7 @@ draft: true
 description: "Worried your cat hasn't eaten in 2 days but seems fine? Discover common causes, warning signs to watch for, and when to visit your vet for help."
 image: "/img/heroes/35718249.jpg"
 categories: ["Symptoms"]
-tags: ["eating", "days", "acting", "normal", "causes"]
+tags: ["digestive problems", "cat health", "vet visits"]
 slug: "cat-not-eating-for-2-days-but-acting-normal-causes"
 affiliate_disclosure: true
 faqs:

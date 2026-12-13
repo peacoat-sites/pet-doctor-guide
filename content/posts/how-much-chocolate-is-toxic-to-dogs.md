@@ -7,7 +7,7 @@ draft: false
 description: "Find out exactly how much chocolate can harm your dog by weight and breed size, plus what to do if your dog eats chocolate right now."
 image: "/img/heroes/3993750.jpg"
 categories: ["Behavior"]
-tags: ["much", "chocolate", "toxic", "dogs"]
+tags: ["toxic substances", "dog health"]
 author: "Rachel Sanders"
 author_slug: "rachel-sanders"
 author_title: "Pet First Aid"

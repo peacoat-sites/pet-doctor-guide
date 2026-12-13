@@ -6,7 +6,7 @@ draft: true
 description: "Find out if Benadryl is safe for dogs with allergies, the correct dosage by weight, potential side effects, and when to consult your vet before giving it."
 image: "/img/heroes/33710354.jpg"
 categories: ["Medications"]
-tags: ["give", "benadryl", "allergies", "dosage", "chart"]
+tags: ["pet medications", "dog health", "skin problems"]
 slug: "can-i-give-my-dog-benadryl-for-allergies-dosage-chart"
 affiliate_disclosure: true
 faqs:

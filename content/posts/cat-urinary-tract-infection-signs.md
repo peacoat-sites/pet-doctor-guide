@@ -6,7 +6,7 @@ draft: true
 description: "Cat urinary tract infection signs include frequent urination, straining, blood in urine, and behavioral changes. Learn symptoms and when to see a vet."
 image: "/img/heroes/17602393.jpg"
 categories: ["Common Conditions"]
-tags: ["urinary", "tract", "infection", "signs"]
+tags: ["urinary tract infections", "cat health"]
 slug: "cat-urinary-tract-infection-signs"
 affiliate_disclosure: true
 faqs:

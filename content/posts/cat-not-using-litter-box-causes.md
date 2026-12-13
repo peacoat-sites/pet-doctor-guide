@@ -6,7 +6,7 @@ draft: true
 description: "Discover the most common reasons your cat is avoiding the litter box and learn simple, effective solutions to solve the problem and restore good litter habits f"
 image: "/img/heroes/14782023.jpg"
 categories: ["Behavior"]
-tags: ["using", "litter", "causes"]
+tags: ["behavior problems", "cat health"]
 slug: "cat-not-using-litter-box-causes"
 affiliate_disclosure: true
 faqs:

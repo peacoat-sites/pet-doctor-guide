@@ -6,7 +6,7 @@ draft: false
 description: "Learn what a dog urinalysis reveals about your pet's health, how the test works, what results mean, and when your vet may recommend this simple diagnostic tool."
 image: "/img/heroes/5745263.jpg"
 categories: ["Diagnostics"]
-tags: ["urinalysis", "explained"]
+tags: ["diagnostics", "kidney disease"]
 slug: "dog-urinalysis-explained"
 affiliate_disclosure: true
 faqs:

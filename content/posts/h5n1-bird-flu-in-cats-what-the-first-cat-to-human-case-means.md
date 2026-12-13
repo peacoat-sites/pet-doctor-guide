@@ -6,7 +6,7 @@ draft: true
 description: "Learn about the first confirmed H5N1 bird flu case in cats and what it means for human transmission risk. Expert insights on prevention and safety measures."
 image: "/img/heroes/11497474.jpg"
 categories: ["trending"]
-tags: ["h5n1", "bird", "cats:", "what", "first"]
+tags: ["infectious disease", "cat health"]
 author: "Karen Lopez"
 author_slug: "karen-lopez"
 author_title: "Dog Behavior"

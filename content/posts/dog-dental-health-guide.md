@@ -6,7 +6,7 @@ draft: true
 description: "Keep your dogs teeth clean and healthy with our complete dental care guide. Learn brushing tips, warning signs, and vet-recommended treatments for better oral h"
 image: "/img/heroes/357142.jpg"
 categories: ["Dental Health"]
-tags: ["dental", "health", "guide"]
+tags: ["dental care", "dog health"]
 slug: "dog-dental-health-guide"
 affiliate_disclosure: true
 faqs:

@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to manage dog diabetes with expert tips on insulin therapy, diet, monitoring blood sugar, and improving your diabetic dogs quality of life."
 image: "/img/heroes/29523396.jpg"
 categories: ["Common Conditions"]
-tags: ["diabetes", "management"]
+tags: ["diabetes", "dog health"]
 slug: "dog-diabetes-management"
 affiliate_disclosure: true
 faqs:

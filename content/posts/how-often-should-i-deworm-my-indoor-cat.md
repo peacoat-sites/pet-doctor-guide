@@ -6,7 +6,7 @@ draft: true
 description: "Find out how often you should deworm your indoor cat, which worms to watch for, signs of infection, and the best treatment options to keep your cat healthy."
 image: "/img/heroes/32464783.jpg"
 categories: ["Preventive Care"]
-tags: ["often", "should", "deworm", "indoor"]
+tags: ["parasite prevention", "cat health"]
 slug: "how-often-should-i-deworm-my-indoor-cat"
 affiliate_disclosure: true
 faqs:

@@ -6,7 +6,7 @@ draft: true
 description: "Help your cat recover safely after surgery with expert tips on rest, wound care, medications, diet, and signs of complications to watch for at home."
 image: "/img/heroes/28872298.jpg"
 categories: ["Surgery"]
-tags: ["post-surgery", "care"]
+tags: ["surgery recovery", "cat health"]
 slug: "cat-post-surgery-care"
 affiliate_disclosure: true
 faqs:

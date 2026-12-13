@@ -6,7 +6,7 @@ draft: true
 description: "Tick-borne diseases are expanding across new U.S. regions in 2026. Learn which areas are affected, what symptoms to watch for, and how to stay protected."
 image: "/img/heroes/30226410.jpg"
 categories: ["trending"]
-tags: ["tick-borne", "diseases", "spreading", "into", "u.s."]
+tags: ["tick-borne disease", "parasite prevention"]
 author: "Tom Harris"
 author_slug: "tom-harris"
 author_title: "Exotic Pets"

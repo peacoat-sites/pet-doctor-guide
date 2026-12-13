@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to prevent painful mats in your cats fur with regular brushing routines, the right tools, and expert grooming tips for all coat types."
 image: "/img/heroes/32094616.jpg"
 categories: ["Grooming"]
-tags: ["grooming", "matting", "prevention"]
+tags: ["grooming", "cat health"]
 author: "Michelle Chen"
 author_slug: "michelle-chen"
 author_title: "Cat Behavior"

@@ -7,7 +7,7 @@ draft: true
 description: "New World Screwworm in US Pets: What Dog and Cat Owners Must Know. Learn symptoms, prevention, and treatment to protect your beloved companions from this parasi"
 image: "/img/heroes/13024080.jpg"
 categories: ["trending"]
-tags: ["world", "screwworm", "pets:", "what", "owners"]
+tags: ["parasite prevention", "infectious disease", "dog health", "cat health"]
 author: "Tom Harris"
 author_slug: "tom-harris"
 author_title: "Exotic Pets"

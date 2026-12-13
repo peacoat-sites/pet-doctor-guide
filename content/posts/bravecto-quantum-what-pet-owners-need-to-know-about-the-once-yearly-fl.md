@@ -6,7 +6,7 @@ draft: false
 description: "Bravecto Quantum is a once-yearly flea and tick prevention shot for pets. Learn how it works, benefits, side effects, and if it's right for your dog or cat."
 image: "/img/heroes/7468978.jpg"
 categories: ["trending"]
-tags: ["bravecto", "quantum:", "what", "owners", "need"]
+tags: ["parasite prevention", "pet medications", "tick-borne disease"]
 author: "Tom Harris"
 author_slug: "tom-harris"
 author_title: "Exotic Pets"

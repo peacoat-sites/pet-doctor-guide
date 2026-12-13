@@ -7,7 +7,7 @@ draft: true
 description: "Discover 12 proven enrichment activities and toys to keep your indoor cat mentally stimulated, active, and entertained throughout the day."
 image: "/img/heroes/35397360.jpg"
 categories: ["Behavior"]
-tags: ["enrichment", "indoor", "cats"]
+tags: ["behavior problems", "cat health"]
 author: "Amanda Foster"
 author_slug: "amanda-foster"
 author_title: "Pet Health"

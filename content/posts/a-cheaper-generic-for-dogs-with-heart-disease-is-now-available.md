@@ -6,7 +6,7 @@ draft: true
 description: "Discover the new affordable generic medication for dogs with heart disease. Learn how this cost-saving option can help manage your pet's condition without break"
 image: "/img/heroes/7474858.jpg"
 categories: ["trending"]
-tags: ["cheaper", "generic", "dogs", "with", "heart"]
+tags: ["heart disease", "pet medications", "dog health"]
 author: "Karen Lopez"
 author_slug: "karen-lopez"
 author_title: "Dog Behavior"

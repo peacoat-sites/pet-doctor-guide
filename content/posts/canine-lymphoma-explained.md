@@ -7,7 +7,7 @@ draft: true
 description: "Learn what canine lymphoma is, how vets diagnose it, and what treatment options are available to help your dog fight this common cancer."
 image: "/img/heroes/7474859.jpg"
 categories: ["Common Conditions"]
-tags: ["canine", "lymphoma", "explained"]
+tags: ["cancer", "dog health", "diagnostics"]
 author: "Rachel Sanders"
 author_slug: "rachel-sanders"
 author_title: "Pet First Aid"

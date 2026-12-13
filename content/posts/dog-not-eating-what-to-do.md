@@ -6,7 +6,7 @@ draft: true
 description: "Help your dog regain their appetite. Discover common reasons why dogs stop eating and learn practical tips to get your furry friend back to their food bowl fast"
 image: "/img/heroes/9509757.jpg"
 categories: ["Symptoms"]
-tags: ["eating", "what"]
+tags: ["digestive problems", "pet nutrition"]
 slug: "dog-not-eating-what-to-do"
 affiliate_disclosure: true
 faqs:

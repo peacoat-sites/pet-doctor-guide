@@ -6,7 +6,7 @@ draft: true
 description: "Dog anxiety can be managed through training, medication, supplements, and behavioral therapy. Learn effective treatment options to help your anxious pet feel ca"
 image: "/img/heroes/16664940.jpg"
 categories: ["Behavior"]
-tags: ["anxiety", "treatment", "options"]
+tags: ["behavior problems", "dog health"]
 slug: "dog-anxiety-treatment-options"
 affiliate_disclosure: true
 faqs:

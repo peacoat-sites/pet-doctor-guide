@@ -6,7 +6,7 @@ draft: true
 description: "Senior cat care changes: essential tips for managing health, nutrition, mobility, and comfort as your feline friend enters their golden years."
 image: "/img/heroes/7805775.jpg"
 categories: ["Senior Pets"]
-tags: ["senior", "care", "changes"]
+tags: ["senior pets", "cat health"]
 slug: "senior-cat-care-changes"
 affiliate_disclosure: true
 faqs:

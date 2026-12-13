@@ -7,7 +7,7 @@ draft: true
 description: "Learn effective kennel cough treatments for dogs, including veterinary care options and home remedies to help your dog recover faster."
 image: "/img/heroes/6235013.jpg"
 categories: ["Respiratory"]
-tags: ["kennel", "cough", "treatment"]
+tags: ["respiratory problems", "infectious disease"]
 author: "James Whitfield"
 author_slug: "james-whitfield"
 author_title: "Pet Nutrition"

@@ -7,7 +7,7 @@ draft: false
 description: "Learn which foods are safe for dogs with pancreatitis and how to manage their diet to prevent flare-ups and support recovery."
 image: "/img/heroes/3860309.jpg"
 categories: ["Common Conditions"]
-tags: ["pancreatitis", "dogs", "diet"]
+tags: ["digestive problems", "pet nutrition", "dog health"]
 author: "Tom Harris"
 author_slug: "tom-harris"
 author_title: "Exotic Pets"

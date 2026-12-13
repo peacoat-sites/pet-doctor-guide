@@ -7,7 +7,7 @@ draft: false
 description: "Learn how vets treat dog ear hematomas, from surgical drainage to non-invasive options, and what to expect during recovery."
 image: "/img/heroes/37375370.jpg"
 categories: ["Common Conditions"]
-tags: ["hematoma", "treatment"]
+tags: ["ear problems", "surgery recovery"]
 author: "James Whitfield"
 author_slug: "james-whitfield"
 author_title: "Pet Nutrition"

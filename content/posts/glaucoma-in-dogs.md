@@ -7,7 +7,7 @@ draft: false
 description: "Learn how to recognize glaucoma symptoms in dogs and understand treatment approaches to protect your pet's vision and eye health."
 image: "/img/heroes/24595746.jpg"
 categories: ["Eye Health"]
-tags: ["glaucoma", "dogs"]
+tags: ["eye problems", "dog health"]
 author: "James Whitfield"
 author_slug: "james-whitfield"
 author_title: "Pet Nutrition"

@@ -6,7 +6,7 @@ draft: true
 description: "Discover why cats hide and what their behavior means. Learn common triggers, when to worry, and how to help your cat feel safe and secure at home."
 image: "/img/heroes/16278261.jpg"
 categories: ["Behavior"]
-tags: ["hiding", "behavior", "explained"]
+tags: ["behavior problems", "cat health"]
 slug: "cat-hiding-behavior-explained"
 affiliate_disclosure: true
 faqs:

@@ -6,7 +6,7 @@ draft: true
 description: "Learn safe home remedies to help treat a cat urinary tract infection, including diet changes, hydration tips, and when to see a vet fast."
 image: "/img/heroes/18027604.jpg"
 categories: ["Common Conditions"]
-tags: ["treat", "urinary", "tract", "infection", "home"]
+tags: ["urinary tract infections", "cat health"]
 author: "Michelle Chen"
 author_slug: "michelle-chen"
 author_title: "Cat Behavior"

@@ -6,7 +6,7 @@ draft: true
 description: "Find out everything you need to know about pet microchipping, including how it works, the benefits, costs, and why it could help reunite you with a lost pet."
 image: "/img/heroes/6816871.jpg"
 categories: ["Preventive Care"]
-tags: ["microchipping", "explained"]
+tags: ["vet visits", "pet costs"]
 slug: "pet-microchipping-explained"
 affiliate_disclosure: true
 faqs:

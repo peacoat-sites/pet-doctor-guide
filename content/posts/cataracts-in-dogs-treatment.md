@@ -6,7 +6,7 @@ draft: true
 description: "Learn about cataracts in dogs, from early signs to surgical treatment options. Help restore your dogs vision and improve their quality of life."
 image: "/img/heroes/19907136.jpg"
 categories: ["Eye Health"]
-tags: ["cataracts", "dogs", "treatment"]
+tags: ["eye problems", "dog health", "surgery recovery"]
 author: "James Whitfield"
 author_slug: "james-whitfield"
 author_title: "Pet Nutrition"

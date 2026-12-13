@@ -6,7 +6,7 @@ slug: "your-dogs-first-vet-visit-guide"
 description: "Whether you have a new puppy or a newly adopted adult dog, here's exactly what happens at the first vet appointment and how to make it stress-free."
 image: "/img/heroes/4074727.jpg"
 categories: ["Preventive Care"]
-tags: ["vet visit", "puppy care", "dog health", "first vet appointment"]
+tags: ["vet visits", "vaccinations", "dog health"]
 author: "Amanda Foster"
 author_slug: "amanda-foster"
 author_title: "Pet Health"

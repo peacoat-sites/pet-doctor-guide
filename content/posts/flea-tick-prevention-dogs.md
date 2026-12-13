@@ -6,7 +6,7 @@ draft: true
 description: "Protect your dog from fleas and ticks with our expert prevention tips. Discover the best treatments, products, and strategies to keep your pet safe year-round."
 image: "/img/heroes/35511910.jpg"
 categories: ["Preventive Care"]
-tags: ["flea", "tick", "prevention", "dogs"]
+tags: ["parasite prevention", "dog health", "tick-borne disease"]
 slug: "flea-tick-prevention-dogs"
 affiliate_disclosure: true
 faqs:

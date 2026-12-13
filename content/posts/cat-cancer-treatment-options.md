@@ -6,7 +6,7 @@ draft: true
 description: "Explore cat cancer treatment options including surgery, chemotherapy, and radiation. Learn how to help your feline live longer with quality care."
 image: "/img/heroes/6816851.jpg"
 categories: ["Common Conditions"]
-tags: ["cancer", "treatment", "options"]
+tags: ["cancer", "cat health"]
 author: "James Whitfield"
 author_slug: "james-whitfield"
 author_title: "Pet Nutrition"

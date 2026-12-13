@@ -7,7 +7,7 @@ draft: true
 description: "Fraudulent pet food diversion schemes pose serious health risks to your pets. Learn how counterfeit products enter the market, what signs to watch for, and how "
 image: "/img/heroes/35285854.jpg"
 categories: ["trending"]
-tags: ["fraudulent", "food", "diversion:", "recall", "risk"]
+tags: ["pet food recalls", "pet nutrition"]
 author: "Karen Lopez"
 author_slug: "karen-lopez"
 author_title: "Dog Behavior"

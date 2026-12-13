@@ -6,7 +6,7 @@ draft: false
 description: "Help your puppy thrive with our complete first-year vet schedule guide. Learn which vaccines, checkups, and treatments your pup needs and when to book them."
 image: "/img/heroes/37173533.jpg"
 categories: ["Preventive Care"]
-tags: ["puppy", "schedule", "first", "year"]
+tags: ["vet visits", "vaccinations", "dog health"]
 slug: "puppy-vet-schedule-first-year"
 affiliate_disclosure: true
 faqs:

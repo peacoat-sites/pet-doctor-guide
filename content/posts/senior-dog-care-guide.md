@@ -6,7 +6,7 @@ draft: true
 description: "Senior dog care guide: Learn essential tips for nutrition, exercise, health monitoring, and comfort to keep your aging dog happy and healthy in their golden yea"
 image: "/img/heroes/5008567.jpg"
 categories: ["Senior Pets"]
-tags: ["senior", "care", "guide"]
+tags: ["senior pets", "dog health"]
 slug: "senior-dog-care-guide"
 affiliate_disclosure: true
 faqs:

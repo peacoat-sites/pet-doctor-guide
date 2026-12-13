@@ -6,7 +6,7 @@ draft: true
 description: "Learn about luxating patella in dogs, from causes and symptoms to treatment options and recovery tips to help your pup stay active and pain-free."
 image: "/img/heroes/37467772.jpg"
 categories: ["Orthopedic"]
-tags: ["luxating", "patella", "dogs"]
+tags: ["joint problems", "breed health"]
 author: "Karen Lopez"
 author_slug: "karen-lopez"
 author_title: "Dog Behavior"

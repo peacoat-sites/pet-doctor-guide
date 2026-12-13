@@ -6,7 +6,7 @@ draft: true
 description: "Discover the surprising health benefits of dog grooming, from healthier skin and coat to early detection of lumps, infections, and other medical issues."
 image: "/img/heroes/8498857.jpg"
 categories: ["Grooming"]
-tags: ["grooming", "health", "benefits"]
+tags: ["grooming", "skin problems"]
 author: "James Whitfield"
 author_slug: "james-whitfield"
 author_title: "Pet Nutrition"

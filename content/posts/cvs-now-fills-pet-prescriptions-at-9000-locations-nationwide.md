@@ -7,7 +7,7 @@ draft: true
 description: "CVS now offers pet prescription filling at 9,000 locations nationwide. Get your pet's medications conveniently at your local pharmacy. Learn more about this new"
 image: "/img/heroes/15525832.jpg"
 categories: ["trending"]
-tags: ["fills", "prescriptions", "9,000", "locations", "nationwide"]
+tags: ["pet medications", "pet costs"]
 author: "Karen Lopez"
 author_slug: "karen-lopez"
 author_title: "Dog Behavior"

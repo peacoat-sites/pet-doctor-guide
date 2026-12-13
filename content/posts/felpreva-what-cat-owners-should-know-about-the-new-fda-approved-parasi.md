@@ -5,7 +5,7 @@ draft: false
 description: "Felpreva is a new FDA-approved parasiticide for cats. Learn how it works, what parasites it treats, potential side effects, and whether it's right for your pet."
 image: "/img/heroes/16947767.jpg"
 categories: ["trending"]
-tags: ["felpreva:", "what", "owners", "should", "know"]
+tags: ["parasite prevention", "cat health"]
 author: "Tom Harris"
 author_slug: "tom-harris"
 author_title: "Exotic Pets"

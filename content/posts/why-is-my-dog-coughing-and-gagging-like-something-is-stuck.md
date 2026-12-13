@@ -6,7 +6,7 @@ draft: true
 description: "Discover why your dog is coughing and gagging like something is stuck, from kennel cough to foreign objects, and learn when to seek urgent veterinary care."
 image: "/img/heroes/27920282.jpg"
 categories: ["Respiratory"]
-tags: ["coughing", "gagging", "like", "something", "stuck"]
+tags: ["respiratory problems", "dog health", "emergency care"]
 slug: "why-is-my-dog-coughing-and-gagging-like-something-is-stuck"
 affiliate_disclosure: true
 faqs:

@@ -7,7 +7,7 @@ draft: true
 description: "Discover the most common reasons dogs vomit, when to call your vet, and simple steps to help your dog feel better fast."
 image: "/img/heroes/6235244.jpg"
 categories: ["Symptoms"]
-tags: ["throwing"]
+tags: ["digestive problems", "dog health", "vet visits"]
 author: "James Whitfield"
 author_slug: "james-whitfield"
 author_title: "Pet Nutrition"

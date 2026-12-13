@@ -6,7 +6,7 @@ draft: true
 description: "Spot early signs of heart disease in small breed dogs, including coughing, fatigue, and breathing changes, to protect your pet's health and extend their life."
 image: "/img/heroes/11944332.jpg"
 categories: ["Common Conditions"]
-tags: ["early", "signs", "heart", "disease", "small"]
+tags: ["heart disease", "breed health"]
 slug: "early-signs-of-heart-disease-in-small-breed-dogs"
 affiliate_disclosure: true
 faqs:

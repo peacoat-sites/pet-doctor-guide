@@ -6,7 +6,7 @@ draft: true
 description: "Heartworm disease is reaching new regions, putting more pets at risk. Learn why vets are alarmed, how transmission is spreading, and how to protect your pet."
 image: "/img/heroes/28171138.jpg"
 categories: ["trending"]
-tags: ["heartworm", "spreading", "places", "vets", "never"]
+tags: ["parasite prevention", "heart disease", "dog health"]
 author: "Tom Harris"
 author_slug: "tom-harris"
 author_title: "Exotic Pets"

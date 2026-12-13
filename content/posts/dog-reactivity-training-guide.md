@@ -7,7 +7,7 @@ draft: false
 description: "Learn proven techniques to reduce dog reactivity, manage trigger responses, and build calm behavior on walks and around other dogs."
 image: "/img/heroes/9956241.jpg"
 categories: ["Behavior"]
-tags: ["reactivity", "training", "guide"]
+tags: ["behavior problems", "dog health"]
 author: "Rachel Sanders"
 author_slug: "rachel-sanders"
 author_title: "Pet First Aid"

@@ -7,7 +7,7 @@ draft: true
 description: "Is your cat refusing food? Learn the most common reasons cats stop eating and when to call your vet before the 48-hour mark."
 image: "/img/heroes/7980680.jpg"
 categories: ["Symptoms"]
-tags: ["eating"]
+tags: ["cat health", "pet nutrition", "vet visits"]
 author: "Amanda Foster"
 author_slug: "amanda-foster"
 author_title: "Pet Health"

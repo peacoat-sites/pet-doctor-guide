@@ -6,7 +6,7 @@ draft: true
 description: "Find out how much a routine vet checkup costs for a dog, including what's covered, average price ranges, and tips to save money on your pet's annual visit."
 image: "/img/heroes/7469223.jpg"
 categories: ["Vet Visits"]
-tags: ["much", "does", "routine", "checkup", "cost"]
+tags: ["vet visits", "pet costs", "dog health"]
 slug: "how-much-does-a-routine-vet-checkup-cost-for-a-dog"
 affiliate_disclosure: true
 faqs:

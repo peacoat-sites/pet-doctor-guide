@@ -7,7 +7,7 @@ draft: true
 description: "Xylitol is highly toxic to dogs even in small amounts. Learn the dangers, symptoms, and how to keep your pet safe from this sweetener."
 image: "/img/heroes/6578908.jpg"
 categories: ["Behavior"]
-tags: ["xylitol", "dangerous", "dogs"]
+tags: ["toxic substances", "dog health"]
 author: "Michelle Chen"
 author_slug: "michelle-chen"
 author_title: "Cat Behavior"

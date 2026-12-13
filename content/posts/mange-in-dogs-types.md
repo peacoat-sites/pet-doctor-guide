@@ -7,7 +7,7 @@ draft: false
 description: "Learn about the two main types of mange in dogs, their symptoms, and effective treatment approaches to help your pet recover."
 image: "/img/heroes/37836877.jpg"
 categories: ["Skin Conditions"]
-tags: ["mange", "dogs", "types"]
+tags: ["skin problems", "parasite prevention"]
 author: "Michelle Chen"
 author_slug: "michelle-chen"
 author_title: "Cat Behavior"

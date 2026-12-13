@@ -6,7 +6,7 @@ draft: true
 description: "Discover how to use a dog quality of life scale to help you make the difficult decision of when to euthanize your dog with compassion and clarity."
 image: "/img/heroes/7210317.jpg"
 categories: ["Emergency Care"]
-tags: ["know", "when", "euthanize", "quality", "life"]
+tags: ["senior pets", "dog health"]
 slug: "how-to-know-when-to-euthanize-a-dog-quality-of-life-scale"
 affiliate_disclosure: true
 faqs:

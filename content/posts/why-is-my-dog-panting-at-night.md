@@ -7,7 +7,7 @@ draft: true
 description: "Discover why dogs pant at night and when it signals a health problem. Learn which causes need veterinary attention."
 image: "/img/heroes/36739473.jpg"
 categories: ["Symptoms"]
-tags: ["panting", "night"]
+tags: ["dog health", "respiratory problems", "vet visits"]
 author: "Michelle Chen"
 author_slug: "michelle-chen"
 author_title: "Cat Behavior"

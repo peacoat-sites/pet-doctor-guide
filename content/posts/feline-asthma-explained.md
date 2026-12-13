@@ -6,7 +6,7 @@ draft: true
 description: "Discover what feline asthma is, what causes it, how to spot the signs in your cat, and the treatment options vets recommend to keep your cat breathing easy."
 image: "/img/heroes/35316211.jpg"
 categories: ["Respiratory"]
-tags: ["feline", "asthma", "explained"]
+tags: ["respiratory problems", "cat health"]
 author: "James Whitfield"
 author_slug: "james-whitfield"
 author_title: "Pet Nutrition"

@@ -6,7 +6,7 @@ draft: true
 description: "Learn to spot dog ear infection symptoms like scratching, odor, and discharge. Discover effective treatments to relieve your dog's discomfort and restore ear he"
 image: "/img/heroes/4587965.jpg"
 categories: ["Common Conditions"]
-tags: ["infection", "symptoms", "treatment"]
+tags: ["ear problems", "infectious disease"]
 slug: "dog-ear-infection-symptoms-treatment"
 affiliate_disclosure: true
 faqs:

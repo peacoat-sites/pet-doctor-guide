@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to safely sedate your cat for car travel using safe methods, calming aids, and expert tips to keep your feline stress-free on every journey."
 image: "/img/heroes/4062842.jpg"
 categories: ["Behavior"]
-tags: ["sedate", "travel", "safely"]
+tags: ["behavior problems", "cat health"]
 slug: "how-to-sedate-a-cat-for-car-travel-safely"
 affiliate_disclosure: true
 faqs:

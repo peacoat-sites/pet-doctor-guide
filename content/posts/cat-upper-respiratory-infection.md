@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to recognize and treat cat upper respiratory infections, including common symptoms, causes, home care tips, and when to see a vet."
 image: "/img/heroes/4491602.jpg"
 categories: ["Respiratory"]
-tags: ["upper", "respiratory", "infection"]
+tags: ["respiratory problems", "infectious disease", "cat health"]
 author: "James Whitfield"
 author_slug: "james-whitfield"
 author_title: "Pet Nutrition"

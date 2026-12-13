@@ -7,7 +7,7 @@ draft: true
 description: "Discover how the latest AAHA guidelines are transforming feline diabetes treatment, helping vets improve outcomes and quality of life for diabetic cats everywhe"
 image: "/img/heroes/6816862.jpg"
 categories: ["trending"]
-tags: ["aaha", "guidelines", "just", "changed", "vets"]
+tags: ["diabetes", "cat health", "hormone disorders"]
 author: "Karen Lopez"
 author_slug: "karen-lopez"
 author_title: "Dog Behavior"

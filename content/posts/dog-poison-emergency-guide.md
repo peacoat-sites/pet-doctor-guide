@@ -6,7 +6,7 @@ draft: true
 description: "Learn what to do if your dog ingests something toxic. Discover common poisons, warning signs, and emergency steps to take to keep your pet safe and act fast."
 image: "/img/heroes/30107321.jpg"
 categories: ["Emergency Care"]
-tags: ["poison", "emergency", "guide"]
+tags: ["toxic substances", "emergency care"]
 slug: "dog-poison-emergency-guide"
 affiliate_disclosure: true
 faqs:

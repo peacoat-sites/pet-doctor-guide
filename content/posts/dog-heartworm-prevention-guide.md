@@ -6,7 +6,7 @@ draft: true
 description: "Protect your dog from deadly heartworms with our complete prevention guide. Learn about medications, treatment options, and how to keep your pet safe year-round"
 image: "/img/heroes/16299046.jpg"
 categories: ["Preventive Care"]
-tags: ["heartworm", "prevention", "guide"]
+tags: ["parasite prevention", "infectious disease"]
 slug: "dog-heartworm-prevention-guide"
 affiliate_disclosure: true
 faqs:

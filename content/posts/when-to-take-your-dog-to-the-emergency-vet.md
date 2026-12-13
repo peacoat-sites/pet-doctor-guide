@@ -7,7 +7,7 @@ draft: true
 description: "Learn which symptoms require an immediate vet visit and which can wait. Knowing the difference could save your dog's life."
 image: "/img/heroes/6235020.jpg"
 categories: ["Emergency Care"]
-tags: ["when", "take", "your", "emergency"]
+tags: ["emergency care", "dog health"]
 author: "Michelle Chen"
 author_slug: "michelle-chen"
 author_title: "Cat Behavior"

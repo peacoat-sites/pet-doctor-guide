@@ -7,7 +7,7 @@ draft: true
 description: "New World Screwworm poses serious risks to dogs in Mexico. Learn what pet owners need to know before traveling, including prevention tips and symptoms."
 image: "/img/heroes/7121954.jpg"
 categories: ["trending"]
-tags: ["world", "screwworm:", "what", "owners", "need"]
+tags: ["parasite prevention", "infectious disease", "dog health"]
 author: "Karen Lopez"
 author_slug: "karen-lopez"
 author_title: "Dog Behavior"

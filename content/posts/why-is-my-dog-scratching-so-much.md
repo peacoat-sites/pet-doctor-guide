@@ -7,7 +7,7 @@ draft: false
 description: "Find out why your dog won't stop scratching, from allergies and fleas to dry skin and infections, plus what you can do to bring relief fast."
 image: "/img/heroes/3921202.jpg"
 categories: ["Symptoms"]
-tags: ["scratching", "much"]
+tags: ["skin problems", "dog health", "parasite prevention"]
 author: "Amanda Foster"
 author_slug: "amanda-foster"
 author_title: "Pet Health"

@@ -6,7 +6,7 @@ draft: true
 description: "Keep your dog safe by knowing which foods are toxic to them. Discover our complete list of dangerous foods dogs should never eat, including chocolate, grapes, a"
 image: "/img/heroes/15147703.jpg"
 categories: ["Emergency Care"]
-tags: ["toxic", "foods", "dogs", "list"]
+tags: ["toxic substances", "dog health"]
 slug: "toxic-foods-for-dogs-list"
 affiliate_disclosure: true
 faqs:

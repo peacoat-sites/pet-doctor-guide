@@ -5,7 +5,7 @@ draft: false
 description: "Learn to spot pneumonia symptoms in dogs early. Discover warning signs, when to seek veterinary care, and what recovery typically involves."
 image: "/img/heroes/7468980.jpg"
 categories: ["Respiratory"]
-tags: ["pneumonia", "signs"]
+tags: ["respiratory problems", "infectious disease"]
 author: "Michelle Chen"
 author_slug: "michelle-chen"
 author_title: "Cat Behavior"

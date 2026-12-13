@@ -6,7 +6,7 @@ draft: true
 description: "Brachycephalic dogs face serious breathing and health issues. Learn what causes these problems and how to keep your flat-faced dog healthy and comfortable."
 image: "/img/heroes/32104935.jpg"
 categories: ["Breed Info"]
-tags: ["brachycephalic", "health", "problems"]
+tags: ["breed health", "respiratory problems", "dog health"]
 author: "Michelle Chen"
 author_slug: "michelle-chen"
 author_title: "Cat Behavior"
