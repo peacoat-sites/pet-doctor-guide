@@ -1,10 +1,10 @@
 ---
-title: "Mange in Dogs: 2 Types, Symptoms, and Treatment Options"
+title: "Mange Types in Dogs and Treatment Options Explained"
 date: 2026-08-07T18:06:09.458522+00:00
 googlebot_noindex: true
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 draft: false
-description: "Learn about the two main types of mange in dogs, their symptoms, and effective treatment approaches to help your pet recover."
+description: "Dogs get two main types of mange, sarcoptic (contagious) and demodectic (not contagious), and treatment differs for each. See signs and options."
 image: "/img/heroes/37836877.jpg"
 categories: ["Skin Conditions"]
 tags: ["skin problems", "parasite prevention"]
@@ -27,11 +27,9 @@ faqs:
     a: "With modern isoxazolines, you'll often see noticeable improvement in itching within 2-3 weeks for sarcoptic mange. Full hair regrowth takes longer, sometimes 2-3 months, because the skin needs time to recover. Demodectic mange typically takes longer to resolve fully, 8-16 weeks depending on severity. Don't stop treatment just because the dog looks better."
 ---
 
-Most people have never heard of mange until the day they're staring at a bald, itchy, miserable dog and quietly panicking at what they're seeing.
+**Mange in dogs comes in two main types, sarcoptic (contagious) and demodectic (not contagious to other pets or people), and treatment depends on which one is involved.** Sarcoptic mange causes intense itching within days and requires treating every pet in the household. Demodectic mange usually causes patchy hair loss with milder itch, and in adult dogs it can point to an underlying immune problem.
 
-Here's a striking number: sarcoptic mange mites can complete their entire life cycle on a dog in as little as 17 days, according to research cited by the Companion Animal Parasite Council. Seventeen days from egg to reproducing adult. By the time you notice the hair loss, you could already be dealing with several generations of mites. That's why mange can escalate so fast, and why knowing which type your dog has actually changes everything about treatment.
-
-You might be wondering if you're overreacting or underreacting right now. That's the position most people are in when they land on an article like this. Let me try to sort it out for you.
+The sections below cover how each type looks, how a vet diagnoses it, and how treatments compare, including modern isoxazoline drugs and older dips. Because the right approach varies with a dog's age and breed, a veterinarian should confirm the type before treatment starts.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">There are two main types of mange in dogs: sarcoptic (contagious) and demodectic (not contagious to other pets or people).</li><li style="margin:5px 0">Sarcoptic mange causes intense itching within days; demodectic mange often causes patchy hair loss with milder itch.</li><li style="margin:5px 0">Sarcoptic mange requires treatment for all pets in the household; demodectic often resolves with targeted therapy alone.</li><li style="margin:5px 0">Both types are treatable, but demodectic mange in adult dogs can signal an underlying immune problem worth investigating.</li><li style="margin:5px 0">Most modern treatments (isoxazolines like Bravecto or Simparica) clear both types significantly faster than older dips and shampoos.</li></ul></div>
 

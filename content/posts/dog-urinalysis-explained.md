@@ -1,9 +1,9 @@
 ---
-title: "Dog Urinalysis Explained: What Your Pet's Results Mean"
+title: "Urinalysis Test Results Meaning in Dogs: What They Show"
 date: 2026-05-18T17:03:13.480607+00:00
 googlebot_noindex: true
 draft: false
-description: "Learn what a dog urinalysis reveals about your pet's health, how the test works, what results mean, and when your vet may recommend this simple diagnostic tool."
+description: "A dog urinalysis combines a physical check, a dipstick, and a sediment exam, and results only make sense in context. See what each finding can mean."
 image: "/img/heroes/5745263.jpg"
 categories: ["Diagnostics"]
 tags: ["diagnostics", "kidney disease"]
@@ -24,9 +24,11 @@ author: "Karen Lopez"
 author_slug: "karen-lopez"
 author_title: "Dog Behavior"
 author_bio: "Karen Lopez is the byline used at Pet Doctor Guide for articles on dog behavior and reward-based training, including reactivity and fear. It is a pen name, not a certified dog trainer; how articles are researched and checked is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 ---
-Most dog owners hear "we'd like to run a urinalysis" and think: quick dip-stick test, two minutes, done. A urine sample can reveal a surprising amount of information, often catching serious conditions like urinary tract infections, early kidney disease, diabetes, or certain cancers before a dog shows any signs at home. A dog can have a urinary tract infection, early kidney disease, diabetes, or even certain cancers and still look completely fine at home. Understanding what it's measuring puts you in a much better position to ask the right questions.
+**A dog urinalysis is three checks on one urine sample (physical appearance, a chemical dipstick, and a microscope sediment exam), and what the results mean depends on the whole picture, not any single reading.** A specific gravity of 1.025 or above generally signals healthy kidney concentrating ability, while dilute urine, protein, or glucose needs context, such as how much the dog drank and how the sample was collected. The dipstick alone does not replace the full sediment exam.
+
+The rest of the article explains what each part tests, how collection method changes interpretation, how to collect a sample at home, how to read specific gravity and protein, and which findings call for a same-day vet visit.
 
 ## What a Urinalysis Actually Tests For
 

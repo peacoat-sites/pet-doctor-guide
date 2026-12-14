@@ -1,8 +1,8 @@
 ---
-title: "Why Is My Cat Sneezing? Common Causes and When to Worry"
+title: "When to Worry About Cat Sneezing and What Causes It"
 date: 2026-11-16T15:59:48.608050+00:00
 draft: false
-description: "Cat sneezing a lot is usually an upper respiratory infection, but household irritants and dental disease can also be to blame. See when to call the vet."
+description: "Cat sneezing is a concern when it lasts several days or comes with colored discharge, poor appetite or lethargy. See causes and when to call the vet."
 image: "/img/heroes/24821709.jpg"
 categories: ["Symptoms"]
 tags: ["respiratory problems", "cat health", "dental care"]
@@ -23,11 +23,12 @@ faqs:
     a: "Eye involvement alongside sneezing strongly suggests feline herpesvirus, which has a known affinity for ocular tissue. Conjunctivitis, eye discharge, or squinting paired with sneezing means you should see a vet within 24-48 hours. Herpetic eye disease can cause corneal ulceration if left untreated."
   - q: "How do I know if my cat has a nasal foreign body?"
     a: "Sudden onset of intense sneezing, especially if it starts after your cat was outside or in a dusty area, with discharge from only one nostril is the classic pattern. Cats sometimes inhale grass blades or plant material. This needs a vet visit the same day if sneezing is violent and persistent, because foreign bodies don't resolve on their own and can cause serious secondary infection."
+lastmod: 2026-12-14T16:00:00Z
 ---
 
-A single sneeze means almost nothing. A cat who sneezes repeatedly over several days, or who has discharge coming from the eyes or nose alongside it, is telling you something worth paying attention to. The good news: most causes of cat sneezing are benign and self-limiting. The less good news: a handful of causes are serious enough that waiting too long makes treatment harder.
+**A cat's sneezing is worth worrying about when it continues for several days, comes with eye or nose discharge, or is paired with not eating, lethargy or mouth breathing.** An occasional sneeze with no discharge and normal eating can be watched at home for 5 to 7 days. Yellow or green discharge calls for a vet visit within 24 to 48 hours, and mouth breathing or refusing food is a same-day problem. Kittens and senior cats need a lower threshold for a visit than healthy adults.
 
-Here's how to tell the difference.
+The rest of the article covers the main causes, including upper respiratory infections, household irritants, dental disease and nasal polyps. It also gives an urgency table, explains what a workup for chronic sneezing involves, and lists supportive care for mild cases at home.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Most cat sneezing is caused by upper respiratory infections (URIs), and many mild cases resolve in 7-10 days.</li><li style="margin:5px 0">Yellow or green nasal discharge, eye involvement, or loss of appetite means a vet visit shouldn't wait past 24-48 hours.</li><li style="margin:5px 0">Chronic sneezing (lasting more than 2-3 weeks) warrants a full workup, rhinoscopy and imaging may be needed to rule out polyps or nasal tumors.</li><li style="margin:5px 0">Feline herpesvirus (FHV-1) is the single most common cause of recurrent sneezing in cats, and it's not curable, but it is manageable.</li><li style="margin:5px 0">Household irritants (candles, cleaning sprays, plug-in air fresheners) cause sneezing more often than most owners realize, and they're easy to rule out.</li></ul></div>
 

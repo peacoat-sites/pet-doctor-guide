@@ -1,10 +1,10 @@
 ---
-title: "Glaucoma in Dogs: Early Signs and Treatment Options"
+title: "How to Treat Glaucoma in Dogs and Protect Their Vision"
 date: 2026-07-24T18:51:58.503174+00:00
 googlebot_noindex: true
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 draft: false
-description: "Learn how to recognize glaucoma symptoms in dogs and understand treatment approaches to protect your pet's vision and eye health."
+description: "Glaucoma in dogs is treated by lowering eye pressure with drops, oral medication or surgery, depending on remaining vision. See signs, costs and urgency."
 image: "/img/heroes/24595746.jpg"
 categories: ["Eye Health"]
 tags: ["eye problems", "dog health"]
@@ -27,11 +27,9 @@ faqs:
     a: "Early signs include redness, squinting, and slight corneal cloudiness. As it progresses, the eye may appear visibly larger than the other eye (buphthalmos), the cornea may turn blue-gray, and the pupil may be dilated and unresponsive to light."
 ---
 
-Most dog owners have no idea their dog has glaucoma until vision is already gone in one eye. A common reason for missed early signs is assuming squinting or redness is related to allergies.
+**Glaucoma in dogs is treated by lowering pressure inside the eye with medication, surgery, or both, and the right option depends on whether the dog still has vision and whether the cause is primary or secondary.** Drops and oral medication control pressure but do not cure it, and nothing restores vision already lost. Suspected glaucoma is an emergency, so a vet should measure eye pressure right away.
 
-Picture a 7-year-old Cocker Spaniel with one eye slightly enlarged and cloudy, and an owner convinced it's a scratch. That is a classic glaucoma presentation. If an eye exam measures the pressure inside that eye at 48 mmHg (normal is roughly 10 to 25), the eye can lose its vision within hours to days without emergency treatment.
-
-Cases like that show why eye symptoms deserve attention early. Glaucoma in dogs is more common than most people assume, it progresses faster than almost any other eye condition, and the window to save vision is genuinely narrow. Here is what every dog owner should know before they need to know it.
+The sections below cover what happens inside the eye, higher-risk breeds, early signs, diagnosis, treatment options with costs, risk to the other eye, and daily care.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Intraocular pressure above 30 mmHg is an emergency; vision loss can occur within hours.</li><li style="margin:5px 0">Cocker Spaniels, Basset Hounds, and Shiba Inus face the highest inherited glaucoma risk.</li><li style="margin:5px 0">The earliest signs are subtle: squinting, a slightly enlarged eye, or redness that doesn't resolve in 24 hours.</li><li style="margin:5px 0">Primary glaucoma is genetic; secondary glaucoma follows another disease like uveitis or lens luxation.</li><li style="margin:5px 0">Surgery or long-term medication can preserve quality of life, but neither reverses vision already lost.</li></ul></div>
 

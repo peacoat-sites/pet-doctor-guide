@@ -1,10 +1,10 @@
 ---
-title: "How Much Chocolate Is Actually Toxic to Dogs"
+title: "How Much Chocolate Is Toxic to Dogs? Dose by Weight and Type"
 date: 2026-07-10T18:49:01.314734+00:00
 googlebot_noindex: true
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 draft: false
-description: "Find out exactly how much chocolate can harm your dog by weight and breed size, plus what to do if your dog eats chocolate right now."
+description: "Toxic chocolate doses depend on your dog's weight and the chocolate type. See theobromine levels, worked examples, and what to do if your dog ate chocolate."
 image: "/img/heroes/3993750.jpg"
 categories: ["Behavior"]
 tags: ["toxic substances", "dog health"]
@@ -27,9 +27,9 @@ faqs:
     a: "If the ingestion was recent, they'll likely induce vomiting (if not already done) and administer activated charcoal to limit further absorption. For more serious cases, IV fluids, medications to control heart rate or seizures, and overnight monitoring are standard. The treatment is largely supportive since there's no antidote for theobromine specifically."
 ---
 
-Every week, at least one dog owner arrives at the vet's waiting room with the same look: phone in hand, Googling furiously, trying to figure out if what their dog just ate is going to kill them. Chocolate is the most common reason for that look. And most of what they've already read before arriving is either too vague to be useful ("even small amounts can be dangerous!") or too dismissive ("a little bit won't hurt"). Both miss the point.
+**How much chocolate is toxic to dogs depends mainly on the dog's body weight and the type of chocolate.** Mild signs such as vomiting and diarrhea can start around 20 mg of theobromine per kg of body weight, seizures are possible at 60 mg/kg, and 100 mg/kg or more is potentially lethal. Cocoa powder and baker's chocolate carry far more theobromine per ounce than milk chocolate, while white chocolate is negligible. Heart conditions, age, and medications can change the risk, so a vet or poison control should confirm any estimate.
 
-The actual answer is dose-dependent, weight-dependent, and type-of-chocolate-dependent. Once you understand those three variables, you can make a real call instead of a panicked guess.
+The rest of this article covers theobromine levels by chocolate type, worked examples for different dog sizes, what to do in the first 30 minutes, symptoms that mean an emergency vet visit, and individual risk factors.
 
 ## Why Not All Chocolate Is the Same Threat
 
