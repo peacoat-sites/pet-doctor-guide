@@ -1,0 +1,18 @@
+{
+ "steps": {
+  "title": "Check your rabbit at home",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "watch": {
+   "5": "Don't try to trim teeth at home.",
+   "2": "What counts is hay intake and droppings."
+  }
+ }
+}
