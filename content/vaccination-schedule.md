@@ -5,7 +5,8 @@ slug: "dog-cat-vaccine-schedule"
 description: "Complete dog and cat vaccination schedules based on AAHA 2022 and AAFP 2020 guidelines. See exactly which vaccines your pet needs, at what age, and how often, with cost estimates."
 categories: ["Pet Health"]
 tags: ["vaccinations", "infectious disease", "dog health"]
-author: "Amanda Foster"
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
 image: ""
 ---
 

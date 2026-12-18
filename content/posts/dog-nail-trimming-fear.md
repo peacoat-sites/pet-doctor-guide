@@ -20,10 +20,10 @@ faqs:
    a: "Probably because the vet visit involves a lot of distractions and sometimes mild sedation, and your dog may associate your home handling with previous bad experiences. It's also possible the vet's staff is using specific low-stress holds you haven't seen. Ask your vet tech to show you next time you're in."
  - q: "Is there anything I can give my dog to calm them before nail trims?"
    a: "For mild anxiety, some dogs respond to melatonin or products like Zylkene (a milk protein supplement). For more significant fear, talk to your vet about short-term prescription options. The ASPCA Poison Control Center is a good resource if you're ever unsure whether a supplement or calming product is safe before using it."
-author: "Michelle Chen"
-author_slug: "michelle-chen"
-author_title: "Cat Behavior"
-author_bio: "Michelle Chen is the byline used at Pet Doctor Guide for articles on cat behavior, body language and multi-cat households. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Nail trims are among the most avoided parts of dog care. Many dog owners feel anxious about them, and many dogs react with significant fear or resistance to the clippers. If your dog loses their mind at nail time, you're in very good company.

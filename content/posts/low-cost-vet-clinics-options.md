@@ -20,10 +20,10 @@ faqs:
    a: "The research here is genuinely mixed, and I won't pretend otherwise. For a young, healthy pet, monthly premiums add up, and many policies have significant exclusions. That said, for breeds prone to expensive hereditary conditions (French Bulldogs, Cavalier King Charles Spaniels, for example), or for people who absolutely cannot absorb a sudden $3,000 bill, a mid-tier accident and illness policy can be worth the math. Get quotes, read the exclusions carefully, and do the math for your specific pet and budget."
  - q: "How do I talk to my regular vet about cost without feeling embarrassed?"
    a: "Just be direct. Vets and vet techs hear this every single day and the good ones never judge you for it. You can say exactly: 'I want to do right by my pet, and I need to work within a budget today. Can you help me prioritize what's most urgent?' This simple sentence opens the door to conversations about what's absolutely necessary now versus what can wait, generic medication options, and payment plans. You are not a bad pet owner for asking."
-author: "Tom Harris"
-author_slug: "tom-harris"
-author_title: "Exotic Pets"
-author_bio: "Tom Harris is the byline used at Pet Doctor Guide for articles on reptiles, birds and small mammals: housing, diet and health basics. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Most people assume "affordable vet care" means choosing between a sketchy clinic and skipping treatment altogether. I heard that constantly when I worked with pet owners who'd apologize for waiting two weeks because they couldn't figure out how to pay for a visit. Here's what surprised me: the low-cost vet landscape has expanded dramatically in the last decade, and most pet owners have no idea it exists. We're not talking about compromised care. We're talking about real medicine, delivered by licensed professionals, at prices that won't wreck your budget.

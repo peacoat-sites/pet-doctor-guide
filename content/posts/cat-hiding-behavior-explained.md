@@ -20,10 +20,10 @@ faqs:
    a: "Yes, very normal. A mother cat will instinctively seek a quiet, protected space to raise her kittens for the first few weeks. Minimize disturbances, make sure she has easy access to food, water, and a litter box nearby, and check on her without hovering. If she seems distressed, a kitten seems to be missing from the litter, or she's not nursing, contact your vet."
  - q: "Could my cat be hiding because she's dying?"
    a: "This is the question no one wants to ask. And yes, it can happen. Cats often seek seclusion when they're very ill or at end of life. If your cat is elderly, has a known illness, and is hiding more than usual while also eating less, drinking less, and becoming less responsive, please contact your vet. Hospice care and pain management options exist, and your cat deserves comfort. This is not a situation to wait and see on."
-author: "Michelle Chen"
-author_slug: "michelle-chen"
-author_title: "Cat Behavior"
-author_bio: "Michelle Chen is the byline used at Pet Doctor Guide for articles on cat behavior, body language and multi-cat households. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You came home from work, called your cat's name, and heard nothing. No jingling collar, no trotting paws on hardwood. You searched the apartment for twenty minutes before finding her wedged behind the washing machine, pupils wide, not wanting to be touched. Now you're spiraling. Is she sick? Did something scare her? Is this the beginning of the end?

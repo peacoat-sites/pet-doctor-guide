@@ -20,10 +20,10 @@ faqs:
    a: "For life-threatening complications, yes. Male cats have a much narrower urethra and are prone to complete blockages. A male cat straining in the litter box is a same-day emergency every single time. Female cats can develop UTIs and cystitis too, but the risk of a fatal obstruction is much lower anatomically."
  - q: "Can I give my cat any over-the-counter treatments?"
    a: "No. Do not give human UTI medications like AZO or phenazopyridine to cats. These are toxic to cats. The ASPCA Poison Control Center lists many human medications as dangerous to cats, including common OTC pain and urinary relief drugs. There are no safe, effective over-the-counter cat UTI treatments. A vet visit is the only appropriate path."
-author: "Tom Harris"
-author_slug: "tom-harris"
-author_title: "Exotic Pets"
-author_bio: "Tom Harris is the byline used at Pet Doctor Guide for articles on reptiles, birds and small mammals: housing, diet and health basics. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Your cat has been in and out of the litter box five times in the last hour. Each time, she squats, strains, and produces almost nothing. Maybe she cried out once. Maybe you noticed a tiny pink tinge in the box. Your gut is telling you something is wrong, and you should trust that instinct, because what you're describing is a classic picture of feline lower urinary tract disease (FLUTD), and in some cases it genuinely cannot wait.

@@ -11,16 +11,9 @@ layout: "about-page"
 
 Pet Doctor Guide helps pet owners understand symptoms, preventive care, nutrition and behavior, so they can make better decisions together with their veterinarian.
 
-## Who writes here
+## Who writes here
 
-Articles are published under pen names, each covering one part of the site:
-
-- **[Amanda Foster](/amanda-foster/)**: preventive care, common symptoms, vet visits and when a problem needs a vet right away
-- **[James Whitfield](/james-whitfield/)**: pet food labels, feeding amounts, supplements and diet changes
-- **[Karen Lopez](/karen-lopez/)**: dog behavior and reward-based training, including reactivity and fear
-- **[Michelle Chen](/michelle-chen/)**: cat behavior, body language and multi-cat households
-- **[Rachel Sanders](/rachel-sanders/)**: pet first aid and telling a true emergency from something that can wait for a regular appointment
-- **[Tom Harris](/tom-harris/)**: reptiles, birds and small mammals: housing, diet and health basics
+Every article is published under one byline, the Pet Doctor Guide Editorial Team. The site does not use individual author personas or author photos. [See all articles and how the team works](/editorial-team/).
 
 ## How we work
 

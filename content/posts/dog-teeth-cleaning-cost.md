@@ -20,10 +20,10 @@ faqs:
    a: "You can, but the catch is that a thorough oral exam with proper staging isn't really possible on a fully awake dog. Most dogs won't allow the level of probing and examination needed to accurately assess periodontal pocketing and early disease. Your vet can see obvious problems and grade visible tartar, but the complete picture only happens under anesthesia with full-mouth radiographs. So pre-anesthetic exams are useful screening tools, not definitive assessments."
  - q: "Are there any supplements that genuinely help with dental health?"
    a: "A few have reasonable evidence behind them. Plaque Off, an algae-based powder added to food, has some study support and carries VOHC acceptance in certain formulations. Enzymatic toothpastes are backed by solid research. Puzzle feeders won't clean teeth, but they slow eating and provide mental enrichment, which indirectly supports overall health. (This site may earn a commission.) Raw bones and certain hard chews are sometimes promoted for dental health, but they carry real risks of tooth fractures and should only be considered after a conversation with your vet about your specific dog."
-author: "James Whitfield"
-author_slug: "james-whitfield"
-author_title: "Pet Nutrition"
-author_bio: "James Whitfield is the byline used at Pet Doctor Guide for articles on pet food labels, feeding amounts, supplements and diet changes. It is a pen name, not a veterinary nutritionist; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Your dog's breath smells like something died under the couch, your vet just mentioned "Stage 2 periodontal disease," and now you're staring at an estimate that starts with a number that made you quietly close the folder. You're not alone. Dental cleanings are one of the most common procedures I see clients sticker-shocked by, mostly because nobody explained what they were actually paying for ahead of time. Let's fix that.

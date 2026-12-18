@@ -20,10 +20,10 @@ faqs:
    a: "In my experience, yes. The fee covers access to veterinary toxicologists who have information that goes well beyond what a general emergency vet can quickly look up. Their guidance can also help you avoid an unnecessary emergency vet trip, or conversely, tell you with confidence that this is absolutely a rush-to-the-ER situation. Either way, you're getting specialized information fast."
  - q: "Are some dog breeds more sensitive to toxins?"
    a: "Yes. MDR1 gene mutations, common in herding breeds like collies, Australian shepherds, and Shetland sheepdogs, make them significantly more sensitive to certain drugs and some antiparasitic medications. Small dogs face greater risk from the same absolute dose simply due to body weight. Senior dogs and dogs with existing liver or kidney disease process toxins less efficiently. Mention your dog's breed and any health conditions when you call."
-author: "Tom Harris"
-author_slug: "tom-harris"
-author_title: "Exotic Pets"
-author_bio: "Tom Harris is the byline used at Pet Doctor Guide for articles on reptiles, birds and small mammals: housing, diet and health basics. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You just watched your dog eat something off the counter, or maybe you came home to find a chewed-up package and a guilty-looking culprit staring back at you. Your stomach just dropped. That moment of "wait, is that toxic?" is one of the most common panicked calls we get in veterinary practice, and I want you to know: you're not overreacting. Some of the most dangerous substances for dogs look completely harmless to us. Xylitol, the sugar substitute in many sugar-free gums and peanut butters, can cause life-threatening liver failure at doses so small you'd barely notice them missing. Grapes and raisins, which seem like innocent snacks, can trigger acute kidney failure in some dogs with no predictable dose threshold. So if you're here because something just happened, keep reading. This guide is built around the questions I wish every pet owner had answers to before they needed them.

@@ -20,10 +20,10 @@ faqs:
    a: "If your dog has a mild limp but is otherwise acting normally, a 24-48 hour period of strict rest is reasonable before deciding whether to call your vet. If the limp hasn't improved meaningfully within 48 hours of rest, make the call. If it gets worse at any point during that window, don't wait."
  - q: "Is limping always a sign of pain?"
    a: "Almost always, yes. Occasionally a mechanical issue, like a nerve deficit or a conformational problem, can cause a gait abnormality that looks like a limp without the dog being painful in the traditional sense. But in the vast majority of cases, limping means something hurts. Treating it as a pain signal until proven otherwise is the right approach."
-author: "Karen Lopez"
-author_slug: "karen-lopez"
-author_title: "Dog Behavior"
-author_bio: "Karen Lopez is the byline used at Pet Doctor Guide for articles on dog behavior and reward-based training, including reactivity and fear. It is a pen name, not a certified dog trainer; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You glance over at your dog and something stops you cold: he's holding one front leg up off the ground, refusing to put weight on it. Five minutes ago he was fine. Now you're standing in your kitchen at 9 PM on a Sunday wondering if you need to find an emergency vet or if this can wait until morning. That moment of uncertainty is exactly what this guide is designed to help with.

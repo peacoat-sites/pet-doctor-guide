@@ -20,10 +20,10 @@ faqs:
    a: "This is the pattern that worries me most. Repeated unproductive retching with only small amounts of foam can be a sign of GDV (bloat), especially in large breeds. Treat this as a potential emergency and get to a vet, don't wait to see if it resolves."
  - q: "Can kidney disease cause a dog to vomit white foam?"
    a: "Yes. Uremia (the buildup of waste products when the kidneys aren't filtering properly) is a known cause of nausea and vomiting in dogs. It's often accompanied by excessive drinking, weight loss, and bad breath with a chemical or ammonia-like smell. If your dog is older and has these signs together, kidney disease is on the list and bloodwork will tell you quickly."
-author: "Tom Harris"
-author_slug: "tom-harris"
-author_title: "Exotic Pets"
-author_bio: "Tom Harris is the byline used at Pet Doctor Guide for articles on reptiles, birds and small mammals: housing, diet and health basics. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 White foam vomit from a dog who won't eat is one of those symptoms that genuinely ranges from "wait until morning" to "drive to the emergency clinic right now," and most of the advice online makes it sound like it's always one or the other. I'll be honest: that ambiguity used to frustrate me too, even after years in a clinical setting. So let me give you the real breakdown.

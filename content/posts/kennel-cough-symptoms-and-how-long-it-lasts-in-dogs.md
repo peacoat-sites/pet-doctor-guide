@@ -20,10 +20,10 @@ faqs:
    a: "Yes, very. Airborne transmission through respiratory secretions means dogs sharing a living space are at real risk. Separate food and water bowls, limit close contact if you can, and keep them out of dog parks or daycares until symptoms have been fully gone for a few days."
  - q: "When does kennel cough become pneumonia?"
    a: "If the infection moves into the lungs, you'll usually see more than coughing: a dog that seems genuinely sick, won't eat, has a high fever (over 104°F), breathes fast or with visible effort, or has a deep, wet-sounding cough rather than the dry honking. That picture needs a vet the same day, not tomorrow."
-author: "Michelle Chen"
-author_slug: "michelle-chen"
-author_title: "Cat Behavior"
-author_bio: "Michelle Chen is the byline used at Pet Doctor Guide for articles on cat behavior, body language and multi-cat households. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 A dog might start honking like a goose a few days into what looks like allergies, and the owner may become convinced it's serious. Kennel cough is one of those conditions that sounds genuinely alarming, looks scary at 11pm when you're Googling worst-case scenarios, and in most healthy adult dogs, will resolve on its own without a single dollar spent at the vet. The key is knowing the difference between normal kennel cough and a case that needs a vet visit today.

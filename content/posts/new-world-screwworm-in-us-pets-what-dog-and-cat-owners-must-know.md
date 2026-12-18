@@ -8,10 +8,10 @@ description: "New World Screwworm in US Pets: What Dog and Cat Owners Must Know.
 image: "/img/heroes/13024080.jpg"
 categories: ["trending"]
 tags: ["parasite prevention", "infectious disease", "dog health", "cat health"]
-author: "Tom Harris"
-author_slug: "tom-harris"
-author_title: "Exotic Pets"
-author_bio: "Tom Harris is the byline used at Pet Doctor Guide for articles on reptiles, birds and small mammals: housing, diet and health basics. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "new-world-screwworm-in-us-pets-what-dog-and-cat-owners-must-know"
 affiliate_disclosure: true
 ---

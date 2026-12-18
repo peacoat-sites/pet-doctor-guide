@@ -20,10 +20,10 @@ faqs:
    a: "As early as 8 weeks old. You won't be doing a full brush at that age, but handling the mouth, lifting the lips, and touching the teeth gets your puppy comfortable with the sensation. Introduce toothbrushing during the puppy phase and you'll have a cooperative adult dog. Waiting until they're two years old and set in their ways is much harder."
  - q: "What's the difference between gingivitis and periodontal disease, and does it matter?"
    a: "It matters a lot. Gingivitis is inflammation of the gums only. At this stage the damage is reversible with a professional cleaning and good home care. Periodontal disease means the infection has progressed to damage the bone and connective tissue that hold teeth in place. That damage is not reversible. Teeth may need to be extracted. Catching the problem at the gingivitis stage saves money, saves teeth, and spares your dog real pain."
-author: "Michelle Chen"
-author_slug: "michelle-chen"
-author_title: "Cat Behavior"
-author_bio: "Michelle Chen is the byline used at Pet Doctor Guide for articles on cat behavior, body language and multi-cat households. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most dog owners don't realize their pet has a dental problem until the smell hits them. You lean in for a cuddle, your dog yawns, and you pull back wondering if something crawled into their mouth and died. That moment of "wow, that's bad" is actually a turning point, because by the time you're noticing the odor, periodontal disease has very likely already started. Studies from the American Veterinary Dental College suggest that 80% of dogs show signs of periodontal disease by age three. Three years old. That's not a senior dog problem. That's a young dog problem that most people miss entirely.

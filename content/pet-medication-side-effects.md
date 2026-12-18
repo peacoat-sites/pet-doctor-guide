@@ -2,9 +2,9 @@
 title: "Pet Medication Side Effects: What FDA Reports Show for Flea, Heartworm and Pain Drugs"
 slug: "pet-medication-side-effects"
 date: 2026-12-01
-author: "Amanda Foster"
-author_slug: "amanda-foster"
-author_title: "Pet Health"
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
 description: "How often owners and vets report side effects, lack of effect and deaths for 24 common dog and cat medicines, including Bravecto, NexGard, Simparica, Heartgard, Apoquel and Librela, from FDA adverse event data."
 categories: ["Medications"]
 featured_depth: true

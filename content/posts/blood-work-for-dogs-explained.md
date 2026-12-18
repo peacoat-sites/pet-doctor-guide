@@ -20,10 +20,10 @@ faqs:
    a: "Most vets recommend at least once a year for dogs over 7, and twice a year for dogs over 10 or those with known health conditions. Dogs age roughly 5 to 7 times faster than humans in physiological terms. A lot can change in six months."
  - q: "What if I can't afford the full panel right now?"
    a: "Tell your vet. Seriously. Most veterinary teams would rather help you prioritize the most important tests within your budget than have you skip blood work entirely. If your dog is symptomatic, your vet can often tell you which specific markers matter most for what they're concerned about."
-author: "Rachel Sanders"
-author_slug: "rachel-sanders"
-author_title: "Pet First Aid"
-author_bio: "Rachel Sanders is the byline used at Pet Doctor Guide for articles on pet first aid and telling a true emergency from something that can wait for a regular appointment. It is a pen name, not a veterinary technician; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Your dog just had their annual exam, and the vet mentioned it's time for blood work. Or maybe your pup is sick, and the vet wants to run a panel before deciding on treatment. Either way, you're staring at an invoice with terms like "CBC" and "chemistry panel" and wondering what any of it actually means, whether it's really necessary, and what happens if the results come back abnormal.

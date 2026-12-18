@@ -8,10 +8,10 @@ description: "Learn the right bathing frequency for dogs with sensitive skin, pl
 image: "/img/heroes/4432261.jpg"
 categories: ["Grooming"]
 tags: ["skin problems", "grooming"]
-author: "Rachel Sanders"
-author_slug: "rachel-sanders"
-author_title: "Pet First Aid"
-author_bio: "Rachel Sanders is the byline used at Pet Doctor Guide for articles on pet first aid and telling a true emergency from something that can wait for a regular appointment. It is a pen name, not a veterinary technician; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "how-often-should-you-bathe-a-dog-with-sensitive-skin"
 affiliate_disclosure: true
 faqs:

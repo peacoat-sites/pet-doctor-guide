@@ -20,10 +20,10 @@ faqs:
    a: "For stable Stage 2 cats, most internists recommend bloodwork and urinalysis every 3 to 6 months. Stage 3 typically means every 3 months. Stage 4 cats often need monthly checks or more. These intervals aren't arbitrary; they let your vet catch worsening trends early enough to adjust management before a crisis. If your practice isn't scheduling these proactively, ask about them directly."
  - q: "My cat drinks a lot and urinates a lot now. Is that the CKD?"
    a: "Almost certainly yes. As the kidneys lose the ability to concentrate urine, cats compensate by drinking more to maintain fluid balance. This is called polyuria and polydipsia (PU/PD), and it's one of the most consistent early signs of CKD. It's actually a good sign that your cat is compensating, but it also means she needs consistent access to fresh water and ideally a wet food diet to support that increased fluid requirement."
-author: "Tom Harris"
-author_slug: "tom-harris"
-author_title: "Exotic Pets"
-author_bio: "Tom Harris is the byline used at Pet Doctor Guide for articles on reptiles, birds and small mammals: housing, diet and health basics. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Your cat just got diagnosed with chronic kidney disease, and the vet handed you a prescription diet pamphlet on your way out the door. Now you're home, staring at a bag of food your cat won't touch, reading ingredient labels you don't fully understand, and wondering whether you're slowly starving your cat or slowly killing her kidneys. The diagnosis is overwhelming enough without the diet piece feeling like a puzzle with missing pieces.

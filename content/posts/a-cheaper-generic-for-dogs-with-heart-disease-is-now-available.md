@@ -7,10 +7,10 @@ description: "Discover the new affordable generic medication for dogs with heart
 image: "/img/heroes/7474858.jpg"
 categories: ["trending"]
 tags: ["heart disease", "pet medications", "dog health"]
-author: "Karen Lopez"
-author_slug: "karen-lopez"
-author_title: "Dog Behavior"
-author_bio: "Karen Lopez is the byline used at Pet Doctor Guide for articles on dog behavior and reward-based training, including reactivity and fear. It is a pen name, not a certified dog trainer; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "a-cheaper-generic-for-dogs-with-heart-disease-is-now-available"
 affiliate_disclosure: true
 lastmod: 2026-11-16T16:00:00Z

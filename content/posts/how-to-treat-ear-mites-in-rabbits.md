@@ -6,10 +6,10 @@ description: "Learn how to identify and treat ear mites in rabbits, including ef
 image: "/img/heroes/31114806.jpg"
 categories: ["Common Conditions"]
 tags: ["ear problems", "parasite prevention"]
-author: "Michelle Chen"
-author_slug: "michelle-chen"
-author_title: "Cat Behavior"
-author_bio: "Michelle Chen is the byline used at Pet Doctor Guide for articles on cat behavior, body language and multi-cat households. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "how-to-treat-ear-mites-in-rabbits"
 affiliate_disclosure: true
 faqs:

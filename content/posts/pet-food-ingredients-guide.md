@@ -20,10 +20,10 @@ faqs:
    a: "A true food allergy involves an immune response. Symptoms often include itchy skin, recurrent ear infections, and gastrointestinal upset. A food intolerance is a digestive reaction without immune involvement, typically showing up as loose stools, gas, or vomiting without skin symptoms. Both can be triggered by specific ingredients. Diagnosis ideally involves a strict hydrolyzed or novel protein diet trial for 8 to 12 weeks with absolutely nothing else introduced. Your vet should guide this process."
  - q: "The ASPCA Poison Control Center lists xylitol as dangerous. How do I check for it in food?"
    a: "Xylitol is a sugar alcohol used as a sweetener, and it's extremely toxic to dogs, causing rapid insulin release and potentially fatal hypoglycemia. In pet food specifically it's uncommon, but it shows up in some peanut butter-based treats and dental chews. Always read the full ingredient list on any treat before giving it, and check the ASPCA Poison Control Center's database if you're unsure about a specific product. In cats, xylitol toxicity is less well-documented but still worth avoiding. If you believe your pet has ingested xylitol, call the ASPCA's Animal Poison Control at (888) 426-4435"
-author: "James Whitfield"
-author_slug: "james-whitfield"
-author_title: "Pet Nutrition"
-author_bio: "James Whitfield is the byline used at Pet Doctor Guide for articles on pet food labels, feeding amounts, supplements and diet changes. It is a pen name, not a veterinary nutritionist; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Pet food ingredient lists can look like chemistry exams. Chicken by-product meal, carrageenan, mixed tocopherols, brewers rice, sodium selenite. What does any of it actually mean? Ingredient lists are ordered by weight before cooking, which means a bag that leads with "real chicken" might contain far less actual meat protein than you think once that moisture-heavy chicken is cooked down. Understanding what you're reading isn't about being a neurotic pet parent. It's about making genuinely informed choices for an animal who depends entirely on you to get it right.

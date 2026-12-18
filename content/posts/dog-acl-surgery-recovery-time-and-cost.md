@@ -9,10 +9,10 @@ categories: ["Surgery"]
 tags: ["surgery recovery", "joint problems", "pet costs"]
 slug: "dog-acl-surgery-recovery-time-and-cost"
 affiliate_disclosure: true
-author: "Michelle Chen"
-author_slug: "michelle-chen"
-author_title: "Cat Behavior"
-author_bio: "Michelle Chen is the byline used at Pet Doctor Guide for articles on cat behavior, body language and multi-cat households. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Your dog just got the worst possible diagnosis from a knee injury, and now you're staring at a bill estimate that made your stomach drop. Many pet owners face the mental math of deciding whether a knee surgery estimate represents a manageable setback or a life-altering expense. So let's just talk honestly about what you're actually dealing with.

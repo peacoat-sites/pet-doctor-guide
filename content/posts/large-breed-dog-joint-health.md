@@ -7,10 +7,10 @@ description: "Help your large breed dog stay active and pain-free with expert ti
 image: "/img/heroes/18058228.jpg"
 categories: ["Breed Info"]
 tags: ["joint problems", "breed health", "pet nutrition"]
-author: "Michelle Chen"
-author_slug: "michelle-chen"
-author_title: "Cat Behavior"
-author_bio: "Michelle Chen is the byline used at Pet Doctor Guide for articles on cat behavior, body language and multi-cat households. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "large-breed-dog-joint-health"
 affiliate_disclosure: true
 lastmod: 2026-11-16T16:00:00Z

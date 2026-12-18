@@ -20,10 +20,10 @@ faqs:
    a: "Bloodwork is the only reliable answer. Target total T4 is generally in the mid-to-low normal range, around 1.5 to 2.5 µg/dL, though your vet will interpret this in context of your individual cat. Symptoms alone aren't enough to judge, some cats feel better before their levels are truly optimized."
  - q: "What happens if hyperthyroidism in cats goes untreated?"
    a: "The excess thyroid hormone puts chronic stress on the heart, which can lead to hypertrophic cardiomyopathy. Blood pressure often climbs, eventually causing retinal detachment and blindness. The kidneys suffer, weight loss becomes severe, and the cat's overall condition deteriorates over months to a couple of years. It's a slow decline, but it's not gentle."
-author: "Rachel Sanders"
-author_slug: "rachel-sanders"
-author_title: "Pet First Aid"
-author_bio: "Rachel Sanders is the byline used at Pet Doctor Guide for articles on pet first aid and telling a true emergency from something that can wait for a regular appointment. It is a pen name, not a veterinary technician; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Many cat owners worry that hyperthyroidism is a death sentence diagnosis. It's not. Hyperthyroidism is manageable with the right approach. Cats with this condition often have good survival rates and quality of life, with multiple treatment options available.

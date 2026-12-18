@@ -2,7 +2,8 @@
 title: "Foods Toxic to Dogs: The Complete Safety Guide (35+ Items)"
 description: "A comprehensive, searchable reference of foods toxic to dogs, with toxic compounds, symptoms, and what to do in each case. Backed by veterinary toxicology."
 date: 2026-06-10
-author: "Amanda Foster"
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
 slug: "foods-toxic-to-dogs"
 categories: ["Pet Safety"]
 tags: ["toxic substances", "dog health", "pet nutrition"]

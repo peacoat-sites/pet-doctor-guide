@@ -20,10 +20,10 @@ faqs:
    a: "Geography, clinic type, and what was performed. A general practice in a small town charges less than a AAHA-accredited specialty hospital in a major city. Both can provide excellent care. If the price gap feels extreme and you're in the same area, it's fair to shop around, but don't choose a vet on price alone."
  - q: "What's actually an emergency versus what can wait for the regular appointment?"
    a: "Breathing difficulty, collapse, pale or white gums, suspected poisoning, inability to urinate (especially in male dogs), severe vomiting or diarrhea with blood, seizures, or a bloated distended abdomen: these are emergencies. Go now, not in the morning. A limp that started today with no trauma history, a small lump you just noticed, a mild ear odor, or a one-time soft stool: these can almost always wait for a scheduled appointment. When in doubt, call your clinic's after-hours line before driving to an emergency hospital."
-author: "James Whitfield"
-author_slug: "james-whitfield"
-author_title: "Pet Nutrition"
-author_bio: "James Whitfield is the byline used at Pet Doctor Guide for articles on pet food labels, feeding amounts, supplements and diet changes. It is a pen name, not a veterinary nutritionist; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You budget carefully for your dog's food, toys, and the occasional emergency. Then the reminder card arrives for the annual checkup and you realize you have no idea what it's actually going to cost. You've heard numbers ranging from $50 to $400 for what people vaguely call a "routine visit," and the spread is so wide it's almost useless. Here's what most coverage on this topic gets wrong: they throw out a national average, call it a day, and leave you no better equipped to predict your own bill. Let's fix that.

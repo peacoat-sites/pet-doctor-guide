@@ -20,10 +20,10 @@ faqs:
    a: "Vomiting, excessive drooling, pawing at the mouth, lethargy, loss of appetite, difficulty breathing, muscle tremors, wobbliness or loss of coordination, and changes in urination (very little or a lot) are all red flags. Any of these after a known plant exposure means call your vet."
  - q: "Are outdoor cats at greater risk from toxic plants?"
    a: "Yes, significantly. Outdoor and indoor/outdoor cats can access landscaping plants, neighbor's gardens, and wild plants that indoor cats can't reach. The AAHA hospital accreditation standards emphasize wellness planning that accounts for your cat's specific lifestyle, and if yours goes outside, a conversation about environmental hazards is worth adding to your next annual exam."
-author: "Karen Lopez"
-author_slug: "karen-lopez"
-author_title: "Dog Behavior"
-author_bio: "Karen Lopez is the byline used at Pet Doctor Guide for articles on dog behavior and reward-based training, including reactivity and fear. It is a pen name, not a certified dog trainer; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 For example, imagine a cat brought into a clinic one spring afternoon, limp and drooling in a carrier lined with Easter grass. She'd put a beautiful lily arrangement on her dining table that morning. By evening, Miso had chewed on a few petals. She had no idea lilies were toxic. Most people don't. Within 72 hours of lily ingestion, a cat can go into acute kidney failure. The cat survived, but it was close, and it was expensive, and it was entirely preventable. Vets share that kind of story often because it's the one that lands. People hear "plants can be toxic to cats" and mentally file it under "probably fine." This article is for the people who want to actually know what's in their homes.

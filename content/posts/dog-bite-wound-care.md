@@ -20,10 +20,10 @@ faqs:
    a: "Topical antibiotic ointment like Neosporin has a role in minor wound care, but it's not a substitute for thorough washing, professional evaluation, or systemic antibiotics when indicated. Dog bite wounds, especially punctures, often require oral antibiotics because the infection risk is internal, where topical ointment doesn't reach. Apply it after cleaning if you're waiting to see a doctor, but don't use it as your only treatment and call it handled."
  - q: "How do I know if a dog bite needs stitches?"
    a: "Bites that are gaping, longer than about half an inch, or located on the face often benefit from closure to reduce scarring and restore function. However, as mentioned above, many dog bite wounds are intentionally left open, particularly punctures and wounds treated after a delay. A physician will weigh the cosmetic versus infection risk trade-off. Facial wounds are usually closed because of vascularity and cosmetic concerns. Hand wounds are usually left open because the infection risk there is higher and the anatomy is complex."
-author: "Karen Lopez"
-author_slug: "karen-lopez"
-author_title: "Dog Behavior"
-author_bio: "Karen Lopez is the byline used at Pet Doctor Guide for articles on dog behavior and reward-based training, including reactivity and fear. It is a pen name, not a certified dog trainer; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Your dog just nipped a visitor. Or maybe a neighbor's Lab got your hand during a leash tangle. Or your own cat got startled and your dog jumped in and now someone's bleeding and nobody's quite sure what happened. Whatever the specifics, you're here because there's a bite wound and you want to know what to do with it. Most articles will tell you to "seek medical attention immediately" and leave you there. That's not useful. Let's actually talk about what you're dealing with.

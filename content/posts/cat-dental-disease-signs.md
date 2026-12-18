@@ -20,10 +20,10 @@ faqs:
    a: "There's no single answer that fits every cat. Some cats need annual cleanings; others can go two years without significant buildup. Your vet will recommend a schedule based on your cat's individual genetics, diet, and oral health history. Starting annual exams by age two or three lets you catch problems before they become serious."
  - q: "My cat's teeth look fine but her breath is terrible. Is that still dental disease?"
    a: "Yes, it can be. Significant disease often hides below the gumline where you can't see it. Halitosis in cats is almost always a sign that something is going on, whether it's periodontal disease, tooth resorption, or less commonly, kidney disease or a gastrointestinal issue. Any persistent bad breath deserves a vet conversation. Dental disease doesn't announce itself with obvious drama in most cats. It shows up quietly in a bowl of uneaten food, a subtle flinch during a chin scratch, or a smell you've learned to ignore. You know your cat better than anyone, and that knowledge is genuinely useful"
-author: "Karen Lopez"
-author_slug: "karen-lopez"
-author_title: "Dog Behavior"
-author_bio: "Karen Lopez is the byline used at Pet Doctor Guide for articles on dog behavior and reward-based training, including reactivity and fear. It is a pen name, not a certified dog trainer; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Your cat's been pushing food around the bowl for three weeks now. Used to devour it in minutes. Now she sniffs, takes a bite or two, walks away. You figure she's just being picky. Then your vet finds a tooth so infected it needs extraction that same afternoon.

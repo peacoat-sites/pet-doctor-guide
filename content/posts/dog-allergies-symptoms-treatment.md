@@ -20,10 +20,10 @@ faqs:
    a: "Not necessarily. Grain allergies in dogs are actually quite uncommon. Most food-allergic dogs are reacting to animal proteins, not grains. The grain-free trend is more marketing than medicine in the allergy context. A novel protein or hydrolyzed diet prescribed by your vet will do far more than switching to a grain-free kibra from the pet store."
  - q: "Can I use human antihistamines on my dog?"
    a: "Some human antihistamines like diphenhydramine (plain Benadryl, not the decongestant formulas) are generally considered safe at appropriate weight-based doses, but you should confirm the correct dose and formulation with your vet before giving anything. Never give cetirizine (Zyrtec-D) or any antihistamine combined with a decongestant, as those can be toxic to dogs."
-author: "Rachel Sanders"
-author_slug: "rachel-sanders"
-author_title: "Pet First Aid"
-author_bio: "Rachel Sanders is the byline used at Pet Doctor Guide for articles on pet first aid and telling a true emergency from something that can wait for a regular appointment. It is a pen name, not a veterinary technician; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Your dog has been scratching the same spot on his belly for three weeks straight. You've checked for fleas twice, switched his shampoo, and he's *still* going at it. Sound familiar? Allergies are one of the most common reasons dogs end up at the vet, accounting for a significant chunk of all dermatology-related visits in small animal practice. And yet they're also one of the most misunderstood conditions dog owners deal with, partly because the symptoms can look like a dozen other things, and partly because there's no single cure that works for every dog.

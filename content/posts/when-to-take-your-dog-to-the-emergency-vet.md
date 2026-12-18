@@ -8,10 +8,10 @@ description: "Learn which symptoms require an immediate vet visit and which can 
 image: "/img/heroes/6235020.jpg"
 categories: ["Emergency Care"]
 tags: ["emergency care", "dog health"]
-author: "Michelle Chen"
-author_slug: "michelle-chen"
-author_title: "Cat Behavior"
-author_bio: "Michelle Chen is the byline used at Pet Doctor Guide for articles on cat behavior, body language and multi-cat households. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "when-to-take-your-dog-to-the-emergency-vet"
 affiliate_disclosure: true
 faqs:

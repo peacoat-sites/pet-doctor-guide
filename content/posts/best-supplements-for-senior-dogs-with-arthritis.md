@@ -20,10 +20,10 @@ faqs:
    a: "Always. This isn't just a liability-covering answer. Some supplements interact with medications, affect bloodwork results, or change how drugs are metabolized. Your vet can also help you assess whether the doses you're using are appropriate. If your vet dismisses all supplements without discussion, that's worth a second opinion from a vet who practices integrative medicine."
  - q: "Are expensive prescription joint supplements worth it over OTC options?"
    a: "Not always. Some prescription products like Adequan (an injectable polysulfated glycosaminoglycan) have strong evidence behind them and genuinely outperform oral supplements in some dogs. But many 'veterinary-grade' chews sold in clinics are marked up significantly for formulations that aren't meaningfully superior to quality OTC options. I'd evaluate case by case. Adequan is worth asking about specifically for moderate-to-severe arthritis. The fancy $65 bag of chews from the waiting room display? Maybe less so."
-author: "Michelle Chen"
-author_slug: "michelle-chen"
-author_title: "Cat Behavior"
-author_bio: "Michelle Chen is the byline used at Pet Doctor Guide for articles on cat behavior, body language and multi-cat households. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Your dog is slowing down. Maybe you noticed it on the stairs first, or maybe it was the way she hesitated before jumping onto the couch she's claimed for the last nine years. You're Googling at 11pm, reading ingredient labels you don't fully understand, wondering if you're doing enough. Many owners find themselves in this situation, searching for ways to support their aging dog. The guidance below focuses on what's actually useful.

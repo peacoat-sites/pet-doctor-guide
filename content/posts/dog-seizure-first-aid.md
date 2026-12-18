@@ -8,10 +8,10 @@ description: "Learn what to do if your dog has a seizure, including step-by-step
 image: "/img/heroes/6517563.jpg"
 categories: ["Emergency Care"]
 tags: ["emergency care", "dog health"]
-author: "James Whitfield"
-author_slug: "james-whitfield"
-author_title: "Pet Nutrition"
-author_bio: "James Whitfield is the byline used at Pet Doctor Guide for articles on pet food labels, feeding amounts, supplements and diet changes. It is a pen name, not a veterinary nutritionist; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "dog-seizure-first-aid"
 affiliate_disclosure: true
 faqs:

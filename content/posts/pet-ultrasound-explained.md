@@ -20,10 +20,10 @@ faqs:
    a: "A normal ultrasound is genuinely good news, even when you're still worried about your pet's symptoms. It rules out a significant list of serious conditions. If symptoms persist after a normal scan, your vet will likely consider other diagnostics. A clean ultrasound narrows the field considerably and that's valuable information, not wasted effort."
  - q: "How do I know if my pet needs an ultrasound urgently?"
    a: "Some situations call for same-day emergency imaging. These include a distended or painful abdomen, suspected internal bleeding after trauma, collapse or sudden weakness, or a male cat that hasn't urinated. If your pet is showing any of these signs, call your vet or an emergency clinic immediately rather than waiting for a scheduled appointment. When in doubt, call first and describe what you're seeing."
-author: "Rachel Sanders"
-author_slug: "rachel-sanders"
-author_title: "Pet First Aid"
-author_bio: "Rachel Sanders is the byline used at Pet Doctor Guide for articles on pet first aid and telling a true emergency from something that can wait for a regular appointment. It is a pen name, not a veterinary technician; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Your dog just had X-rays, and the vet comes back into the room saying, "I think we need to do an ultrasound." Your stomach drops a little. You nod, but you're already running through questions you don't quite know how to ask. What are they looking for that the X-rays couldn't show? Is this serious? How much is this going to cost?

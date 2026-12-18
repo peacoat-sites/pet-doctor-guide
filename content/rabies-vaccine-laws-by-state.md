@@ -2,9 +2,9 @@
 title: "Dog Rabies Vaccine Laws by State (2026): Requirements, 1-Year vs 3-Year, and Exemptions"
 slug: "rabies-vaccine-laws-by-state"
 date: 2026-07-19
-author: "Amanda Foster"
-author_slug: "amanda-foster"
-author_title: "Pet Health"
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
 description: "Whether rabies vaccination is required for dogs in your state, how often boosters are legally due (1-year vs 3-year), and whether a medical exemption is allowed, for all 50 states plus DC."
 categories: ["Preventive Care"]
 featured_depth: true

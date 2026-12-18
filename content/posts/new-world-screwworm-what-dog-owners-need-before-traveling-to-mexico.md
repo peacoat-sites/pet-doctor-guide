@@ -8,10 +8,10 @@ description: "New World Screwworm poses serious risks to dogs in Mexico. Learn w
 image: "/img/heroes/7121954.jpg"
 categories: ["trending"]
 tags: ["parasite prevention", "infectious disease", "dog health"]
-author: "Karen Lopez"
-author_slug: "karen-lopez"
-author_title: "Dog Behavior"
-author_bio: "Karen Lopez is the byline used at Pet Doctor Guide for articles on dog behavior and reward-based training, including reactivity and fear. It is a pen name, not a certified dog trainer; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "new-world-screwworm-what-dog-owners-need-before-traveling-to-mexico"
 affiliate_disclosure: true
 ---

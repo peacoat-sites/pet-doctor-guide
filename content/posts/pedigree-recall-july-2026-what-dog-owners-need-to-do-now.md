@@ -7,10 +7,10 @@ description: "Pedigree dog food recall July 2026: Learn what products are affect
 image: "/img/heroes/8434641.jpg"
 categories: ["trending"]
 tags: ["pet food recalls", "dog health", "pet nutrition"]
-author: "Tom Harris"
-author_slug: "tom-harris"
-author_title: "Exotic Pets"
-author_bio: "Tom Harris is the byline used at Pet Doctor Guide for articles on reptiles, birds and small mammals: housing, diet and health basics. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "pedigree-recall-july-2026-what-dog-owners-need-to-do-now"
 affiliate_disclosure: true
 ---

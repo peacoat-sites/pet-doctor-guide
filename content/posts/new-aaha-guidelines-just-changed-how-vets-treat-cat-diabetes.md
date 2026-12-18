@@ -8,10 +8,10 @@ description: "Discover how the latest AAHA guidelines are transforming feline di
 image: "/img/heroes/6816862.jpg"
 categories: ["trending"]
 tags: ["diabetes", "cat health", "hormone disorders"]
-author: "Karen Lopez"
-author_slug: "karen-lopez"
-author_title: "Dog Behavior"
-author_bio: "Karen Lopez is the byline used at Pet Doctor Guide for articles on dog behavior and reward-based training, including reactivity and fear. It is a pen name, not a certified dog trainer; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "new-aaha-guidelines-just-changed-how-vets-treat-cat-diabetes"
 affiliate_disclosure: true
 ---

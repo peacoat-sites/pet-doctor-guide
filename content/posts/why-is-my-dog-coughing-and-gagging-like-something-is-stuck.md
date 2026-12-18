@@ -20,10 +20,10 @@ faqs:
    a: "True choking: the dog is silent or making a high-pitched wheeze, is in obvious panic, pawing at his face, and his gums are starting to change color. Coughing: there's audible noise, the dog may retch and gag but is moving air. A coughing or hacking dog is scary but not the same emergency as a dog with a fully obstructed airway. Still, when in doubt, call your vet."
  - q: "Can allergies make my dog cough and gag like this?"
    a: "Yes, though it's less common than in humans. Environmental allergies can cause enough post-nasal drip and throat irritation to trigger a gag-cough, and some dogs have reactions to inhaled irritants like cigarette smoke, candles, or cleaning sprays. If the coughing is seasonal or linked to a specific environment, mention that to your vet as it genuinely changes the diagnostic approach."
-author: "Rachel Sanders"
-author_slug: "rachel-sanders"
-author_title: "Pet First Aid"
-author_bio: "Rachel Sanders is the byline used at Pet Doctor Guide for articles on pet first aid and telling a true emergency from something that can wait for a regular appointment. It is a pen name, not a veterinary technician; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Your dog is coughing like he swallowed a pinecone and you're standing there doing the mental math: is this an emergency or will it pass in two minutes? Most articles punt immediately with "take your dog to the vet" and leave you no smarter than when you started. That's not useful. Let me actually help you figure out what's going on.

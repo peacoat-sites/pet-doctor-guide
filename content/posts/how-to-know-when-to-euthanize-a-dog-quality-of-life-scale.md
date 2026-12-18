@@ -20,10 +20,10 @@ faqs:
    a: "The research on this is limited but the clinical consensus among most vets and behaviorists is yes, if it's logistically possible and the other pet is not distressed by the situation. Animals who are allowed to sniff and be near a deceased companion appear to grieve differently than those who simply experience a companion's disappearance. It's not required, but many families find it meaningful."
  - q: "How much does in-home euthanasia typically cost compared to a clinic?"
    a: "In-home euthanasia is generally more expensive than an in-clinic appointment, often ranging from roughly double to triple the base cost depending on your location and the provider. For many families, the ability to have their dog pass at home, in their own bed, is worth it. Some veterinary hospice organizations offer sliding-scale pricing. Ask your regular vet if they offer house calls, or search the IAAHPC directory for a certified practitioner."
-author: "Tom Harris"
-author_slug: "tom-harris"
-author_title: "Exotic Pets"
-author_bio: "Tom Harris is the byline used at Pet Doctor Guide for articles on reptiles, birds and small mammals: housing, diet and health basics. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 The "how will I know?" question is difficult to answer. By the time most pet owners are searching for quality of life scales, they've already been watching their dog for weeks or months with growing concern. The information available online varies widely in quality. Some of it is genuinely helpful, while much of it is vague in a way that can make grieving people feel worse, not better.

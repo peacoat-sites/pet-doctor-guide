@@ -21,10 +21,10 @@ faqs:
    a: "If your dog was uncomfortable, then suddenly belched or passed gas and seems completely normal, that's more consistent with simple gas or mild gastric dilatation that self-resolved. True GDV doesn't resolve on its own through burping. That said, if you're uncertain or if your dog is a high-risk breed, a same-day call to your vet is always reasonable. Better to ask and be reassured than to assume all is well."
  - q: "What is a gastropexy and should my dog get one?"
    a: "A gastropexy is a surgery that permanently attaches the stomach to the inner body wall, preventing rotation. It's highly effective at preventing GDV (though not gastric dilatation). It does not prevent a dog from being uncomfortable from gas. For high-risk breeds, many veterinary specialists consider prophylactic gastropexy one of the best decisions an owner can make. Ask your vet specifically whether your dog's breed, age, and lifestyle make them a good candidate."
-author: "Amanda Foster"
-author_slug: "amanda-foster"
-author_title: "Pet Health"
-author_bio: "Amanda Foster is the byline used at Pet Doctor Guide for articles on preventive care, common symptoms, vet visits and when a problem needs a vet right away. It is a pen name, not a veterinarian; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 
 ---
 Your dog just ate dinner and now he's pacing. His belly looks bigger than usual and he keeps trying to vomit without bringing anything up. Maybe you searched "dog stomach swollen after eating" and landed here. Or maybe you've heard bloat mentioned at the dog park and always meant to learn more, and something tonight made you finally look it up. Either way, read this carefully. Bloat in large breed dogs is one of the few conditions in veterinary medicine where the window between "treatable" and "too late" can close in a matter of hours.

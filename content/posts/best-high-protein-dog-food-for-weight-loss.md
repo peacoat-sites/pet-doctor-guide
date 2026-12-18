@@ -20,10 +20,10 @@ faqs:
    a: "There's a genuine argument for wet food here. The high moisture content adds bulk and may increase satiety without adding significant calories, and many wet foods have a strong dry-matter protein percentage once you do the math. The downside is cost and the logistics of storage. A combination approach, a high-protein kibble base with some high-quality wet food mixed in, works well for a lot of dogs."
  - q: "Can I put my dog on a high-protein diet without my vet's input?"
    a: "For a generally healthy adult dog who's moderately overweight, yes, with some caveats. You should know their starting weight, you should be monitoring body condition monthly, and you should rule out any obvious symptoms of underlying disease first. If your dog is significantly obese, elderly, has any existing health conditions, or isn't losing weight after 8 weeks on a sensible plan, loop in your vet. Getting it wrong over many months costs more than a single vet visit."
-author: "Karen Lopez"
-author_slug: "karen-lopez"
-author_title: "Dog Behavior"
-author_bio: "Karen Lopez is the byline used at Pet Doctor Guide for articles on dog behavior and reward-based training, including reactivity and fear. It is a pen name, not a certified dog trainer; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Your dog is overweight. You switched to a "weight management" kibble six months ago. Nothing happened. Maybe a pound down, maybe not even that.

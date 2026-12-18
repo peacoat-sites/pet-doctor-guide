@@ -20,10 +20,10 @@ faqs:
    a: "The research doesn't support that assumption. The DCM reports actually included a disproportionate number of boutique, exotic, or small-brand (BEG) diets, which is precisely why the FDA flagged that category. Larger brands with veterinary nutritionists on staff and published feeding trials often have more rigorous quality control, even if their marketing is less exciting."
  - q: "How do I know if a dog food brand is trustworthy?"
    a: "Look for AAFCO compliance, named animal proteins at the top of the ingredient list, a company that employs a board-certified veterinary nutritionist, and a clean or limited recall history. You can also look for brands that conduct AAFCO feeding trials rather than just formulating to meet nutrient profiles on paper, since trials involve actually feeding the food to dogs and monitoring health outcomes."
-author: "Tom Harris"
-author_slug: "tom-harris"
-author_title: "Exotic Pets"
-author_bio: "Tom Harris is the byline used at Pet Doctor Guide for articles on reptiles, birds and small mammals: housing, diet and health basics. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Standing in the pet food aisle can feel confusing when grain-free options tout "natural" and "ancestral" marketing, while you've also heard concerns about heart disease. The answer to whether grain-free is better is messier than either camp wants to admit.

@@ -20,10 +20,10 @@ faqs:
    a: "No. Increased thirst and urination have several causes including diabetes mellitus, hyperthyroidism (very common in senior cats), urinary tract infections, liver disease, and even behavioral changes. Hyperthyroidism and CKD actually occur together frequently in older cats, which complicates treatment. The only way to distinguish causes is bloodwork and urinalysis. Don't assume, and don't wait too long to get it checked."
  - q: "How do I know when it's time to let go?"
    a: "This is the hardest question and there's no clean answer. Veterinary quality-of-life scales like the HHHHHMM scale (Hurt, Hunger, Hydration, Hygiene, Happiness, Mobility, and More good days than bad) can give you a structured framework. When a cat is no longer eating despite appetite stimulants, is vomiting daily, has lost interest in everything she once enjoyed, and is spending most of her time hiding or lying still, she's telling you something. Trust what you see. Your vet can help you interpret it, but you know your cat."
-author: "Tom Harris"
-author_slug: "tom-harris"
-author_title: "Exotic Pets"
-author_bio: "Tom Harris is the byline used at Pet Doctor Guide for articles on reptiles, birds and small mammals: housing, diet and health basics. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Increased thirst and urination are among the first signs of kidney disease in older cats. Weight loss without a diet change and a duller coat may accompany these changes. If you notice this pattern, chronic kidney disease is worth investigating with your vet. Here's what I'll be honest about upfront: kidney disease is the single most common serious illness in senior cats, affecting an estimated 30 to 40 percent of cats over age 10. It means if you have a geriatric cat, kidney disease isn't some remote possibility you're hoping to avoid. It's something you genuinely need to understand now, before you're sitting in an exam room in crisis mode.

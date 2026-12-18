@@ -20,10 +20,10 @@ faqs:
    a: "Yes, absolutely. Hypothyroidism is the most common culprit, affecting about 0.2 to 0.6% of dogs, with Golden Retrievers, Dobermans, and Boxers being among the more commonly affected breeds. Cushing's disease is another possibility. If you've genuinely been tracking food and your dog still can't lose weight, request a full thyroid panel (T4 at minimum, ideally free T4 by equilibrium dialysis) and a urinalysis. Don't let your vet dismiss weight gain as 'just overfeeding' without ruling out metabolic causes, especially if other symptoms are present. Resources like PetMD's veterinary resource libr"
  - q: "Are there any foods that are toxic if I'm trying to supplement my dog's diet with low-calorie snacks?"
    a: "Yes, and this is critical. Grapes and raisins can cause kidney failure. Xylitol (an artificial sweetener found in many 'sugar-free' peanut butters and other products) is extremely toxic. Onions and garlic cause red blood cell damage. Macadamia nuts cause neurological symptoms. Plain carrots, plain cooked green beans, cucumber slices, and plain watermelon (no rind or seeds) are safe low-calorie options. If you're ever unsure whether something your dog ate could be toxic, the ASPCA Poison Control Center hotline is available 24 hours a day, though a consultation fee does apply."
-author: "Tom Harris"
-author_slug: "tom-harris"
-author_title: "Exotic Pets"
-author_bio: "Tom Harris is the byline used at Pet Doctor Guide for articles on reptiles, birds and small mammals: housing, diet and health basics. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Your dog's ribs should be easy to feel but not easy to see. Run your fingers along his side right now. If you're pressing through more than a thin layer of fat before you feel bone, your dog is likely overweight. If you can't feel them at all, he may be obese. It sounds harsh, but here's the reality: the Association for Pet Obesity Prevention estimates that over 55% of dogs in the United States are overweight or obese. That means the chunky, round-bellied dog you're picturing is actually the norm in most American households. And that norm is quietly shortening dogs' lives.

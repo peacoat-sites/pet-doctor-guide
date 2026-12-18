@@ -7,10 +7,10 @@ description: "Bravecto Quantum is a once-yearly flea and tick prevention shot fo
 image: "/img/heroes/7468978.jpg"
 categories: ["trending"]
 tags: ["parasite prevention", "pet medications", "tick-borne disease"]
-author: "Tom Harris"
-author_slug: "tom-harris"
-author_title: "Exotic Pets"
-author_bio: "Tom Harris is the byline used at Pet Doctor Guide for articles on reptiles, birds and small mammals: housing, diet and health basics. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "bravecto-quantum-what-pet-owners-need-to-know-about-the-once-yearly-fl"
 affiliate_disclosure: true
 ---

@@ -20,10 +20,10 @@ faqs:
    a: "Ask your vet to scan your pet at the next visit and write down the number. Then search that number through the AAHA Universal Pet Microchip Lookup Tool to see what registry it's associated with. Contact that registry to update the ownership information or add yourself as a contact. Some registries require documentation (like adoption papers) to transfer ownership. This is worth doing promptly, especially if your contact information isn't on file."
  - q: "Is there any health risk from the microchip itself?"
    a: "This concern comes up, and it's worth addressing honestly. There have been rare reports of tumors at chip implant sites in animals, which prompted some concern. Regulatory and veterinary organizations, including the British Small Animal Veterinary Association, have reviewed the available data and concluded that the incidence is extremely low, likely no higher than background rates of soft tissue tumors in those locations, and that the benefits of microchipping substantially outweigh the risk. No procedure is entirely without any conceivable risk, but this one is considered very safe."
-author: "Michelle Chen"
-author_slug: "michelle-chen"
-author_title: "Cat Behavior"
-author_bio: "Michelle Chen is the byline used at Pet Doctor Guide for articles on cat behavior, body language and multi-cat households. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Your dog bolts through an open gate during a thunderstorm. By morning, he's been picked up by animal control, scanned, and is already on his way home before you've even finished printing lost-dog flyers. That's not luck. That's a microchip working exactly as intended. If your pet doesn't have one yet, you're probably wondering whether it's worth it, whether it hurts, and how the whole thing actually works.

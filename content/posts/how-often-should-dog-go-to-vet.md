@@ -20,10 +20,10 @@ faqs:
    a: "Use the triage table above as a starting point. The clearest emergency signs are: difficulty breathing, unproductive retching with a distended abdomen (possible bloat), seizures lasting more than 2 to 3 minutes, pale or white gums, suspected poisoning, collapse, or uncontrolled bleeding. Any of those situations means emergency care now, not Monday morning."
  - q: "My senior dog hates the vet. Is there anything I can help with that?"
    a: "Absolutely. Talk to your vet about anti-anxiety options, which might be as simple as a pre-visit medication or gabapentin for dogs with significant anxiety. You can also ask about fear-free handling techniques, which many clinics are now trained in. Keeping your dog's carrier or crate out at home and feeding treats near it helps reduce the 'carrier = vet' association over time. The American Veterinary Medical Association (AVMA) has solid public resources on reducing veterinary visit stress if you want to read further."
-author: "Karen Lopez"
-author_slug: "karen-lopez"
-author_title: "Dog Behavior"
-author_bio: "Karen Lopez is the byline used at Pet Doctor Guide for articles on dog behavior and reward-based training, including reactivity and fear. It is a pen name, not a certified dog trainer; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Most dog owners wait until something's obviously wrong to call the vet. Here's a fact that should change that thinking: dogs can lose 75% of their kidney function without showing a single symptom. By the time your dog seems off, the disease has often been quietly progressing for months or years. Routine wellness visits aren't just about vaccines and a quick heart listen. They're your best shot at catching the invisible stuff early, when you actually have treatment options.

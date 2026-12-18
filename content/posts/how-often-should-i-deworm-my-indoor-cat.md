@@ -20,10 +20,10 @@ faqs:
    a: "A follow-up fecal float exam two to three weeks after treatment is the most reliable way to confirm clearance. Visible tapeworm segments should stop appearing within a few days of praziquantel treatment. If symptoms persist or the fecal comes back positive again, that's worth a conversation with your vet about whether retreatment or a different protocol makes sense."
  - q: "Do I need to deworm my cat if she's on flea prevention year-round?"
    a: "Flea prevention dramatically reduces tapeworm risk, and some flea prevention products (like Revolution Plus) cover certain intestinal worms simultaneously. But flea prevention alone doesn't cover all parasite types, and it doesn't retroactively clear any existing infection. A baseline fecal exam is still a good idea, especially for cats who've never had one or were recently adopted."
-author: "Michelle Chen"
-author_slug: "michelle-chen"
-author_title: "Cat Behavior"
-author_bio: "Michelle Chen is the byline used at Pet Doctor Guide for articles on cat behavior, body language and multi-cat households. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Many cat owners assume that because their cat never steps foot outside, worms simply aren't a concern.  Vets regularly see it in practice: a perfectly indoor, pampered apartment cat presenting with a tapeworm segment stuck to the fur near their tail. The owner is typically baffled. 

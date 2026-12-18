@@ -20,10 +20,10 @@ faqs:
    a: "Recurrent infections almost always have an underlying trigger. Environmental allergies, food allergies (especially to chicken or beef, which are the most common culprits), and hypothyroidism are the big three. Ask your vet about allergy testing or a food elimination trial, not just more ear medication."
  - q: "Is the dark brown gunk in my dog's ear yeast or ear mites?"
    a: "Both can cause dark debris, but ear mites are much more common in puppies and cats than in adult dogs who don't have outdoor cat exposure. Yeast debris tends to be darker, waxier, and smellier. Your vet can tell them apart in 60 seconds with an otoscope or a quick swab. If you're not sure, don't guess."
-author: "Amanda Foster"
-author_slug: "amanda-foster"
-author_title: "Pet Health"
-author_bio: "Amanda Foster is the byline used at Pet Doctor Guide for articles on preventive care, common symptoms, vet visits and when a problem needs a vet right away. It is a pen name, not a veterinarian; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Your dog is shaking his head like he's trying to fling something off, one ear smells vaguely like a corn chip or sourdough bread, and the inside of the flap looks pink and a little gunky. You've seen this before. Maybe it's the third time this year. You already know what it is.

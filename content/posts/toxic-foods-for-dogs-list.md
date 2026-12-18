@@ -20,10 +20,10 @@ faqs:
    a: "I'd strongly advise against doing this on your own. Activated charcoal can be helpful in clinical settings for certain toxins, but it's not appropriate for all ingestions, it can cause hypernatremia (dangerous sodium levels) if not properly dosed and hydrated, and it makes a complete mess in a dog who vomits. This is a vet-administered intervention, not a home remedy."
  - q: "How do I know if a peanut butter treat I made is safe?"
    a: "Check every ingredient on your peanut butter label specifically for xylitol. Also check for erythritol, which is another sugar alcohol sometimes used alongside xylitol. If the label says 'sugar-free' or 'no sugar added,' be especially careful. Standard commercial peanut butters like Jif or Skippy (original formulas) don't contain xylitol, but formulations can change, so checking the current label every time is a good habit."
-author: "James Whitfield"
-author_slug: "james-whitfield"
-author_title: "Pet Nutrition"
-author_bio: "James Whitfield is the byline used at Pet Doctor Guide for articles on pet food labels, feeding amounts, supplements and diet changes. It is a pen name, not a veterinary nutritionist; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most dog owners know grapes are bad. What fewer people realize is that a single grape can potentially cause acute kidney failure in a 20-pound dog, and toxicologists still don't fully understand why. That's the part that makes this so unsettling. It's not a dose-dependent toxin where "a little is probably fine." There's no safe threshold anyone can point to with confidence. This guide goes beyond a bland "avoid chocolate" list to explain what these foods actually do inside your dog's body, why some are genuinely terrifying, and how to tell the difference between a real emergency and a call-your-vet-Monday situation.

@@ -20,10 +20,10 @@ faqs:
    a: "Modern digital radiography equipment produces excellent images at both settings. The bigger quality variable is the reader: a board-certified veterinary radiologist will catch subtleties a general practitioner might miss, especially for chest and abdominal cases. Many general practices send complex films out for specialist review specifically for this reason."
  - q: "What if I genuinely can't afford the x-ray right now?"
    a: "Tell your vet. Directly and clearly. They can't help you find alternatives if they don't know cost is a barrier. Options might include a payment plan, a teleradiology consultation for a second opinion at lower cost, or a triage conversation about what the minimum necessary imaging looks like. There are also nonprofit organizations like the Pet Fund and RedRover Relief that offer financial assistance for veterinary care. It's worth a phone call."
-author: "Tom Harris"
-author_slug: "tom-harris"
-author_title: "Exotic Pets"
-author_bio: "Tom Harris is the byline used at Pet Doctor Guide for articles on reptiles, birds and small mammals: housing, diet and health basics. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Most pet owners learn what an x-ray costs at the worst possible moment: their dog is limping badly, it's 9 PM on a Friday, and the emergency clinic just quoted them a number that makes their stomach drop. That's exactly when you don't want surprises. So let's talk about what pet x-rays actually cost, why prices swing so wildly, and how to avoid getting blindsided when your animal needs imaging fast.

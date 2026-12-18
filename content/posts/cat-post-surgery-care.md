@@ -20,10 +20,10 @@ faqs:
    a: "Honestly, the post-surgery period is a good time to review toxin risks across the board. The ASPCA Poison Control Center has a comprehensive database of toxic plants and substances for cats. Lilies are a particular concern since even small exposures can cause kidney failure. A cat who is groggy from anesthesia and confined to one room is unlikely to be exploring, but as they regain energy over the coming days, household hazards become relevant again."
  - q: "My cat seems more anxious than usual since surgery. Is this normal?"
    a: "Yes, and it's more common than people expect. The combination of an unfamiliar clinic environment, anesthesia, pain, and the discomfort of a cone can genuinely stress a cat out for several days. PetMD's veterinary resource library has good information on feline stress signals if you want to understand what you're observing. Feliway diffusers (synthetic feline pheromones) can help create a calmer recovery space. If the anxiety is severe or persisting past the first week, your vet may recommend short-term anti-anxiety support."
-author: "Michelle Chen"
-author_slug: "michelle-chen"
-author_title: "Cat Behavior"
-author_bio: "Michelle Chen is the byline used at Pet Doctor Guide for articles on cat behavior, body language and multi-cat households. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people think the hard part's over once their cat wakes up from anesthesia. I thought that too, years ago, until I watched a routine spay turn into a three-day emergency because the owner didn't know what "normal recovery" actually looked like. The cat had been licking her incision obsessively, the owner figured it was just grooming, and by the time she called, the wound was open and infected. The surgery itself was textbook. The recovery fell apart. That gap between "procedure done" and "cat fully healed" is where most post-surgical complications live, and it's almost entirely preventable if you know what to watch for.

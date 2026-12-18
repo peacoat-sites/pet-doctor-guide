@@ -3,8 +3,8 @@ title: "Pet Health Glossary: 55 Terms Explained in Plain English"
 date: 2026-07-15
 slug: "glossary"
 description: "Every pet health term you keep running into, defined in plain English. 55 definitions, alphabetical, written for beginners."
-author: "Rachel Sanders"
-author_slug: "rachel-sanders"
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
 lastmod: 2026-07-16
 ---
 

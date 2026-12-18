@@ -20,10 +20,10 @@ faqs:
    a: "Yes, genuinely. Pickiness is real and can be triggered by formula changes, temperature, texture, bowl material, or location. But picky eating and complete food refusal are different things. A picky cat will usually eat something they love. If your cat won't touch any food at all for two full days, picky is probably not the full explanation."
  - q: "Should I try to syringe-feed my cat if they won't eat?"
    a: "Only if your vet has specifically advised this, and only with appropriate foods. Forcing the wrong food or forcing food too quickly can cause aspiration or make nausea worse. It's not something to do as a home experiment. If you're at the point of considering syringe feeding, your cat needs to see a vet so you know what you're actually dealing with."
-author: "Amanda Foster"
-author_slug: "amanda-foster"
-author_title: "Pet Health"
-author_bio: "Amanda Foster is the byline used at Pet Doctor Guide for articles on preventive care, common symptoms, vet visits and when a problem needs a vet right away. It is a pen name, not a veterinarian; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Two days. That's the number that should shift you from "oh, she's just being picky" to "okay, I actually need to figure out what's going on." Not three days. Not a week. Forty-eight hours of a cat not eating is the point where biology starts working against you, even when your cat seems completely fine otherwise.

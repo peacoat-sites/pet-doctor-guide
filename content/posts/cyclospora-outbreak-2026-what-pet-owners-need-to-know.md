@@ -8,10 +8,10 @@ description: "Cyclospora Outbreak 2026: What Pet Owners Need to Know. Learn how 
 image: "/img/heroes/6927894.jpg"
 categories: ["trending"]
 tags: ["infectious disease", "digestive problems"]
-author: "Karen Lopez"
-author_slug: "karen-lopez"
-author_title: "Dog Behavior"
-author_bio: "Karen Lopez is the byline used at Pet Doctor Guide for articles on dog behavior and reward-based training, including reactivity and fear. It is a pen name, not a certified dog trainer; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "cyclospora-outbreak-2026-what-pet-owners-need-to-know"
 affiliate_disclosure: true
 ---

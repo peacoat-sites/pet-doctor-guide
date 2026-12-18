@@ -20,10 +20,10 @@ faqs:
    a: "Generally yes, with planning. Kennel cough is usually self-limiting in healthy adult dogs, like a chest cold. It's more serious in puppies, seniors, or immunocompromised dogs. Keep the dog away from other dogs until they've been symptom-free for 2 weeks, and ask whether antibiotics have been prescribed."
  - q: "How do I know if a rescue dog has behavioral issues that signal a health problem?"
    a: "Sudden aggression, sensitivity to being touched in certain areas, and unusual lethargy can all have physical causes. Pain is a big one. A dog that snaps when you touch its hips might not be 'aggressive'; it might have a painful joint. Get the vet exam before labeling the behavior."
-author: "Michelle Chen"
-author_slug: "michelle-chen"
-author_title: "Cat Behavior"
-author_bio: "Michelle Chen is the byline used at Pet Doctor Guide for articles on cat behavior, body language and multi-cat households. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Roughly half of rescue dogs show at least one health issue within the first 30 days post-adoption that their new owners weren't aware of. Not because shelters are hiding things. Because health assessments done on stressed, under-observed animals in noisy kennels miss a lot, and because most adopters don't know what to look for before they sign the paperwork.

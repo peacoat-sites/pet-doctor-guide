@@ -20,10 +20,10 @@ faqs:
    a: "If you're using an oral chewable and there are no fleas or ticks showing up on your dog despite real outdoor exposure, it's working. For topical products, do a quick once-over after outdoor time in high-risk areas. Running a flea comb through the coat and checking the base of the tail (a common flea hangout) is a good habit. If you start seeing live fleas consistently despite being on prevention, the product may not be the right fit for your geographic area or your dog's lifestyle. Call your vet and discuss switching."
  - q: "Is it safe to use both a flea collar and an oral chewable at the same time?"
    a: "This is a reasonable question, and the answer is: ask your vet before combining products. Doubling up on some classes of insecticides can increase the risk of adverse effects. In most cases, a single well-chosen product provides complete protection without combining. If you're considering layering products because one isn't working, that's a sign to talk to your vet about a different product, not necessarily add a second one on top."
-author: "Michelle Chen"
-author_slug: "michelle-chen"
-author_title: "Cat Behavior"
-author_bio: "Michelle Chen is the byline used at Pet Doctor Guide for articles on cat behavior, body language and multi-cat households. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 A single flea can lay up to 50 eggs per day. By the time you spot one flea on your dog, there's a good chance a few hundred eggs are already scattered through your carpet, bedding, and couch cushions. That's not a scare tactic. That's just flea biology, and it's exactly why prevention is so much easier than treatment. Ticks are a different kind of trouble, capable of transmitting Lyme disease, Rocky Mountain spotted fever, and ehrlichiosis, sometimes within 24 to 48 hours of attachment. The good news is that protecting your dog from both is genuinely straightforward once you understand your options and pick the right product for your situation.

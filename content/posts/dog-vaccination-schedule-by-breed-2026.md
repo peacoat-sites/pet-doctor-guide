@@ -3,10 +3,10 @@ slug: "dog-vaccination-schedule-by-breed-age-2026-guide"
 title: "Dog Vaccination Schedule by Breed & Age (2026 Guide)"
 image: "/img/heroes/38198195.jpg"
 description: "Complete puppy to senior dog vaccination schedule. Breed-specific risks, timing, and when to skip non-core vaccines based on lifestyle, sourced from AVMA and AAHA guidelines."
-author: "Michelle Chen"
-author_slug: "michelle-chen"
-author_title: "Cat Behavior"
-author_bio: "Michelle Chen is the byline used at Pet Doctor Guide for articles on cat behavior, body language and multi-cat households. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 date: 2026-06-28
 lastmod: 2026-11-16T16:00:00Z
 faqs:

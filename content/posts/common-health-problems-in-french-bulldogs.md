@@ -20,10 +20,10 @@ faqs:
    a: "Most cannot. Their puppies have large heads relative to the dam's pelvis, and the vast majority of Frenchie litters are delivered by planned C-section. This is a cost and welfare consideration that affects both the breeding dog and the litter, and it's part of why ethical breeders charge what they do."
  - q: "My Frenchie is dragging one back foot occasionally. Should I wait to see if it improves?"
    a: "Don't wait. Intermittent knuckling or foot dragging in a Frenchie is a spinal red flag until proven otherwise. Call your vet today, describe exactly what you saw, and let them decide if it needs to be seen urgently. The earlier spinal issues are caught, the more options you have."
-author: "James Whitfield"
-author_slug: "james-whitfield"
-author_title: "Pet Nutrition"
-author_bio: "James Whitfield is the byline used at Pet Doctor Guide for articles on pet food labels, feeding amounts, supplements and diet changes. It is a pen name, not a veterinary nutritionist; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 French Bulldogs have been the most popular dog breed in the United States for two years running, according to AKC registration data. That milestone deserves an asterisk, because French Bulldogs generate more health-related follow-up appointments and owner concerns than most other breeds. They're wonderful dogs. They're also, anatomically speaking, a lot of work.

@@ -20,10 +20,10 @@ faqs:
    a: "The AAHA-backed standard recommendation is one box per cat plus one additional. For a single cat, two boxes is ideal. Place them in different locations, not right next to each other, so a stressed cat always has an accessible option."
  - q: "Will punishing my cat for going outside the box help?"
    a: "No, and I say that as gently as possible: it will make things worse. Cats don't connect punishment to a past action. All you'll accomplish is making your cat afraid of you, which increases stress and often worsens the underlying problem. Positive reinforcement, environmental adjustment, and medical treatment are the only tools that actually work."
-author: "James Whitfield"
-author_slug: "james-whitfield"
-author_title: "Pet Nutrition"
-author_bio: "James Whitfield is the byline used at Pet Doctor Guide for articles on pet food labels, feeding amounts, supplements and diet changes. It is a pen name, not a veterinary nutritionist; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You cleaned the litter box this morning. You bought the good litter. Your cat used the same box for three years without issue. And now, for the second day straight, you're finding wet spots on your bathroom rug and little surprises behind the sofa. Something shifted. Whether it's behavioral, environmental, or medical matters more than you'd think, because the wrong guess can mean missing a serious health problem or spending months fighting a "behavior issue" that was never behavioral to begin with.

@@ -3,7 +3,7 @@
 
 # 2026-07-18 structural cleanup 301s
 /author/ /about/ 301
-/dr.-amanda-foster/ /amanda-foster/ 301
+/dr.-amanda-foster/ /editorial-team/ 301
 
 # 2026-07-18 duplicate-topic merges
 
@@ -25,7 +25,7 @@
 /categories/travel/ /categories/behavior/ 301
 /categories/vaccinations/ /categories/preventive-care/ 301
 /categories/vaccines/ /categories/preventive-care/ 301
-/dr-amanda-foster/ /amanda-foster/ 301
+/dr-amanda-foster/ /editorial-team/ 301
 /alex-chen/ /about/ 301
 /dog-vaccination-schedule-by-breed-age-the-vet-tech-guide-2026/ /dog-vaccination-schedule-by-breed-age-2026-guide/ 301
 /dog-vaccinations-schedule-guide/ /dog-vaccination-schedule-by-breed-age-2026-guide/ 301
@@ -60,7 +60,7 @@
 /why-is-my-cat-drinking-so-much-water/ / 301
 # 2026-12-10: trailing-slash variants (Cloudflare matches the slash exactly)
 /author /about/ 301
-/dr.-amanda-foster /amanda-foster/ 301
+/dr.-amanda-foster /editorial-team/ 301
 /categories/cat-conditions /categories/common-conditions/ 301
 /categories/cat-symptoms /categories/symptoms/ 301
 /categories/dog-conditions /categories/common-conditions/ 301
@@ -78,7 +78,7 @@
 /categories/travel /categories/behavior/ 301
 /categories/vaccinations /categories/preventive-care/ 301
 /categories/vaccines /categories/preventive-care/ 301
-/dr-amanda-foster /amanda-foster/ 301
+/dr-amanda-foster /editorial-team/ 301
 /alex-chen /about/ 301
 /dog-vaccination-schedule-by-breed-age-the-vet-tech-guide-2026 /dog-vaccination-schedule-by-breed-age-2026-guide/ 301
 /dog-vaccinations-schedule-guide /dog-vaccination-schedule-by-breed-age-2026-guide/ 301
@@ -349,3 +349,16 @@
 /why-is-my-cat-throwing-up / 301
 /why-is-my-dog-throwing-up/ /why-does-my-dog-have-diarrhea-with-blood/ 301
 /why-is-my-dog-throwing-up /why-does-my-dog-have-diarrhea-with-blood/ 301
+# byline consolidation 2026-12-18
+/amanda-foster/ /editorial-team/ 301
+/amanda-foster /editorial-team/ 301
+/james-whitfield/ /editorial-team/ 301
+/james-whitfield /editorial-team/ 301
+/karen-lopez/ /editorial-team/ 301
+/karen-lopez /editorial-team/ 301
+/michelle-chen/ /editorial-team/ 301
+/michelle-chen /editorial-team/ 301
+/rachel-sanders/ /editorial-team/ 301
+/rachel-sanders /editorial-team/ 301
+/tom-harris/ /editorial-team/ 301
+/tom-harris /editorial-team/ 301

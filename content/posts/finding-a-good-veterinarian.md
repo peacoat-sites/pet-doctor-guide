@@ -20,10 +20,10 @@ faqs:
    a: "Ask directly: 'Do you use Fear Free handling techniques?' and 'What do you do if an animal becomes too stressed to examine safely?' A good answer involves offering sedation options or pre-visit medications rather than just forcing the animal through. You can also look for the Fear Free Certified logo on their website. Practices that have invested in this certification have gone through specific training in low-stress handling, and in my experience the difference for anxious animals is significant."
  - q: "Should I look for a vet before I even get a pet?"
    a: "Absolutely, and this is honestly the move I recommend most strongly. Finding a vet when you're calm, not panicked, means you have time to research, visit, and ask questions without the pressure of a sick animal in the carrier. Many vets will do a brief pre-adoption consultation to discuss the species or breed you're considering. It sets the relationship up on good footing and means you're not googling 'emergency vet near me' at 11pm the first week you have a new puppy."
-author: "James Whitfield"
-author_slug: "james-whitfield"
-author_title: "Pet Nutrition"
-author_bio: "James Whitfield is the byline used at Pet Doctor Guide for articles on pet food labels, feeding amounts, supplements and diet changes. It is a pen name, not a veterinary nutritionist; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Finding a vet in a new city can be stressful, especially when online reviews are mixed or your pet needs urgent care. A bad clinic experience can make that stress worse. Finding a good veterinarian is one of the most important decisions you'll make for your animal, and most people do it completely backwards.

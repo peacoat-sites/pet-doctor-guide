@@ -20,10 +20,10 @@ faqs:
    a: "Yes. Specifically: ask the clinic if they offer low-stress handling techniques or fear-free certified staff. Bring high-value treats (real chicken, cheese). Schedule at a low-traffic time like a Tuesday morning. Some dogs do significantly better with a calming supplement given the night before and morning of, but check with your vet before starting anything. A puzzle feeder used at home beforehand (affiliate link, we may earn a commission) to tire out an anxious dog mentally can also help."
  - q: "What's the difference between a wellness exam and a sick visit?"
    a: "A wellness exam is proactive: routine assessment of a dog with no current complaints. A sick visit is problem-focused: you've noticed something wrong and need it evaluated. They serve different purposes and are billed differently. Don't try to turn a wellness visit into a sick visit by sneaking in 'oh and also he's been limping for three weeks' at the end. Book appropriately so the vet has enough time."
-author: "Tom Harris"
-author_slug: "tom-harris"
-author_title: "Exotic Pets"
-author_bio: "Tom Harris is the byline used at Pet Doctor Guide for articles on reptiles, birds and small mammals: housing, diet and health basics. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most dog owners walk into the annual exam thinking it's basically a formality: the vet listens to the heart, gives a few shots, and everyone goes home. I thought the same thing for years, honestly. What surprised me when I started working in clinical practice was just how much gets caught in those 20-30 minutes that owners had no idea about. Heart murmurs in seemingly healthy 4-year-olds. Early kidney disease in dogs showing zero symptoms. Dental disease so advanced in a dog whose owner thought "bad breath is just a dog thing" that three teeth had to come out that same week. The annual physical isn't a formality. It's often the only safety net your dog has.

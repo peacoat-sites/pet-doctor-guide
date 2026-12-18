@@ -20,10 +20,10 @@ faqs:
    a: "Follow the cat's lead, not your instincts. Forcing contact with a hiding or tense cat usually increases stress. Sit near them quietly, speak calmly, and let them approach you. Offering a high-value treat near their retreat space without requiring them to come out is often more effective than pulling them out for comfort."
  - q: "When is cat stress an emergency?"
    a: "Immediately if your cat, especially a male, is straining to urinate with little or no output. Also treat as urgent: complete food refusal for more than 48 hours, inability to walk normally, severe respiratory distress, or sudden dramatic behavior change in a senior cat. The ASPCA Poison Control Center is also worth contacting if your cat may have ingested something toxic while hiding, since some toxins produce anxiety-like behavioral signs before other symptoms appear."
-author: "Rachel Sanders"
-author_slug: "rachel-sanders"
-author_title: "Pet First Aid"
-author_bio: "Rachel Sanders is the byline used at Pet Doctor Guide for articles on pet first aid and telling a true emergency from something that can wait for a regular appointment. It is a pen name, not a veterinary technician; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Your cat has been hiding under the bed for three days. She's barely touched her food. When you try to coax her out, she hisses, which she has never done before. You're worried, but you're also second-guessing yourself: is this stress, is she sick, or is this just a cat being a cat? The truth is, those three things are often tangled together, and figuring out which is which can genuinely change how fast she gets better.

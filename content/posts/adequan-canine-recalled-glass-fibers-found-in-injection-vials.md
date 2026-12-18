@@ -7,10 +7,10 @@ description: "Adequan Canine recalled due to glass fibers discovered in injectio
 image: "/img/heroes/6235116.jpg"
 categories: ["trending"]
 tags: ["pet medications", "joint problems", "dog health"]
-author: "Tom Harris"
-author_slug: "tom-harris"
-author_title: "Exotic Pets"
-author_bio: "Tom Harris is the byline used at Pet Doctor Guide for articles on reptiles, birds and small mammals: housing, diet and health basics. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "adequan-canine-recalled-glass-fibers-found-in-injection-vials"
 affiliate_disclosure: true
 ---

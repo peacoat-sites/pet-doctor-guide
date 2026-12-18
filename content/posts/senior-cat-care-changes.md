@@ -20,10 +20,10 @@ faqs:
    a: "Night yowling in senior cats has several possible causes: hyperthyroidism, high blood pressure, cognitive dysfunction syndrome, pain, or simply hearing or vision loss that makes nighttime disorienting. It's not behavioral in the way people assume. This symptom warrants a vet visit with bloodwork and a blood pressure check. It's both diagnosable and treatable in most cases."
  - q: "How do I know if my senior cat is in pain if she's hiding it well?"
    a: "Watch for behavioral changes rather than obvious pain signals. Reluctance to jump, changes in where she rests, reduced grooming (especially of the lower back and hindquarters), less interaction, a flattened facial expression, or hunched posture are all signs of discomfort in cats. Veterinary pain assessment tools, like the Feline Grimace Scale, are used clinically to identify pain that owners and even vets might miss on a quick exam."
-author: "James Whitfield"
-author_slug: "james-whitfield"
-author_title: "Pet Nutrition"
-author_bio: "James Whitfield is the byline used at Pet Doctor Guide for articles on pet food labels, feeding amounts, supplements and diet changes. It is a pen name, not a veterinary nutritionist; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Your cat turns 11, and suddenly she's sleeping in different spots, drinking more water, and seems a little stiff getting up from her favorite chair. You chalk it up to "just getting older." But here's what a lot of people don't realize: cats are considered senior at age 11, and geriatric by 15. Those subtle changes you're noticing aren't random. They're often the first signals of conditions that are very manageable when caught early, and genuinely serious when they're not.

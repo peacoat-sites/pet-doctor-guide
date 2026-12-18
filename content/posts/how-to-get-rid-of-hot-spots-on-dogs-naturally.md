@@ -20,10 +20,10 @@ faqs:
     a: "Recurrence in the same location is a strong clue about the underlying trigger. Rump hot spots that recur often point to anal gland problems or flea allergy. Cheek and neck recurrence often connects to ear infections or dental pain causing face-rubbing. This pattern is worth a real conversation with your vet, not just repeated treatment of the symptom."
   - q: "Is a hot spot contagious to other dogs or people?"
     a: "No. The bacteria involved are normal skin residents, not contagious pathogens. Your other dog isn't going to catch a hot spot from the infected dog. That said, if you have multiple dogs with simultaneous skin issues, that points toward a shared environmental trigger like fleas or an allergen in the home."
-author: "Rachel Sanders"
-author_slug: "rachel-sanders"
-author_title: "Pet First Aid"
-author_bio: "Rachel Sanders is the byline used at Pet Doctor Guide for articles on pet first aid and telling a true emergency from something that can wait for a regular appointment. It is a pen name, not a veterinary technician; how articles are researched and checked is explained in our editorial standards."
+author: "Pet Doctor Guide Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 A common mistake with hot spots is leaving them alone, assuming they'll clear up on their own, or over-cleaning with hydrogen peroxide. Either approach can delay healing. While not every hot spot needs an emergency vet visit, prompt attention from a vet during regular hours usually prevents the problem from worsening and costs less in the long run.
