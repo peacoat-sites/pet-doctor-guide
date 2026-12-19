@@ -1,5 +1,5 @@
 ---
-title: "How To Clean And Treat A Dog Bite Wound"
+title: "How to Clean and Treat a Dog Bite Wound"
 date: 2026-05-27T09:37:55.838990+00:00
 googlebot_noindex: true
 draft: false
