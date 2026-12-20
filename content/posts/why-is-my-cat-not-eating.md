@@ -53,7 +53,7 @@ Let me walk through the main categories, because they require very different res
 
 **Stress and environmental changes** are real, and I want to be honest that they're often overused as an explanation when something medical is actually happening. That said, cats who've recently moved, lost a housemate (animal or human), or had a significant routine disruption can genuinely refuse food for a few days. If your cat is otherwise alert, playful, drinking, using the litter box normally, and has no other symptoms, and there's a clear recent stressor, a 24-48 hour watch with some appetite encouragement is reasonable. Past 48 hours, you're back to calling the vet.
 
-**Systemic disease**, kidney disease, hyperthyroidism (a bit counterintuitively, since hyperthyroid cats are often ravenous early on but nauseous later), diabetes, cancer, liver disease, all commonly cause appetite loss. These are overwhelmingly more common in cats over eight years old. If your senior cat stops eating, please don't chalk it up to being old and picky. That's the age at which bloodwork pays for itself.
+**Systemic disease:** Kidney disease, hyperthyroidism (a bit counterintuitively, since hyperthyroid cats are often ravenous early on but nauseous later), diabetes, cancer, liver disease, all commonly cause appetite loss. These are overwhelmingly more common in cats over eight years old. If your senior cat stops eating, please don't chalk it up to being old and picky. That's the age at which bloodwork pays for itself.
 
 **Medication side effects and recent vaccinations** can cause 24-48 hours of appetite suppression. If your cat just had vaccines or started a new medication, that context matters. Still monitor carefully.
 

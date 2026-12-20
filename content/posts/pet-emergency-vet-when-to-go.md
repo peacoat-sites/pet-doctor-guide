@@ -54,7 +54,7 @@ Not every alarming symptom means a 10 PM sprint to the emergency clinic. Some si
 
 **Mild allergic reactions** like facial swelling or hives without vomiting, difficulty breathing, or collapse can sometimes be managed with guidance from your vet, but get on the phone fast. Anaphylaxis can escalate quickly.
 
-**Known chronic disease flares**, like a diabetic dog who seems off or a dog with Addison's disease who seems lethargic, warrant a call to an emergency vet for guidance rather than a wait-and-see approach.
+**Known chronic disease flares:** Like a diabetic dog who seems off or a dog with Addison's disease who seems lethargic, warrant a call to an emergency vet for guidance rather than a wait-and-see approach.
 
 When you call, describe the symptom clearly, how long it's been happening, your pet's age and weight, any medications they're on, and whether they've eaten or had access to anything unusual. This speeds up the triage conversation significantly.
 

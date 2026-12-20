@@ -27,19 +27,19 @@ Dogs metabolize many compounds differently than humans. The liver enzymes respon
 
 Toxic effects in dogs can be divided into several categories:
 
-- **Dose-dependent toxins**, dangerous above a threshold (e.g., theobromine in chocolate, salt, alcohol). Small amounts may cause only mild GI upset; large amounts are life-threatening.
-- **Idiosyncratic toxins**, dangerous regardless of dose and difficult to predict (e.g., grapes and raisins, where even a single grape has caused kidney failure in some dogs with no clear explanation).
-- **Physical hazards**, foods that are not chemically toxic but cause mechanical injury (e.g., cooked bones that splinter, corn cobs that cause GI obstruction).
-- **Biotoxins**, bacteria, molds, or parasites present in certain raw or spoiled foods (e.g., salmon poisoning disease in raw Pacific salmon, tremorgenic mycotoxins in moldy food).
+- **Dose-dependent toxins:** Dangerous above a threshold (e.g., theobromine in chocolate, salt, alcohol). Small amounts may cause only mild GI upset; large amounts are life-threatening.
+- **Idiosyncratic toxins:** Dangerous regardless of dose and difficult to predict (e.g., grapes and raisins, where even a single grape has caused kidney failure in some dogs with no clear explanation).
+- **Physical hazards:** Foods that are not chemically toxic but cause mechanical injury (e.g., cooked bones that splinter, corn cobs that cause GI obstruction).
+- **Biotoxins:** Bacteria, molds, or parasites present in certain raw or spoiled foods (e.g., salmon poisoning disease in raw Pacific salmon, tremorgenic mycotoxins in moldy food).
 
 ## The Severity Ratings in This Table
 
 The searchable table below uses four severity levels based on how quickly and how seriously each food can harm your dog:
 
-- **Critical**, potentially fatal even in small amounts; requires emergency veterinary care immediately.
-- **High**, likely to cause significant illness; contact your vet without delay.
-- **Moderate**, can cause notable symptoms; monitor closely and contact your vet if symptomatic.
-- **Low**, generally mild effects in small amounts; may cause GI upset.
+- **Critical:** Potentially fatal even in small amounts; requires emergency veterinary care immediately.
+- **High:** Likely to cause significant illness; contact your vet without delay.
+- **Moderate:** Can cause notable symptoms; monitor closely and contact your vet if symptomatic.
+- **Low:** Generally mild effects in small amounts; may cause GI upset.
 
 Use the search bar to look up a specific food, or filter by severity or category to focus on what matters most. When in doubt, always err on the side of caution and call your veterinarian.
 

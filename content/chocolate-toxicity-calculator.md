@@ -32,10 +32,10 @@ Caffeine, also present in chocolate (especially baker's chocolate and cocoa powd
 
 Veterinary toxicologists have identified clear dose-response thresholds based on milligrams of theobromine per kilogram of body weight:
 
-- **Below 20 mg/kg**, Mild GI upset is possible (vomiting, soft stool). Many dogs show no symptoms, but smaller or more sensitive dogs may react.
-- **20–40 mg/kg**, Moderate toxicity zone. Expect vomiting, diarrhea, increased urination, restlessness, and elevated heart rate. Veterinary contact is recommended.
-- **40–60 mg/kg**, High risk. Muscle tremors, cardiac arrhythmias, and respiratory distress become likely. Immediate veterinary care is essential.
-- **Above 60 mg/kg**, Severe and potentially fatal. Seizures, cardiovascular failure, and death can occur. This is a medical emergency.
+- **Below 20 mg/kg:** Mild GI upset is possible (vomiting, soft stool). Many dogs show no symptoms, but smaller or more sensitive dogs may react.
+- **20–40 mg/kg:** Moderate toxicity zone. Expect vomiting, diarrhea, increased urination, restlessness, and elevated heart rate. Veterinary contact is recommended.
+- **40–60 mg/kg:** High risk. Muscle tremors, cardiac arrhythmias, and respiratory distress become likely. Immediate veterinary care is essential.
+- **Above 60 mg/kg:** Severe and potentially fatal. Seizures, cardiovascular failure, and death can occur. This is a medical emergency.
 
 It is important to remember that individual dogs vary in sensitivity. Small breeds, senior dogs, and dogs with pre-existing heart or liver conditions may experience more severe effects at lower doses. **There is no truly safe dose of chocolate for dogs.**
 

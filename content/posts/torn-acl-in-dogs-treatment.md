@@ -61,7 +61,7 @@ Three main procedures come up:
 
 **Extracapsular repair** (lateral suture or the newer TightRope variation) places a heavy suture outside the joint to mimic the ligament. Less invasive, cheaper (often $1,500-2,500 versus $3,500-5,000 for TPLO), and perfectly appropriate for dogs under 30 pounds or older, lower-activity dogs. For a 70-pound Labrador? I'd push hard for TPLO.
 
-**For dogs under 15-20 pounds**, conservative management actually works. Strict rest, physical therapy, and accepting that your dog isn't running agility courses. Plenty of small dogs do well with it. The [AAHA hospital accreditation standards](https://www.aaha.org/) support discussing all options with owners, and an honest vet will walk through this based on your specific dog's size, age, and lifestyle.
+**For dogs under 15-20 pounds:** Conservative management actually works. Strict rest, physical therapy, and accepting that your dog isn't running agility courses. Plenty of small dogs do well with it. The [AAHA hospital accreditation standards](https://www.aaha.org/) support discussing all options with owners, and an honest vet will walk through this based on your specific dog's size, age, and lifestyle.
 
 ## Finding the Right Surgeon
 

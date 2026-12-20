@@ -70,7 +70,7 @@ You can do a few things right now, before any emergency, that'll reduce financia
 
 A lot of clients freeze when money comes up. Here's the approach that works.
 
-1. **Before anything is ordered**, say: "Before we move forward, can you walk me through what the imaging will cost and what you're hoping to learn from it?" That question is completely appropriate and good vets expect it.
+1. **Before anything is ordered:** Say: "Before we move forward, can you walk me through what the imaging will cost and what you're hoping to learn from it?" That question is completely appropriate and good vets expect it.
 
 2. **Ask what changes if you skip the x-ray.** Sometimes imaging confirms a clinical diagnosis without changing the treatment plan. Other times it's essential. You need to know which situation you're in.
 

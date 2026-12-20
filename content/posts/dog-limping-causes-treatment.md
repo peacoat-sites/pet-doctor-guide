@@ -85,13 +85,13 @@ Treatment depends entirely on cause, but here's what you'll encounter most often
 
 **For acute soft tissue injuries** (sprains, strains), the standard approach is rest, meaning actual rest with leash walks only and no stairs, jumping, or rough play for at least 2 weeks. Your vet may prescribe an NSAID like carprofen or meloxicam for a short course. Do not give your dog ibuprofen or acetaminophen. Both are toxic to dogs. Even "dog-safe" NSAIDs should only be used under veterinary supervision because they carry real risks for dogs with kidney or liver issues.
 
-**For osteoarthritis**, management isn't one thing. NSAIDs are often part of the picture, but so are joint supplements. Omega-3 fatty acids have decent evidence behind them. Glucosamine and chondroitin have more mixed research but are widely used and low-risk. Weight management is genuinely one of the most powerful interventions available, because every extra pound puts significantly more force through already-compromised joints. [PetMD's veterinary resource library](https://www.petmd.com/) has solid overviews of the evidence on various supplements if you want to read further. Physical rehabilitation, including underwater treadmill therapy and targeted exercises, has also become much more mainstream and can be remarkably effective.
+**For osteoarthritis:** Management isn't one thing. NSAIDs are often part of the picture, but so are joint supplements. Omega-3 fatty acids have decent evidence behind them. Glucosamine and chondroitin have more mixed research but are widely used and low-risk. Weight management is genuinely one of the most powerful interventions available, because every extra pound puts significantly more force through already-compromised joints. [PetMD's veterinary resource library](https://www.petmd.com/) has solid overviews of the evidence on various supplements if you want to read further. Physical rehabilitation, including underwater treadmill therapy and targeted exercises, has also become much more mainstream and can be remarkably effective.
 
-**For fractures and ligament tears**, surgery is often necessary. This isn't a situation for home management.
+**For fractures and ligament tears:** Surgery is often necessary. This isn't a situation for home management.
 
 **For developmental conditions** like hip dysplasia, the approach depends on severity and the dog's age. Conservative management (pain control, controlled exercise, weight management, physical therapy) works for some dogs. Others need surgical intervention. This is a real conversation to have with an orthopedic specialist or at minimum a vet who sees these cases regularly. [AAHA hospital accreditation standards](https://www.aaha.org/) require accredited hospitals to meet specific diagnostic and treatment benchmarks, so an AAHA-accredited practice is a reasonable place to start if you want to ensure quality care.
 
-**For paw injuries**, having a good pet first aid kit at home makes a real difference. You can flush wounds, apply a temporary bandage, and keep things clean until you're seen.
+**For paw injuries:** Having a good pet first aid kit at home makes a real difference. You can flush wounds, apply a temporary bandage, and keep things clean until you're seen.
 
 ## The Conversation With Your Vet: How to Be a Great Historian
 

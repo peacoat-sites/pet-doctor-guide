@@ -48,7 +48,7 @@ Obesity in cats isn't just about reduced mobility or looking a little round. It'
 
 **Lower urinary tract disease** is also closely linked to obesity. Overweight cats tend to be less active, drink less water, and may develop a sedentary lifestyle that predisposes them to bladder crystals, urinary tract infections, and even dangerous blockages. If you're seeing concerning signs, take a look at the [signs of cat urinary tract infections](/cat-urinary-tract-infection-signs/) to know when this warrants urgent attention.
 
-**Respiratory and cardiovascular strain**, increased anesthetic risk during surgery, higher rates of skin conditions (especially in skin folds), and an increased risk of certain cancers round out the picture. Obese cats live shorter lives. The research on this is consistent.
+**Respiratory and cardiovascular strain:** Increased anesthetic risk during surgery, higher rates of skin conditions (especially in skin folds), and an increased risk of certain cancers round out the picture. Obese cats live shorter lives. The research on this is consistent.
 
 ## Why Cats Gain Weight: It's Not Just About Willpower
 

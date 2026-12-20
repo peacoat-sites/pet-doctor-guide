@@ -61,7 +61,7 @@ Call an emergency vet immediately if you see any of the following:
 
 - Vomiting combined with a **distended, hard, or painful abdomen** (this combination can indicate bloat or GDV, which is life-threatening and can kill a dog within hours)
 - Your dog is **attempting to vomit but nothing is coming up** (unproductive retching, especially in large or deep-chested breeds like Great Danes, Weimaraners, or Standard Poodles)
-- **Blood in the vomit**, either bright red or dark and coffee-ground-like
+- **Blood in the vomit:** Either bright red or dark and coffee-ground-like
 - Vomiting alongside **extreme lethargy**, collapse, or disorientation
 - You **know or suspect** your dog ate a toxin, medication, or foreign object. The [ASPCA Poison Control Center](https://www.aspca.org/pet-care/animal-poison-control) has a 24/7 hotline at (888) 426-4435, though they do charge a consultation fee currently around $95, which is money well spent if there's any doubt.
 - **Frequent vomiting in a puppy under 16 weeks old**, especially combined with lethargy and loss of appetite (parvovirus can move fast)

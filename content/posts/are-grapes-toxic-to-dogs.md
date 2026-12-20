@@ -64,7 +64,7 @@ If your dog just ate grapes or raisins in the last 1–2 hours and is not showin
 
 3. **Go in, even if you're unsure of the amount.** Vets can administer activated charcoal to reduce absorption, and they'll start IV fluids to protect the kidneys. IV fluid therapy is the backbone of treatment for grape toxicity, and starting it early is what separates good outcomes from devastating ones.
 
-4. **If your dog is already symptomatic**, treat it like a 911 call. Vomiting, lethargy, or abdominal pain after a known or suspected grape exposure means get to an emergency clinic now.
+4. **If your dog is already symptomatic:** Treat it like a 911 call. Vomiting, lethargy, or abdominal pain after a known or suspected grape exposure means get to an emergency clinic now.
 
 What can go wrong at each step: waiting too long to call (the window for inducing vomiting closes fast), trying home remedies instead of professional treatment, or assuming that because your dog ate grapes once before with no reaction, they'll be fine again. Prior tolerance means nothing with this toxin.
 

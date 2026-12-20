@@ -28,15 +28,15 @@ That first vet visit can feel overwhelming, especially with a squirmy puppy or a
 
 A standard first-visit exam hits these points:
 
-1. **Weight**, tracked at every visit; sudden changes flag potential problems
-2. **Temperature**, normal range for dogs is 100.5-102.5°F
-3. **Heart and lungs**, listening for murmurs or other irregular sounds
-4. **Eyes, ears, nose**, checking for discharge, infection, or abnormalities
-5. **Teeth and gums**, dental disease is one of the most common health problems in dogs, and it gets worse if ignored
-6. **Skin and coat**, looking for parasites, lumps, or skin conditions
-7. **Abdomen**, feeling for organ size and any masses
-8. **Lymph nodes**, checking for swelling that might indicate illness
-9. **Joints and movement**, looking for lameness or orthopedic issues, especially in large breeds
+1. **Weight:** Tracked at every visit; sudden changes flag potential problems
+2. **Temperature:** Normal range for dogs is 100.5-102.5°F
+3. **Heart and lungs:** Listening for murmurs or other irregular sounds
+4. **Eyes, ears, nose:** Checking for discharge, infection, or abnormalities
+5. **Teeth and gums:** Dental disease is one of the most common health problems in dogs, and it gets worse if ignored
+6. **Skin and coat:** Looking for parasites, lumps, or skin conditions
+7. **Abdomen:** Feeling for organ size and any masses
+8. **Lymph nodes:** Checking for swelling that might indicate illness
+9. **Joints and movement:** Looking for lameness or orthopedic issues, especially in large breeds
 
 ## Vaccines and Preventives
 
@@ -51,9 +51,9 @@ A standard first-visit exam hits these points:
 
 Depending on your dog's age and what they've had before, the vet may start or continue a [vaccine series](/dog-vaccination-schedule-by-breed-age-2026-guide/). Core vaccines include:
 
-- **Distemper/Parvo/Adenovirus (DHPP)**, given as a puppy series, then boosters
-- **Rabies**, required by law in most states
-- **Bordetella (kennel cough)**, if your dog goes to dog parks, boarding, or grooming
+- **Distemper/Parvo/Adenovirus (DHPP):** Given as a puppy series, then boosters
+- **Rabies:** Required by law in most states
+- **Bordetella (kennel cough):** If your dog goes to dog parks, boarding, or grooming
 
 Non-core vaccines like Lyme, leptospirosis, and influenza depend on where you live and your dog's lifestyle.
 
