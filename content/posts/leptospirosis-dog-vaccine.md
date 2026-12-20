@@ -3,7 +3,7 @@ title: "Does Your Dog Need a Leptospirosis Vaccine?"
 date: 2026-06-29T19:17:43.340812+00:00
 googlebot_noindex: true
 draft: false
-description: "Protect your dog from leptospirosis with the right vaccine. Learn which dogs need it, how often to vaccinate, and what side effects to expect."
+description: "The lepto vaccine for dogs is non-core, so it depends on risk. Learn who needs it, the two-dose schedule, and how safe newer vaccines are."
 image: "/img/heroes/7904450.jpg"
 categories: ["Preventive Care"]
 tags: ["vaccinations", "infectious disease"]
@@ -24,6 +24,8 @@ faqs:
    a: "Honestly, maybe not, depending on his actual exposure. A dog who goes outside only on leash, never contacts standing water or wildlife, and lives in a low-risk geographic area may have a risk-benefit profile that doesn't justify the vaccine. This is a conversation worth having with your specific vet rather than defaulting to yes or no."
  - q: "Can humans catch leptospirosis from a sick dog?"
    a: "Yes. Leptospirosis is zoonotic, which means infected dogs can shed the bacteria in their urine and expose people in the household. This is particularly concerning if an infected dog is incontinent or if there are immunocompromised people in the home. If your dog is diagnosed with lepto, your vet should walk you through safe handling protocols immediately."
+ - q: "What is the lepto vaccine for dogs, and which dogs should get it?"
+   a: "The lepto vaccine protects dogs from leptospirosis, a bacterial infection spread through contaminated water, soil, and wildlife urine. AAHA lists it as non-core, meaning it is recommended based on risk. Dogs that swim, hike, hunt, contact wildlife or standing water, or live in endemic areas are strong candidates. The first round is two doses given two to four weeks apart, then annual boosters. Ask your vet how it fits your dog's lifestyle."
 lastmod: 2026-11-16T16:00:00Z
 ---
 

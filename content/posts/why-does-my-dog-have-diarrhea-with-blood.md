@@ -60,7 +60,7 @@ One honest caution: dogs hide illness well, and "he seems fine" can be wrong. If
 
 **Foreign material.** Bones, sticks, fabric, corn cobs, and toy pieces can scrape or block the gut. Bloody stool plus repeated vomiting plus a painful belly means imaging, not home care.
 
-**Medications.** NSAIDs (carprofen, meloxicam, and especially human ibuprofen or naproxen) can cause stomach and intestinal ulcers and bleeding. Corticosteroids add risk, particularly alongside NSAIDs. If you want to see what's been reported for common dog medicines, our [medication side effect reports](/pet-medication-side-effects/) page summarizes FDA data.
+**Medications.** NSAIDs ([carprofen](/rimadyl-for-dogs-guide/), meloxicam, and especially human ibuprofen or naproxen) can cause stomach and intestinal ulcers and bleeding. Corticosteroids add risk, particularly alongside NSAIDs. If you want to see what's been reported for common dog medicines, our [medication side effect reports](/pet-medication-side-effects/) page summarizes FDA data.
 
 **Chronic disease.** Inflammatory bowel disease, food-responsive enteropathy, and tumors (polyps, lymphoma, rectal masses) tend to show up as repeated or persistent episodes rather than one bad day. Recurring blood is a pattern worth a workup, not another round of chicken and rice.
 

@@ -4,7 +4,7 @@ date: 2026-07-14T18:21:25.555231+00:00
 googlebot_noindex: true
 lastmod: 2026-11-16T16:00:00Z
 draft: false
-description: "Learn what elevated white blood cells mean for your dog's health, common causes like infection and inflammation, and when to see your vet."
+description: "A high white blood cell count in dogs can come from infection, stress, steroids or inflammation. The differential shows the cause and how urgent it is."
 image: "/img/heroes/6235114.jpg"
 categories: ["Diagnostics"]
 tags: ["diagnostics", "infectious disease", "dog health"]
@@ -25,6 +25,8 @@ faqs:
     a: "No. Antibiotics treat bacterial infections, and if elevated WBC is caused by a viral illness, stress, immune-mediated disease, or steroids, antibiotics won't help and can contribute to resistance. The cause matters. This is a decision your vet makes based on the full clinical picture, not just the number."
   - q: "What does it mean if only eosinophils are high, not the total WBC?"
     a: "Isolated eosinophilia usually points toward parasites (intestinal worms, heartworm), environmental or food allergies, or certain inflammatory conditions of the skin, lungs, or GI tract. It warrants investigation but is rarely an emergency on its own. Your vet will likely recommend a heartworm test and fecal exam as starting points."
+  - q: "What does a high white blood cell count mean in dogs?"
+    a: "A high white blood cell count, called leukocytosis, means the total WBC is above the reference range. Common causes include bacterial infection, stress or excitement, steroid use, and non-infectious inflammation. Less often it points to bone marrow disorders or leukemia. The differential, the breakdown by cell type, shows which cause is likely, so a vet needs to interpret it alongside symptoms."
 ---
 
 Your dog just had bloodwork done, and somewhere in that printout is a number that's higher than the reference range. The vet mentioned leukocytosis, or maybe they said "elevated white blood cells," and now you're home, staring at that sheet, trying to figure out what it actually means.
@@ -74,7 +76,7 @@ A "left shift", when you see band neutrophils (immature cells) alongside elevate
 
 Three common patterns emerge:
 
-**Mildly elevated count (18,200), neutrophil-dominant, no other abnormalities, otherwise healthy dog** → Vet recommended recheck in 2 weeks + urinalysis to rule out UTI → Urinalysis was clean, recheck WBC was 14,800 (within normal), no treatment needed. This is probably the most common outcome for borderline elevations.
+**Mildly elevated count (18,200), neutrophil-dominant, no other abnormalities, otherwise healthy dog** → Vet recommended recheck in 2 weeks + [urinalysis](/dog-urinalysis-explained/) to rule out UTI → Urinalysis was clean, recheck WBC was 14,800 (within normal), no treatment needed. This is probably the most common outcome for borderline elevations.
 
 **WBC of 42,000 with a left shift, band neutrophils at 2,400, dog showing lethargy and not eating** → Emergency workup revealed a ruptured anal gland abscess tracking into soft tissue → Surgery, 10 days of antibiotics, and a follow-up WBC of 11,600. Full recovery. The lesson here: high counts plus symptoms demand same-day attention.
 

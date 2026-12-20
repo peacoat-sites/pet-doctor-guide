@@ -83,7 +83,7 @@ Cranberry products get recommended constantly. The evidence in dogs is thin, and
 
 ## How vets confirm it
 
-You can't confirm a UTI by smell, color, or a home test strip alone. A vet will typically do a urinalysis, and often a urine culture, which identifies the bacteria and shows which antibiotics will work on it.
+You can't confirm a UTI by smell, color, or a home test strip alone. A vet will typically do a [urinalysis](/dog-urinalysis-explained/), and often a urine culture, which identifies the bacteria and shows which antibiotics will work on it.
 
 How the sample is collected matters. A midstream "free catch" is easy but can pick up bacteria from the skin and fur. A sample taken by cystocentesis (a needle through the belly wall into the bladder) is cleaner and is considered the reference method for culture. It sounds worse than it is; it's quick and most dogs tolerate it well.
 

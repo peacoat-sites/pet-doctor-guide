@@ -3,7 +3,7 @@ title: "Urinalysis Test Results Meaning in Dogs: What They Show"
 date: 2026-05-18T17:03:13.480607+00:00
 googlebot_noindex: true
 draft: false
-description: "A dog urinalysis combines a physical check, a dipstick, and a sediment exam, and results only make sense in context. See what each finding can mean."
+description: "Urinalysis results in dogs mean little alone. Vets read appearance, the dipstick, and the sediment exam together, plus how the sample was collected."
 image: "/img/heroes/5745263.jpg"
 categories: ["Diagnostics"]
 tags: ["diagnostics", "kidney disease"]
@@ -20,6 +20,8 @@ faqs:
    a: "It's a long list. UTI, bladder stones, trauma, a polyp, a clotting disorder, or, less commonly, cancer. Even vigorous exercise can cause red blood cells to appear. The sediment exam tells your vet whether there are also white blood cells (infection) or unusual cells that need further workup. Blood in urine is always worth investigating, but it's a starting point, not a diagnosis."
  - q: "My dog just had a normal urinalysis. Can I stop worrying about kidney disease?"
    a: "A normal urinalysis is genuinely reassuring, but it's not a complete picture of kidney function. Early chronic kidney disease can be present before the urinalysis becomes abnormal. SDMA (a blood marker) and creatinine levels together give a fuller picture. If kidney disease runs in your dog's breed, like in Cocker Spaniels or Bull Terriers, ask your vet about a full kidney panel rather than relying on urinalysis alone."
+ - q: "What do abnormal urinalysis test results mean in dogs?"
+   a: "Urinalysis results are read together, not one at a time. The vet looks at appearance, the dipstick (glucose, protein, blood, ketones, bilirubin, pH), and the sediment exam for cells, casts, bacteria, and crystals. A specific gravity of 1.025 or above generally signals healthy kidney concentrating ability. Dilute urine, protein, or glucose needs context, such as water intake and how the sample was collected. Ask your vet what each finding means and what comes next."
 author: "Pet Doctor Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"

@@ -42,7 +42,7 @@ The standard puppy vaccine protocol recommended by most veterinarians, and consi
 
 **6 to 8 weeks:** First DHPP (distemper, hepatitis and adenovirus, parvovirus, parainfluenza). This is a combination vaccine. Your puppy should also be checked for intestinal parasites, often via fecal flotation test, since roundworms and hookworms are extremely common in young puppies and can be passed to humans.
 
-**10 to 12 weeks:** Second DHPP booster. This is also when bordetella (kennel cough) is often introduced if your puppy will be around other dogs at daycares, dog parks, or boarding facilities. Leptospirosis vaccine may be started here depending on your geographic area and your puppy's lifestyle.
+**10 to 12 weeks:** Second DHPP booster. This is also when bordetella (kennel cough) is often introduced if your puppy will be around other dogs at daycares, dog parks, or boarding facilities. [Leptospirosis vaccine](/leptospirosis-dog-vaccine/) may be started here depending on your geographic area and your puppy's lifestyle.
 
 **14 to 16 weeks:** Third DHPP booster and first rabies vaccine. Rabies vaccination is legally required in most U.S. states, typically by 16 weeks. Don't skip this one for convenience. It's both a public health issue and a legal one.
 

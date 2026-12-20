@@ -78,7 +78,7 @@ If a cat has been sneezing on and off for more than three weeks and standard tre
 
 A thorough workup for chronic sneezing in cats typically includes:
 
-- Full blood panel and urinalysis (screens for systemic disease, checks organ function before anesthesia)
+- Full blood panel and [urinalysis](/dog-urinalysis-explained/) (screens for systemic disease, checks organ function before anesthesia)
 - Thoracic and skull radiographs
 - Rhinoscopy under general anesthesia, allowing direct visualization of the nasal passages and collection of biopsies or flush samples for culture
 - Fungal testing for *Cryptococcus neoformans*, which is endemic in various parts of North America and causes granulomatous nasal disease
