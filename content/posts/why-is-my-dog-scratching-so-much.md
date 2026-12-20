@@ -61,8 +61,6 @@ A rescue dog, intense facial scratching, ear margin hair loss, owner also had a 
 
 ## The Treatment Decision: What You Can Handle at Home vs. What You Can't
 
-This is where I'll be straight with you.
-
 If your dog has mild scratching, no broken skin, no infections, no hair loss, and you have a reasonable guess at the trigger (you just switched flea prevention, or it's peak ragweed season and you're also miserable), there's a reasonable home-management phase.
 
 Here's what's actually useful over the counter:

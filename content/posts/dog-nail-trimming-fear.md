@@ -28,7 +28,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 Nail trims are among the most avoided parts of dog care. Many dog owners feel anxious about them, and many dogs react with significant fear or resistance to the clippers. If your dog loses their mind at nail time, you're in very good company.
 
-Here's what I want you to understand before anything else: this isn't a training failure on your part, and it's not a "bad dog." Nail trimming hits a specific nerve (sometimes literally, if there was a quicking incident in the past) because it involves restraint, an unfamiliar tool, pressure on a sensitive body part, and the inability to predict what's coming next. That's a lot to ask of an animal. Most dogs aren't born hating it. They learn to.
+This isn't a training failure on the owner's part, and it's not a "bad dog." Nail trimming hits a specific nerve (sometimes literally, if there was a quicking incident in the past) because it involves restraint, an unfamiliar tool, pressure on a sensitive body part, and the inability to predict what's coming next. That's a lot to ask of an animal. Most dogs aren't born hating it. They learn to.
 
 ## Why the Fear Happens in the First Place
 
@@ -40,7 +40,7 @@ There's also a subset of dogs with what I'd call sensory sensitivity around thei
 
 ## Desensitization Is the Only Shortcut (Even Though It Doesn't Feel Like One)
 
-I know what you want. You want a technique that works this Saturday. I'm going to be honest with you: if your dog has a genuine fear response, meaning they're shaking, snapping, or completely shutting down, there is no one-session fix. What actually works is desensitization, and it takes days to weeks, not hours.
+The goal is usually a technique that works this Saturday. However, if a dog has a genuine fear response, meaning shaking, snapping, or completely shutting down, there is no one-session fix. What actually works is desensitization, and it takes days to weeks, not hours.
 
 The general process looks like this:
 

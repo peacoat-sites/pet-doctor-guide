@@ -55,7 +55,7 @@ A soft e-collar or recovery cone, even one of those inflatable ones, helps enorm
 
 ## Treatment Options: What Actually Works
 
-Here's where I want to be honest with you about the range of options, because there's a lot of conflicting information out there, and some of it is outdated.
+There is a lot of conflicting information out there about the range of options, and some of it is outdated.
 
 | Treatment Method | How It Works | Recurrence Rate | Approximate Cost (2026) | Recovery Time |
 |---|---|---|---|---|

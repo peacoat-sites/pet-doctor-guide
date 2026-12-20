@@ -37,7 +37,7 @@ That's exactly where most people are when they find this article. And I want to 
 
 White blood cells, or leukocytes, are your dog's immune army. They're not one thing, they're a whole category of cell types, each with a different job. Neutrophils respond to bacterial infections. Lymphocytes manage long-term immune responses and fight viruses. Monocytes clean up dead tissue and debris. Eosinophils handle parasites and allergies. Basophils are the rarest and still a little mysterious in terms of their full role in dogs.
 
-When a vet talks about a "high white blood cell count," they're almost always looking at the total WBC number first, but the breakdown by cell type, called the differential, is where the real story lives. A count of 18,000 cells per microliter (normal adult dog range is roughly 6,000 to 17,000) with a neutrophil spike tells a very different story than the same number with elevated eosinophils.
+When a vet talks about a "high white blood cell count," they're almost always looking at the total WBC number first, but the breakdown by cell type, called the differential, is where the real story lives. For example, suppose a dog has a count of 18,000 cells per microliter (normal adult dog range is roughly 6,000 to 17,000) with a neutrophil spike. That would tell a very different story than the same number with elevated eosinophils.
 
 Mildly elevated white blood cell counts often turn out to be stress responses, reactions to the car ride, or early-stage inflammation that resolves on its own. Context is everything.
 

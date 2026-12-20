@@ -72,7 +72,7 @@ Here's where I want to be straight with you, because I think this topic gets han
 
 Carprofen does carry a risk of hepatotoxicity in a small subset of dogs. Labrador Retrievers appear to be overrepresented in adverse event reports, and there's a genetic component that's still being worked out. The risk is real but statistically uncommon. Most dogs take Rimadyl for years without any liver issues. But "uncommon" doesn't mean you should ignore it.
 
-Here's what I actually recommend: baseline bloodwork before starting, and a recheck at 2 weeks for new patients, then every 6 months for dogs on long-term therapy. This is consistent with [AAHA's guidelines on chronic pain management](https://www.aaha.org/). If your vet skips the bloodwork conversation entirely, it's worth asking about it yourself. Not to be difficult, just because it's good standard care.
+Baseline bloodwork before starting is recommended, along with a recheck at 2 weeks for new patients, then every 6 months for dogs on long-term therapy. This is consistent with [AAHA's guidelines on chronic pain management](https://www.aaha.org/). If your vet skips the bloodwork conversation entirely, it's worth asking about it yourself. Not to be difficult, just because it's good standard care.
 
 Signs of GI upset (the more common side effect) to watch for: vomiting, dark or tarry stools, decreased appetite, and lethargy. If you see any of those, stop the medication and call your vet the same day. Don't wait until Monday if it's Friday and your dog is vomiting blood. That's a call-now situation.
 
