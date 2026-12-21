@@ -394,3 +394,8 @@
 /categories/medications /categories/common-conditions/ 301
 /categories/grooming/ /categories/preventive-care/ 301
 /categories/grooming /categories/preventive-care/ 301
+# auto 2026-12-21: old URLs still requested (GA4 404 report)
+/ear-cleaning-dogs-guide/ /how-to-treat-ear-mites-in-dogs/ 301
+/ear-cleaning-dogs-guide /how-to-treat-ear-mites-in-dogs/ 301
+/toxic-foods-for-dogs-list/ /foods-toxic-to-dogs/ 301
+/toxic-foods-for-dogs-list /foods-toxic-to-dogs/ 301
