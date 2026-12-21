@@ -15,7 +15,7 @@ faqs:
  - q: "What does an infected dog bite look like?"
    a: "Early infection usually shows up as increasing redness, warmth, and swelling around the wound within 24 to 48 hours. As it progresses, you may see pus or discharge, red streaking extending from the wound, swollen lymph nodes, and fever or chills. Any of these signs mean you're past the 'monitor at home' stage. Bites that looked minor and were dismissed sometimes return as significant infections by day two or three. When in doubt, get it looked at."
  - q: "My dog bit me. Do I still need to worry about rabies?"
-   a: "If your dog is current on rabies vaccination, the risk is negligibly low. You should still clean the wound thoroughly and see a doctor, both for infection prevention and because the bite should be documented. If your dog isn't vaccinated or you're not sure, contact your local health department for guidance on the 10-day observation period protocol. The answer genuinely depends on your dog's exposure history and your local wildlife prevalence."
+   a: "If your dog is current on rabies vaccination, the risk is negligibly low. You should still clean the wound thoroughly and see a doctor, both for infection prevention and because the bite should be documented. If your dog isn't vaccinated or you're not sure, contact your local health department for guidance on the 10-day observation period protocol. The answer depends on your dog's exposure history and your local wildlife prevalence."
  - q: "Can I just use Neosporin on a dog bite?"
    a: "Topical antibiotic ointment like Neosporin has a role in minor wound care, but it's not a substitute for thorough washing, professional evaluation, or systemic antibiotics when indicated. Dog bite wounds, especially punctures, often require oral antibiotics because the infection risk is internal, where topical ointment doesn't reach. Apply it after cleaning if you're waiting to see a doctor, but don't use it as your only treatment and call it handled."
  - q: "How do I know if a dog bite needs stitches?"
@@ -32,7 +32,7 @@ Your dog just nipped a visitor. Or maybe a neighbor's Lab got your hand during a
 
 The most dangerous thing about a dog bite isn't what you can see.
 
-A dog's mouth contains hundreds of bacterial species. The ones that cause the most trouble in bite wounds are *Pasteurella*, *Staphylococcus*, *Streptococcus*, and *Capnocytophaga canimorsus*. That last one is rare but genuinely serious, particularly in people who are immunocompromised, asplenic (no spleen), or elderly. Infection from it can escalate to sepsis within 24 to 72 hours.
+A dog's mouth contains hundreds of bacterial species. The ones that cause the most trouble in bite wounds are *Pasteurella*, *Staphylococcus*, *Streptococcus*, and *Capnocytophaga canimorsus*. That last one is rare but serious, particularly in people who are immunocompromised, asplenic (no spleen), or elderly. Infection from it can escalate to sepsis within 24 to 72 hours.
 
 The other issue is puncture mechanics. Dog teeth, especially canines, are designed to compress and tear tissue. A bite that looks like two small holes on the surface may have crushed muscle and created a pocket of dead tissue underneath. That tissue becomes a breeding ground for bacteria with no airflow and limited blood supply. Surgeons call this "the iceberg wound" because what's visible is the smallest part.
 
@@ -118,7 +118,7 @@ The [AAHA hospital accreditation standards](https://www.aaha.org/) set the bar f
 
 ---
 
-Dog bites sit in an awkward middle zone. Common enough that people underestimate them, dangerous enough that the wrong call leads to a serious infection or a missed rabies exposure. The gap between "this is fine" and "this needed an ER" is often just a matter of location, timing, and the health status of the person bitten. Clean the wound immediately, assess it honestly, and don't let embarrassment or inconvenience delay care for something that genuinely warrants it. A dog bite that goes bad does so faster than most people expect.
+Dog bites sit in an awkward middle zone. Common enough that people underestimate them, dangerous enough that the wrong call leads to a serious infection or a missed rabies exposure. The gap between "this is fine" and "this needed an ER" is often just a matter of location, timing, and the health status of the person bitten. Clean the wound immediately, assess it honestly, and don't let embarrassment or inconvenience delay care for something that warrants it. A dog bite that goes bad does so faster than most people expect.
 
 ---
 
@@ -135,7 +135,7 @@ Dog bites sit in an awkward middle zone. Common enough that people underestimate
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
 - **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.

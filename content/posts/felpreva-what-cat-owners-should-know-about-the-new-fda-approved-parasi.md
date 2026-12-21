@@ -18,7 +18,7 @@ The FDA approved Felpreva on November 16, 2026, and if you share your home with 
 
 The timing matters. Veterinary Practice News reported the approval on November 16, 2026, the same day the FDA made it official, and Virbac's own press release confirmed the product is being positioned for U.S. distributor rollout in 2027. So Felpreva isn't something you can pick up this week, but it's close enough that understanding what it is, who it's for, and what it actually does will help you have a smarter conversation with your vet when it does arrive.
 
-According to Today's Veterinary Business, Felpreva combines three active ingredients: emodepside and praziquantel (which handle the internal parasites) and tigolaner (the external parasite component). Tigolaner is notable because it belongs to a bispyrazole chemical class, which represents a genuinely new mechanism of action for flea, tick, and mite control in cats. That matters clinically, particularly as resistance to older compound classes continues to develop.
+According to Today's Veterinary Business, Felpreva combines three active ingredients: emodepside and praziquantel (which handle the internal parasites) and tigolaner (the external parasite component). Tigolaner is notable because it belongs to a bispyrazole chemical class, which represents a new mechanism of action for flea, tick, and mite control in cats. That matters clinically, particularly as resistance to older compound classes continues to develop.
 
 <div class="kt"><p class="kt-label">Key takeaways</p><ul><li>FDA approved Felpreva on November 16, 2026; U.S. availability expected through distributors in 2027.</li><li>Four applications per year replace multiple separate monthly parasite products.</li><li>Covers fleas, black-legged ticks (12 weeks), lone star ticks (8 weeks), mites, roundworms, and tapeworms.</li><li>Prescription-only; approved for cats 6 months and older weighing at least 2.2 lb.</li><li>Tigolaner is a new chemical class, offering a novel mechanism against external parasites.</li></ul></div>
 
@@ -69,7 +69,7 @@ Does my cat's parasite risk profile match what Felpreva covers? Are there any co
 
 Don't walk in asking for a specific product. Walk in prepared to describe your cat's lifestyle (indoor only, indoor/outdoor, how much time outside, regional tick exposure) and let the conversation develop from there. That gives your vet the actual information they need.
 
-Felpreva won't be right for every cat. For cats with complex health histories, or those whose parasite exposure is genuinely low, the existing product lineup may still make more sense. But for owners who've struggled to keep up with multiple monthly treatments, or whose cats have ongoing issues with both internal and external parasites, the quarterly single-product approach is worth a real conversation when it becomes available in 2027.
+Felpreva won't be right for every cat. For cats with complex health histories, or those whose parasite exposure is low, the existing product lineup may still make more sense. But for owners who've struggled to keep up with multiple monthly treatments, or whose cats have ongoing issues with both internal and external parasites, the quarterly single-product approach is worth a real conversation when it becomes available in 2027.
 
 ## Sources
 
@@ -88,7 +88,7 @@ Felpreva won't be right for every cat. For cats with complex health histories, o
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
 - **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.

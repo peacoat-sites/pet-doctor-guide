@@ -31,7 +31,7 @@ faqs:
 
 Your dog just had bloodwork done, and somewhere in that printout is a number that's higher than the reference range. The vet mentioned leukocytosis, or maybe they said "elevated white blood cells," and now you're home, staring at that sheet, trying to figure out what it actually means.
 
-That's exactly where most people are when they find this article. And I want to give you something more useful than "talk to your vet about it", because you probably already know that, and what you actually need right now is context.
+That's exactly where most people are when they find this article. The goal here is to offer something more useful than "talk to your vet about it", because that advice is probably already familiar, and what is actually needed right now is context.
 
 ## What white blood cells do (and why the count matters)
 
@@ -43,7 +43,7 @@ Mildly elevated white blood cell counts often turn out to be stress responses, r
 
 ## What actually causes leukocytosis in dogs
 
-Here's where I'll push back on something you might read elsewhere: not all high WBC counts are emergencies, and treating every elevation the same way leads to unnecessary stress and sometimes unnecessary testing.
+Here is a point that runs against some of what appears elsewhere: not all high WBC counts are emergencies, and treating every elevation the same way leads to unnecessary stress and sometimes unnecessary testing.
 
 The causes fall into a few broad buckets:
 
@@ -109,7 +109,7 @@ If there's any question about toxin exposure alongside abnormal bloodwork, [the 
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
 - **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.

@@ -81,7 +81,7 @@ For example, a Cocker Spaniel presenting with a third ear hematoma in two years 
 
 ## What Happens If You Don't Treat It
 
-I'll be straightforward. Some hematomas do resolve on their own over six to eight weeks as the body slowly reabsorbs the blood. But "resolved" doesn't mean "healed normally." The scar tissue that forms as the blood organizes and contracts causes the ear cartilage to crinkle and fold. The result is what veterinarians call "cauliflower ear," the same thing you see in experienced boxers and wrestlers. It's permanent. It doesn't hurt, but it looks dramatic and it can narrow the ear canal, which makes future infections more likely.
+To be straightforward: some hematomas do resolve on their own over six to eight weeks as the body slowly reabsorbs the blood. But "resolved" doesn't mean "healed normally." The scar tissue that forms as the blood organizes and contracts causes the ear cartilage to crinkle and fold. The result is what veterinarians call "cauliflower ear," the same thing seen in experienced boxers and wrestlers. It's permanent. It doesn't hurt, but it looks dramatic and it can narrow the ear canal, which makes future infections more likely.
 
 Whether that tradeoff makes sense depends on your dog's age, your financial situation, and how bad the hematoma is. Surgery is not the only option for every dog or every situation. But go in knowing what the "do nothing" option actually costs in terms of long-term ear health.
 
@@ -104,7 +104,7 @@ Whether that tradeoff makes sense depends on your dog's age, your financial situ
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
 - **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.

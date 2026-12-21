@@ -22,7 +22,7 @@ faqs:
   - q: "What if my dog ate raisins yesterday and seems okay today?"
     a: "Call a vet or the ASPCA Poison Control line now. Even if your dog seems normal, kidney values may already be elevated. A vet can run bloodwork to assess kidney function and start fluids if there's any sign of damage. Don't wait for symptoms to appear."
   - q: "Are grape seed extract supplements dangerous for dogs?"
-    a: "This is genuinely uncertain. Grape seed extract is used in some pet supplements and the evidence on whether it carries the same kidney risk as whole grapes is not conclusive. The cautious position is to avoid giving it without direct guidance from your vet, especially if your dog has any history of kidney issues."
+    a: "This is uncertain. Grape seed extract is used in some pet supplements and the evidence on whether it carries the same kidney risk as whole grapes is not conclusive. The cautious position is to avoid giving it without direct guidance from your vet, especially if your dog has any history of kidney issues."
 ---
 
 Yes, grapes are toxic to dogs. All forms: fresh grapes, raisins, currants, grape juice, and even grape-containing foods like trail mix or fruit cake. There is no established safe dose. A small dog eating a single raisin has ended up in acute kidney failure, while some larger dogs have eaten a small bunch and shown no reaction. That unpredictability is exactly what makes this toxin so dangerous.
@@ -102,7 +102,7 @@ The honest answer about cost: emergency vet care with hospitalization and IV flu
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
 - **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.

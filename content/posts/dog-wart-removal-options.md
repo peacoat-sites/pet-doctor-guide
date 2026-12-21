@@ -37,7 +37,7 @@ Most warts don't need your intervention. But a few situations do. If a wart is b
 
 Also pay attention if you have multiple dogs. Canine papillomavirus is contagious between dogs, particularly at dog parks, daycares, and groomers. Isolating a dog with active warts from other dogs is a reasonable precaution, particularly for puppies.
 
-One scenario that genuinely requires a vet the same day: a wart in or around the eye that is causing squinting, discharge, or visible irritation. The eye is not a place for watchful waiting.
+One scenario that requires a vet the same day: a wart in or around the eye that is causing squinting, discharge, or visible irritation. The eye is not a place for watchful waiting.
 
 ## What Vets Actually Do for Removal
 
@@ -69,13 +69,13 @@ Castor oil, apple cider vinegar, vitamin E, thuja (a homeopathic preparation): y
 
 The dangerous home remedies are the mechanical ones: tying off a wart with thread to cut off blood supply, cutting it with scissors, or using over-the-counter human wart removers. Human salicylic acid wart products are not formulated for dog skin, and applying them can cause chemical burns, significant pain, and secondary infection. Attempting to cut or ligate a wart at home risks introducing bacteria into the site and can cause serious bleeding, particularly if the growth is larger or more vascular than it looks. This is not the place for DIY.
 
-If you're in the watchful-waiting phase and want to do something, keeping the wart clean and dry is genuinely useful. If it's in an area your dog licks or scratches, an Elizabethan collar during healing or recovery is worth using.
+If you're in the watchful-waiting phase and want to do something, keeping the wart clean and dry is useful. If it's in an area your dog licks or scratches, an Elizabethan collar during healing or recovery is worth using.
 
 A well-stocked [pet first aid kit](https://www.amazon.com/s?k=pet+first+aid+kit&tag=contentportfo-20) *(affiliate link; the site may earn a commission)* can help you clean and monitor minor skin issues while you're waiting for a vet appointment, but it won't remove a wart.
 
 ## Keeping an Immune System in Good Shape
 
-Since canine papillomavirus relies on a weaker immune response to take hold, general immune health does matter here. This isn't a dramatic statement; it just means that puppies, senior dogs, and dogs on long-term immune-suppressing medication are genuinely higher risk. Keeping vaccinations current, maintaining a good diet, and managing any underlying conditions (like hypothyroidism or allergies) reduces the chance warts become a recurring problem.
+Since canine papillomavirus relies on a weaker immune response to take hold, general immune health does matter here. This isn't a dramatic statement; it just means that puppies, senior dogs, and dogs on long-term immune-suppressing medication are at higher risk. Keeping vaccinations current, maintaining a good diet, and managing any underlying conditions (like hypothyroidism or allergies) reduces the chance warts become a recurring problem.
 
 Knowing your dog's age in relation to their immune maturity can be useful context. The [Dog Age Human Years calculator](/dog-age-human-years/) can help you understand where your dog is developmentally, which matters if you're dealing with a puppy whose immune system is still building.
 
@@ -98,7 +98,7 @@ Knowing your dog's age in relation to their immune maturity can be useful contex
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
 - **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.

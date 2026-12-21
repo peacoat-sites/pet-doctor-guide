@@ -22,7 +22,7 @@ faqs:
   - q: "Is mange curable?"
     a: "Sarcoptic mange: yes, fully curable with appropriate treatment in most cases. Localized demodectic mange in puppies: usually resolves on its own. Generalized demodicosis: curable in many cases, but if there's an underlying disease driving it, managing that condition becomes a permanent commitment."
   - q: "Can I treat mange at home without a vet?"
-    a: "I understand why people try. Some over-the-counter options like lime sulfur dip are accessible. But without knowing which type of mange you're dealing with, you're guessing at treatment, and the consequences of getting it wrong (undertreating, treating the wrong thing, missing a hypothyroid dog) are real. At minimum, get a diagnosis confirmed. The skin scraping office visit is usually $50-90, and it changes everything about how you proceed."
+    a: "It is understandable why people try. Some over-the-counter options like lime sulfur dip are accessible. But without knowing which type of mange is involved, treatment becomes guesswork, and the consequences of getting it wrong (undertreating, treating the wrong thing, missing a hypothyroid dog) are real. At minimum, get a diagnosis confirmed. The skin scraping office visit is usually $50-90, and it changes everything about how to proceed."
   - q: "How long does mange treatment take to work?"
     a: "With modern isoxazolines, you'll often see noticeable improvement in itching within 2-3 weeks for sarcoptic mange. Full hair regrowth takes longer, sometimes 2-3 months, because the skin needs time to recover. Demodectic mange typically takes longer to resolve fully, 8-16 weeks depending on severity. Don't stop treatment just because the dog looks better."
 ---
@@ -73,7 +73,7 @@ PCR testing for *Sarcoptes* is becoming more available at referral labs as of 20
 
 This is where a lot of outdated information still floats around online. Lime sulfur dips, Amitraz dips, and ivermectin injections were the standard for years. They worked, but they required multiple treatments over weeks, the dips smelled horrific (sulfur dip has an odor that gets into your hair and clothes for days), and Amitraz is not safe for use in certain breeds or in dogs with specific health conditions.
 
-The isoxazoline class of drugs (fluralaner, sarolaner, afoxolaner) has genuinely changed mange treatment. These are the same drugs in Bravecto, Simparica, and NexGard. They were originally flea-and-tick preventives, but research and clinical experience now support their use for both sarcoptic and demodectic mange, often with faster and more consistent results than older protocols.
+The isoxazoline class of drugs (fluralaner, sarolaner, afoxolaner) has changed mange treatment. These are the same drugs in Bravecto, Simparica, and NexGard. They were originally flea-and-tick preventives, but research and clinical experience now support their use for both sarcoptic and demodectic mange, often with faster and more consistent results than older protocols.
 
 | Treatment | Type | Effective For | Treatment Duration | Approximate Cost |
 |---|---|---|---|---|
@@ -117,7 +117,7 @@ For example, if a 7-year-old Golden Retriever presents with generalized hair los
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
 - **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.

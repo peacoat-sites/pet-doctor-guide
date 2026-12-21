@@ -18,13 +18,13 @@ faqs:
   - q: "Can a dog with pancreatitis ever eat normal food again?"
     a: "Some dogs recover from a single mild episode and tolerate a higher-quality regular adult diet long-term, especially if the trigger was a one-time fatty meal. Dogs with chronic or recurrent pancreatitis almost always need permanent dietary modifications. Your vet may recommend a fat challenge trial after 6-12 months of stability, but don't rush it."
   - q: "Is grain-free food safe for dogs with pancreatitis?"
-    a: "Grain status isn't the relevant variable here. Fat content is. A grain-free food can be perfectly appropriate if it's genuinely low in fat, or completely wrong if it's high in fat. There's also an ongoing investigation by the FDA into a potential link between grain-free diets and dilated cardiomyopathy in dogs, so for most pancreatitis dogs, a prescription GI diet without that added complexity is the cleaner choice."
+    a: "Grain status isn't the relevant variable here. Fat content is. A grain-free food can be perfectly appropriate if it's low in fat, or completely wrong if it's high in fat. There's also an ongoing investigation by the FDA into a potential link between grain-free diets and dilated cardiomyopathy in dogs, so for most pancreatitis dogs, a prescription GI diet without that added complexity is the cleaner choice."
   - q: "How do I know if my dog is having a pancreatitis flare?"
     a: "The classic signs are vomiting, abdominal pain (often a 'prayer position' where the dog stretches front legs out with rear elevated), lethargy, and loss of appetite. Some dogs run a fever. A hunched posture when walking is another sign that owners often miss, so watch how your dog moves as well as how it eats. If your dog shows two or more of these signs, call your vet the same day. Don't wait."
   - q: "Are sweet potatoes and pumpkin okay for pancreatitis dogs?"
     a: "Plain canned pumpkin (not pie filling) is a low-fat, high-fiber option that many GI vets recommend in small amounts for digestive support. Sweet potato is generally fine too, given in moderation, baked plain. Neither is high in fat. Just don't add butter, oil, or any seasoning."
   - q: "Should I give my dog probiotics if they have pancreatitis?"
-    a: "Probiotics are a reasonable supportive measure, and there's some evidence they support gut barrier function during GI illness, but I wouldn't expect them to prevent pancreatitis flares on their own. A product like Purina Fortiflora (the one consistently studied in dogs, about $30 for a 30-count box) is fine to use under vet guidance, but it's an adjunct, not a treatment."
+    a: "Probiotics are a reasonable supportive measure, and there's some evidence they support gut barrier function during GI illness, but they should not be expected to prevent pancreatitis flares on their own. A product like Purina Fortiflora (the one consistently studied in dogs, about $30 for a 30-count box) is fine to use under vet guidance, but it's an adjunct, not a treatment."
 ---
 
 Most dog owners have heard "keep the fat low" when it comes to pancreatitis, and they leave the vet's office thinking that's the whole story. It's not. The diet piece is more complicated, more individualized, and more important than that one-liner suggests.
@@ -37,7 +37,7 @@ What follows covers what the current evidence supports and where the standard ad
 
 ## The Fat Threshold That Actually Matters
 
-A common mistake is buying a food labeled "light" or "weight management" and assuming it is appropriate for a pancreatitis dog. Sometimes it is. Sometimes the fat content is still 14% on a dry matter basis, which for a dog who's had a severe acute episode, is genuinely too high.
+A common mistake is buying a food labeled "light" or "weight management" and assuming it is appropriate for a pancreatitis dog. Sometimes it is. Sometimes the fat content is still 14% on a dry matter basis, which for a dog who's had a severe acute episode, is too high.
 
 Fat content should be below 10% on a dry matter basis for dogs with a documented history of pancreatitis. For dogs who've had one mild episode with no recurrence, something in the 10-12% range may be fine. But for chronic cases or Miniature Schnauzers (a breed with a well-known predisposition), aim for 8-10% fat or lower.
 
@@ -84,7 +84,7 @@ Table scraps are the obvious hazard, but pancreatitis flares can be triggered by
 
 The data on hypertriglyceridemia, elevated blood triglycerides, as both a risk factor for pancreatitis and a consequence of it, is an area that often goes overlooked. Miniature Schnauzers are particularly prone to this genetic condition. If your dog has recurrent pancreatitis and your vet hasn't checked a fasting triglyceride level, ask for one. In some dogs, managing the underlying triglyceride issue with a combination of diet and medication (sometimes gemfibrozil or omega-3 fatty acids) is more important than any specific food brand.
 
-Speaking of omega-3s: fish oil is often recommended for its anti-inflammatory properties, and the research here is genuinely mixed for pancreatitis specifically. Some veterinary internists use it cautiously at low doses in stable chronic dogs. Others avoid it because fish oil does add fat. Deferring to your vet given your dog's individual lipid profile is the most prudent approach.
+Speaking of omega-3s: fish oil is often recommended for its anti-inflammatory properties, and the research here is mixed for pancreatitis specifically. Some veterinary internists use it cautiously at low doses in stable chronic dogs. Others avoid it because fish oil does add fat. Deferring to your vet given your dog's individual lipid profile is the most prudent approach.
 
 ## Sources
 
@@ -106,7 +106,7 @@ Speaking of omega-3s: fish oil is often recommended for its anti-inflammatory pr
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
 - **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.

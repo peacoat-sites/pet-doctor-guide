@@ -27,7 +27,7 @@ faqs:
 
 Pneumonia in dogs can turn life-threatening within 48 hours. If your dog is breathing with visible effort, has a fever over 104°F, or seems weak and won't eat, don't wait for a Monday appointment. Get to a vet or emergency clinic now. For dogs who are coughing but eating normally and acting fairly alert, you have a bit more time, though still measured in hours, not days.
 
-That said, recognizing pneumonia early is genuinely hard. The early signs overlap with simple kennel cough, allergies, and even heart disease. Here's how to tell the difference, what to watch at home, and exactly when to escalate.
+That said, recognizing pneumonia early is hard. The early signs overlap with simple kennel cough, allergies, and even heart disease. Here's how to tell the difference, what to watch at home, and exactly when to escalate.
 
 <div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Breathing effort (not just coughing) is the most reliable emergency sign in dogs with pneumonia.</li><li>Fever above 104°F with respiratory symptoms = same-day vet visit, no exceptions.</li><li>Aspiration pneumonia (from vomiting or anesthesia) can develop within hours; don't wait to see if it clears.</li><li>Puppies, seniors, and immunocompromised dogs get critically ill faster than healthy adults.</li><li>Antibiotics must be prescribed by a vet; there's nothing safe or effective to give at home.</li></ul></div>
 
@@ -111,7 +111,7 @@ For dogs recovering from pneumonia at home, keeping a [pet first aid kit](https:
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
 - **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.

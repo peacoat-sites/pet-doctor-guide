@@ -16,7 +16,7 @@ faqs:
   - q: "Is cat sneezing contagious to humans?"
     a: "No. Feline herpesvirus and feline calicivirus are species-specific and cannot infect people. Bordetella bronchiseptica, a bacterial cause of cat URIs, can theoretically affect immunocompromised humans in very rare circumstances, but this is not a practical concern for healthy adults."
   - q: "Why does my cat only sneeze in the morning?"
-    a: "Morning sneezing often reflects overnight mucus accumulation in the nasal passages, especially in cats with any degree of chronic rhinitis. It can also indicate a reaction to something in the bedroom, a diffuser, candles, or dusty bedding. If it's genuinely limited to mornings and resolves within 10-15 minutes, it may be nothing more than irritation clearing itself."
+    a: "Morning sneezing often reflects overnight mucus accumulation in the nasal passages, especially in cats with any degree of chronic rhinitis. It can also indicate a reaction to something in the bedroom, a diffuser, candles, or dusty bedding. If it's limited to mornings and resolves within 10-15 minutes, it may be nothing more than irritation clearing itself."
   - q: "Can I give my cat Benadryl for sneezing?"
     a: "Diphenhydramine (Benadryl) is sometimes used in cats for allergic reactions under veterinary supervision, but routine sneezing is almost never allergic in origin in cats the way it is in humans. Giving it without guidance isn't appropriate, and the correct dose by weight needs to come from your vet. Many human combination formulations also contain decongestants such as pseudoephedrine or other additives that are dangerous to cats."
   - q: "My cat sneezes and has watery eyes, is that more serious?"
@@ -42,7 +42,7 @@ Bacterial infections, most commonly *Bordetella bronchiseptica* or *Mycoplasma* 
 
 ## Household Irritants: The Overlooked Cause
 
-Cats have a far more sensitive sense of smell than humans, and products that smell mild to us can be genuinely noxious to them. Plug-in air fresheners, scented candles, aerosol cleaning sprays, cigarette smoke, and even some essential oil diffusers can trigger sneezing that looks exactly like an infection.
+Cats have a far more sensitive sense of smell than humans, and products that smell mild to us can be noxious to them. Plug-in air fresheners, scented candles, aerosol cleaning sprays, cigarette smoke, and even some essential oil diffusers can trigger sneezing that looks exactly like an infection.
 
 The diagnostic test here is free and takes about a week: remove the suspected irritant from the room where your cat spends most of its time and watch what happens. If sneezing stops or significantly improves within a few days, you have your answer. No vet visit needed.
 
@@ -117,7 +117,7 @@ Having a [well-stocked pet first aid kit](https://www.amazon.com/s?k=pet+first+a
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
 - **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.

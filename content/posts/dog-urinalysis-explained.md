@@ -19,7 +19,7 @@ faqs:
  - q: "What does blood in the urine actually mean?"
    a: "It's a long list. UTI, bladder stones, trauma, a polyp, a clotting disorder, or, less commonly, cancer. Even vigorous exercise can cause red blood cells to appear. The sediment exam tells your vet whether there are also white blood cells (infection) or unusual cells that need further workup. Blood in urine is always worth investigating, but it's a starting point, not a diagnosis."
  - q: "My dog just had a normal urinalysis. Can I stop worrying about kidney disease?"
-   a: "A normal urinalysis is genuinely reassuring, but it's not a complete picture of kidney function. Early chronic kidney disease can be present before the urinalysis becomes abnormal. SDMA (a blood marker) and creatinine levels together give a fuller picture. If kidney disease runs in your dog's breed, like in Cocker Spaniels or Bull Terriers, ask your vet about a full kidney panel rather than relying on urinalysis alone."
+   a: "A normal urinalysis is reassuring, but it's not a complete picture of kidney function. Early chronic kidney disease can be present before the urinalysis becomes abnormal. SDMA (a blood marker) and creatinine levels together give a fuller picture. If kidney disease runs in your dog's breed, like in Cocker Spaniels or Bull Terriers, ask your vet about a full kidney panel rather than relying on urinalysis alone."
  - q: "What do abnormal urinalysis test results mean in dogs?"
    a: "Urinalysis results are read together, not one at a time. The vet looks at appearance, the dipstick (glucose, protein, blood, ketones, bilirubin, pH), and the sediment exam for cells, casts, bacteria, and crystals. A specific gravity of 1.025 or above generally signals healthy kidney concentrating ability. Dilute urine, protein, or glucose needs context, such as water intake and how the sample was collected. Ask your vet what each finding means and what comes next."
 author: "Pet Doctor Guide Editorial Team"
@@ -38,7 +38,7 @@ A complete urinalysis isn't one test. It's three separate evaluations run on the
 
 The first is physical assessment: color, clarity, and odor. Normal dog urine ranges from pale yellow to amber depending on concentration. Bright orange, red, or murky brown is a red flag. Cloudy urine usually means white blood cells, bacteria, or crystals are present.
 
-Second comes the chemical dipstick evaluation. That's the strip your vet dips into the sample that changes color in different segments. It checks glucose, protein, blood, ketones, bilirubin, and pH. Each tells a different story. Glucose in urine matters because healthy kidneys filter it back into the bloodstream. If it's spilling into urine, that can point to diabetes or a kidney threshold problem. Protein is trickier. The research here is genuinely mixed on what a single finding means without context, which is why vets often repeat the test or run a urine protein:creatinine ratio before drawing conclusions.
+Second comes the chemical dipstick evaluation. That's the strip your vet dips into the sample that changes color in different segments. It checks glucose, protein, blood, ketones, bilirubin, and pH. Each tells a different story. Glucose in urine matters because healthy kidneys filter it back into the bloodstream. If it's spilling into urine, that can point to diabetes or a kidney threshold problem. Protein is trickier. The research here is mixed on what a single finding means without context, which is why vets often repeat the test or run a urine protein:creatinine ratio before drawing conclusions.
 
 The third part is the sediment exam. This is where a lot of the important stuff lives. The lab (or your vet's in-house analyzer) spins the sample and looks at what settles under a microscope: red blood cells, white blood cells, bacteria, epithelial cells, casts, and crystals. Casts are cylindrical structures formed in the kidney tubules. Finding them tells you something is happening at the kidney level, not just the bladder. That distinction matters enormously.
 
@@ -50,7 +50,7 @@ The third part is the sediment exam. This is where a lot of the important stuff 
 | Catheterization | Moderate | Moderate | When free-catch unavailable |
 | Cystocentesis | Minimal (sterile) | Low | Confirming UTI, culture results, clinical uncertainty |
 
-Here's something that genuinely catches people off guard: the collection method changes how results are interpreted.
+Here's something that catches people off guard: the collection method changes how results are interpreted.
 
 Free-catch is what most owners do at home, letting urine fall into a clean container mid-stream (skip the first and last bit). It's practical, but contamination from the environment, skin, and fur is common, especially in females. That contamination can make a sample look like it has bacteria or blood when it doesn't.
 
@@ -100,7 +100,7 @@ A urinalysis is one of those tests that looks simple from the outside and turns 
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
 - **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.

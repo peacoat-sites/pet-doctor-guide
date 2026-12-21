@@ -64,7 +64,7 @@ Bring up your dog's full health history, especially any neurological events. Ask
 
 PetMD's April 2026 overview of Bravecto Quantum notes that monitoring for side effects in the days following injection is a reasonable precaution, the same way you'd watch a dog after starting any new medication. Most dogs tolerate it without issue, but knowing what to watch for is just good practice.
 
-If your dog is healthy, at least 6 months old, and you've been frustrated by gaps in protection or the hassle of monthly dosing, this is genuinely worth a conversation with your vet this summer. Not because it's right for every dog, but because for a lot of dogs, it probably is.
+If your dog is healthy, at least 6 months old, and you've been frustrated by gaps in protection or the hassle of monthly dosing, this is worth a conversation with your vet this summer. Not because it's right for every dog, but because for a lot of dogs, it probably is.
 
 ## Sources
 
@@ -83,7 +83,7 @@ If your dog is healthy, at least 6 months old, and you've been frustrated by gap
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
 - **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.

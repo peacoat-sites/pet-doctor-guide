@@ -78,13 +78,13 @@ If you don't reach anyone and you know the dose is in potentially dangerous terr
 
 If the dose was borderline and you're monitoring at home, you're looking for vomiting, diarrhea, restlessness, and excessive thirst or urination in the first couple of hours. Those are the mild signs.
 
-Things that mean you stop monitoring and start driving: muscle tremors, a racing heart you can feel when you put your hand on their chest, unusual agitation that doesn't settle, seizures. The cardiac effects of theobromine are what make severe poisoning genuinely dangerous, and the [American Veterinary Medical Association (AVMA)](https://www.avma.org/) notes that severe cases require supportive care including cardiac monitoring that simply can't be replicated at home.
+Things that mean it is time to stop monitoring and start driving: muscle tremors, a racing heart that can be felt when a hand is placed on the chest, unusual agitation that doesn't settle, seizures. The cardiac effects of theobromine are what make severe poisoning dangerous, and the [American Veterinary Medical Association (AVMA)](https://www.avma.org/) notes that severe cases require supportive care including cardiac monitoring that simply can't be replicated at home.
 
 Theobromine has a relatively long half-life in dogs, around 17-18 hours. That means symptoms can persist or worsen over a day even after the dog looks like they've stabilized. It is not unusual for owners to call back the next morning confused because a dog seemed fine at bedtime but is now trembling. If there was a meaningful exposure, don't declare victory after four hours.
 
 ## Breeds and Individual Factors
 
-Size is the biggest variable, but not the only one. Dogs with pre-existing heart conditions are at higher risk from theobromine's cardiac effects even at lower doses. Older dogs and puppies metabolize things differently than healthy adult dogs. If your dog is on any medication that affects liver enzymes, that changes the equation too, which is genuinely one of those situations where talking to your vet beats any calculator.
+Size is the biggest variable, but not the only one. Dogs with pre-existing heart conditions are at higher risk from theobromine's cardiac effects even at lower doses. Older dogs and puppies metabolize things differently than healthy adult dogs. If a dog is on any medication that affects liver enzymes, that changes the equation too, which is one of those situations where talking to a vet beats any calculator.
 
 Anyone who has owned a Labrador or a Beagle knows these dogs will eat everything. Labs specifically have a known tendency toward dietary indiscretion, and it is not a coincidence that they are overrepresented in chocolate ingestion cases. Know your dog. If you have a counter-surfer, keeping chocolate in a closed cabinet rather than on the counter is not overprotective.
 
@@ -106,7 +106,7 @@ As of July 2026, the most reliable starting point for a quick initial estimate i
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
 - **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.

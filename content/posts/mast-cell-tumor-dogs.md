@@ -24,12 +24,12 @@ faqs:
   - q: "Is Palladia worth the cost?"
     a: "For dogs with inoperable or metastatic MCTs, Palladia can produce meaningful tumor control, sometimes for many months. The research on using it before surgery to shrink tumors is less conclusive. It's not a cure, but for appropriate candidates it buys real, good-quality time. Talk with a veterinary oncologist about whether your dog's tumor has a KIT mutation, since that affects how likely a response is."
   - q: "Should I see a veterinary oncologist, or can my regular vet handle this?"
-    a: "For Grade I MCTs with straightforward presentation and clean margins, a confident general practitioner can absolutely manage this. For Grade II with questionable margins, any Grade III, or any sign of systemic involvement, I'd push hard for an oncology consult. Most referral appointments can be booked within 1-2 weeks, and even a single consultation gives you a roadmap even if you continue care with your regular vet."
+    a: "For Grade I MCTs with straightforward presentation and clean margins, a confident general practitioner can absolutely manage this. For Grade II with questionable margins, any Grade III, or any sign of systemic involvement, an oncology consult is strongly recommended. Most referral appointments can be booked within 1-2 weeks, and even a single consultation gives you a roadmap even if you continue care with your regular vet."
 ---
 
 Most people who find a lump on their dog assume it's a lipoma. A fatty lump, harmless, something to watch. For example, consider a seven-year-old Boxer brought in with a small, soft swelling on his flank. "Probably nothing" is an easy assumption to make. But a fine needle aspirate revealed mast cells under the microscope. That dog had a Grade II mast cell tumor, and it was a hard lesson in why "probably nothing" is a dangerous phrase. 
 
-Mast cell tumors (MCTs) are the most common malignant skin tumor in dogs, accounting for somewhere between 16 and 21 percent of all skin tumors diagnosed. They can look like anything: a raised pink nodule, a flat welt, a soft lump that's been there for months without changing. That's what makes them genuinely tricky. There's no reliable way to look at a skin mass and rule out mast cell disease. None. The only way to know is to sample it, and that matters more than almost anything else covered in this article.
+Mast cell tumors (MCTs) are the most common malignant skin tumor in dogs, accounting for somewhere between 16 and 21 percent of all skin tumors diagnosed. They can look like anything: a raised pink nodule, a flat welt, a soft lump that's been there for months without changing. That's what makes them tricky. There's no reliable way to look at a skin mass and rule out mast cell disease. None. The only way to know is to sample it, and that matters more than almost anything else covered in this article.
 
 What the veterinary literature makes clear is how dramatically outcomes vary depending on grade, location, and treatment timing. This isn't a death sentence. For many dogs, it's a manageable, even curable, disease. But understanding the landscape of this diagnosis is essential to making good decisions for your dog.
 
@@ -78,11 +78,11 @@ For example, consider a hypothetical 9-year-old Labrador presenting with a 2 cm 
 
 Surgery is the primary treatment for localized MCTs. "Wide margins" means the surgeon removes a substantial cuff of normal tissue around the tumor, often 2-3 cm laterally and one fascial plane deep. This sounds aggressive because it is. On the limbs or face, achieving wide margins isn't always possible anatomically, and that incomplete excision scenario is where radiation therapy comes in.
 
-Radiation works well for incompletely excised low- to intermediate-grade MCTs. Median survival times for dogs treated with surgery plus radiation for incomplete margins are genuinely comparable to those with clean surgical margins in some studies. The downside is cost ($6,000-$12,000 for a full radiation course at most specialty centers) and the need for general anesthesia at each fraction.
+Radiation works well for incompletely excised low- to intermediate-grade MCTs. Median survival times for dogs treated with surgery plus radiation for incomplete margins are comparable to those with clean surgical margins in some studies. The downside is cost ($6,000-$12,000 for a full radiation course at most specialty centers) and the need for general anesthesia at each fraction.
 
 Toceranib phosphate, sold as Palladia by Zoetis, was the first FDA-approved targeted cancer therapy for dogs and it changed things meaningfully for inoperable or metastatic MCTs. It works by inhibiting KIT, a receptor tyrosine kinase that's mutated in roughly 15-40% of canine MCTs. Tumors with KIT mutations (exon 11 or 12) tend to respond better to Palladia, though even KIT-wild-type tumors sometimes respond. As of July 2026, Palladia runs roughly $10-$16 per tablet depending on dose and pharmacy, and most dogs take it every other day. Monthly medication costs typically land between $300 and $600.
 
-The research here is genuinely mixed on whether adding a tyrosine kinase inhibitor (TKI) before surgery to shrink a tumor actually improves long-term outcomes versus just going straight to surgery. It's an active area of discussion in veterinary oncology. If your oncologist recommends neoadjuvant Palladia, ask specifically what the goal is: Is it to achieve resectability? Reduce surgical complexity? Make sure you understand the "why" before you start.
+The research here is mixed on whether adding a tyrosine kinase inhibitor (TKI) before surgery to shrink a tumor actually improves long-term outcomes versus just going straight to surgery. It's an active area of discussion in veterinary oncology. If your oncologist recommends neoadjuvant Palladia, ask specifically what the goal is: Is it to achieve resectability? Reduce surgical complexity? Make sure you understand the "why" before you start.
 
 Prednisone is often used palliatively in cases where surgery and aggressive treatment aren't possible or desired. It can temporarily reduce tumor size in some cases. It is not a cure, and its role in MCT management as monotherapy is mostly about buying time and quality of life, not remission.
 
@@ -119,7 +119,7 @@ A common scenario involves an owner facing a Grade II MCT diagnosis, $1,800 for 
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
 - **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.

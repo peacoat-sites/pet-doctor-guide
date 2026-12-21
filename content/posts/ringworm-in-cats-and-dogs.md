@@ -24,7 +24,7 @@ faqs:
   - q: "How do I tell if my cat has ringworm or something else?"
     a: "You can't reliably tell by looking. Classic circular hair loss with a scaly border is suggestive but not diagnostic, and ringworm can mimic mange, bacterial folliculitis, and other skin conditions. A fungal culture (DTM) from your vet is the only way to confirm it."
   - q: "What cleaning products kill ringworm spores?"
-    a: "A 1:10 bleach-to-water solution is the most accessible effective option for hard surfaces. Accelerated hydrogen peroxide products (such as Rescue disinfectant, which specifies kill claims for dermatophytes on the label) also work. Standard household cleaners and most disinfectant sprays without specific antifungal labeling are not reliable against fungal spores. Carpets and porous materials are genuinely hard to decontaminate; restriction to hard-floored areas during active infection is the most practical approach."
+    a: "A 1:10 bleach-to-water solution is the most accessible effective option for hard surfaces. Accelerated hydrogen peroxide products (such as Rescue disinfectant, which specifies kill claims for dermatophytes on the label) also work. Standard household cleaners and most disinfectant sprays without specific antifungal labeling are not reliable against fungal spores. Carpets and porous materials are hard to decontaminate; restriction to hard-floored areas during active infection is the most practical approach."
 ---
 
 Ringworm is one of those diagnoses that makes pet owners relax when they hear the name, because it sounds manageable. Then they learn it's a fungal infection that can live on surfaces in the home for 18 months and spreads readily to humans, and the relief disappears fast.
@@ -43,7 +43,7 @@ The fungus infects the keratin in hair, nails, and the outer layers of skin. It 
 
 What catches people off guard is that an animal can be a carrier without showing any obvious signs. Persians and other longhaired cats are notoriously good at carrying *M. canis* asymptomatically, which is why shelter intake environments often do fungal cultures on every longhaired cat regardless of visible symptoms.
 
-Dogs get ringworm too, but it's genuinely less common. When they do, the presentation is usually similar to cats: patchy hair loss, sometimes with a scaly or crusty border, most often on the face, ears, paws, or along the tail.
+Dogs get ringworm too, but it's less common. When they do, the presentation is usually similar to cats: patchy hair loss, sometimes with a scaly or crusty border, most often on the face, ears, paws, or along the tail.
 
 ## Spotting It: What Ringworm Actually Looks Like (and What It Doesn't)
 
@@ -53,7 +53,7 @@ In cats, the lesions are often irregular rather than perfectly circular. You mig
 
 The most common locations in cats: the face, ears, and dorsal (top) surface of the paws. In dogs, similar distribution, with the muzzle and feet being frequent sites.
 
-What you should not do: assume the circular shape confirms it or rules it out. Ringworm can mimic mange, bacterial folliculitis, allergic skin disease, and even flea bite hypersensitivity. The reverse is also true: some of those conditions look ringworm-like. Diagnosis by appearance alone is unreliable enough that I'd never personally bank on it.
+What you should not do: assume the circular shape confirms it or rules it out. Ringworm can mimic mange, bacterial folliculitis, allergic skin disease, and even flea bite hypersensitivity. The reverse is also true: some of those conditions look ringworm-like. Diagnosis by appearance alone is unreliable enough that it should never be relied on.
 
 **Diagnosis is done by your vet, not by you.** The tools they'll use:
 
@@ -87,9 +87,9 @@ Clipping longhaired cats can help the topical treatments reach the skin more eff
 
 This is where treatment most often fails. You can medicate your cat perfectly and still reinfect them from your couch in week three.
 
-Spores shed in the environment remain infective for a long time, up to 18 months under the right conditions. Vacuum frequently (seal and discard bags immediately after), wash bedding in hot water with a cup of bleach if the fabric can tolerate it, and wipe hard surfaces with a 1:10 dilute bleach solution. HEPA air filtration actually helps since spores are airborne. Foam furniture and carpets are genuinely difficult to fully decontaminate; for severe infections in carpeted homes, some vets recommend restricting the infected animal to hard-floor areas during treatment.
+Spores shed in the environment remain infective for a long time, up to 18 months under the right conditions. Vacuum frequently (seal and discard bags immediately after), wash bedding in hot water with a cup of bleach if the fabric can tolerate it, and wipe hard surfaces with a 1:10 dilute bleach solution. HEPA air filtration actually helps since spores are airborne. Foam furniture and carpets are difficult to fully decontaminate; for severe infections in carpeted homes, some vets recommend restricting the infected animal to hard-floor areas during treatment.
 
-Grooming tools should either be soaked in dilute bleach between uses or discarded. I know that sounds extreme for a $15 brush, but it's cheaper than treating a second round.
+Grooming tools should either be soaked in dilute bleach between uses or discarded. That may sound extreme for a $15 brush, but it's cheaper than treating a second round.
 
 If you have multiple pets, isolating the infected individual matters. Healthy adult cats and dogs with intact immune systems often resist infection, but kittens, elderly animals, and immunocompromised pets are at real risk. Test and culture all animals in the household regardless of symptoms.
 
@@ -129,7 +129,7 @@ When a puppy in a litter tests positive, prophylactic treatment of the entire li
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
 - **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.

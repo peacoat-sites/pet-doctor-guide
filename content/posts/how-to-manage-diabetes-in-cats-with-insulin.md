@@ -29,7 +29,7 @@ lastmod: 2026-07-08
 
    It takes about two weeks to feel comfortable and about two months to feel confident.  
 
-Feline diabetes is one of those diagnoses that sounds catastrophic but, with the right information and a consistent routine, becomes part of your normal life faster than you'd expect. The challenge is that most people get sent home with a vial of insulin, a box of syringes, and a handout that reads like it was written by a committee. So let me actually walk you through this.
+Feline diabetes is one of those diagnoses that sounds catastrophic but, with the right information and a consistent routine, becomes part of your normal life faster than you'd expect. The challenge is that most people get sent home with a vial of insulin, a box of syringes, and a handout that reads like it was written by a committee. The following sections walk through the essentials step by step.
 
 ## What's Actually Happening in Your Cat's Body
 
@@ -62,7 +62,7 @@ For example, if a cat receiving 1 unit of glargine twice daily skips breakfast o
 
 ## Monitoring at Home: The Piece Most People Skip
 
-This is where I'll say something that might surprise you: home glucose monitoring is not optional if you want to actually manage this disease well. It feels overwhelming at first, but the AlphaTrak 3 glucometer (made specifically for cats and dogs, runs about $30 to $40 for the meter and around $35 for strips, as of this year) is what most veterinary professionals recommend. The ear pinna or the callus pad of the paw are the typical blood draw spots for cats.
+Something that might come as a surprise: home glucose monitoring is not optional for anyone who wants to manage this disease well. It feels overwhelming at first, but the AlphaTrak 3 glucometer (made specifically for cats and dogs, runs about $30 to $40 for the meter and around $35 for strips, as of this year) is what most veterinary professionals recommend. The ear pinna or the callus pad of the paw are the typical blood draw spots for cats.
 
 A glucose curve means checking blood sugar every two hours for 12 hours on an injection day. You don't have to do this every week, but doing it monthly or after any dose change tells you how well the insulin is actually working. Your vet will want these numbers.
 
@@ -74,7 +74,7 @@ For example, if an owner using the AlphaTrak 3 at home catches a nadir of 68 mg/
 
 ## Diet, Weight, and the Remission Question
 
-Cats are obligate carnivores. Their metabolism doesn't handle carbohydrates well under normal circumstances, and diabetic cats handle them even worse. High-protein, low-carbohydrate wet food is the current standard recommendation, and I'm not hedging here: dry kibble, even "diabetic" formulas, tends to spike blood glucose more than a good quality canned food. Look for canned foods with less than 10% of calories from carbohydrates. Fancy Feast Classic pates are a common recommendation because they're low-carb, affordable, and most cats will eat them. Friskies pates work similarly. You don't need a prescription food to hit these targets.
+Cats are obligate carnivores. Their metabolism doesn't handle carbohydrates well under normal circumstances, and diabetic cats handle them even worse. High-protein, low-carbohydrate wet food is the current standard recommendation, and there is little room for hedging here: dry kibble, even "diabetic" formulas, tends to spike blood glucose more than a good quality canned food. Look for canned foods with less than 10% of calories from carbohydrates. Fancy Feast Classic pates are a common recommendation because they're low-carb, affordable, and most cats will eat them. Friskies pates work similarly. You don't need a prescription food to hit these targets.
 
 If your cat is overweight, weight loss improves insulin sensitivity and dramatically increases the odds of remission. Slow and steady matters here; crash dieting in cats causes hepatic lipidosis, a dangerous liver condition. Work with your vet on a weight loss timeline.
 
@@ -98,7 +98,7 @@ It doesn't always happen that way. But it happens enough that it's worth doing e
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
 - **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.

@@ -41,7 +41,7 @@ A reactive dog overreacts to stimuli in the environment. Overreact meaning: the 
 
 The triggers vary wildly by dog. Other dogs are the most common. Dogs can be reactive to almost anything: men in hats, bicycles, children, skateboards, black dogs specifically (the color contrast can matter), or unusual sounds like an ice maker. Triggers can be one very specific thing or a whole laundry list.
 
-Here's what reactivity is not, and I want to be clear about this: it's not the same as aggression. Reactive dogs are typically not trying to get to the trigger and bite it. They're trying to increase distance, communicate distress, or discharge a flood of adrenaline. Some reactive dogs, if they actually got loose and reached the other dog, would do nothing. Some would sniff and move on. A genuinely aggressive dog is something different, and if your dog has a bite history, please get a certified veterinary behaviorist or board-certified veterinary behaviorist (DACVB) involved, not just a trainer.
+Here's what reactivity is not, and it is worth being clear about this: it's not the same as aggression. Reactive dogs are typically not trying to get to the trigger and bite it. They're trying to increase distance, communicate distress, or discharge a flood of adrenaline. Some reactive dogs, if they actually got loose and reached the other dog, would do nothing. Some would sniff and move on. An aggressive dog is something different, and if your dog has a bite history, please get a certified veterinary behaviorist or board-certified veterinary behaviorist (DACVB) involved, not just a trainer.
 
 ## The One Concept That Changes Everything: Threshold
 
@@ -69,7 +69,7 @@ The sequence looks like this, in practice:
 4. When the trigger disappears or you move away, the food stops.
 5. Keep sessions short. Five minutes of quality work beats 30 minutes of stress.
 
-What you're looking for over weeks of this: your dog starts to orient toward you when they see the trigger instead of fixating on it. That's the conditioned emotional response shifting. It's genuinely one of the most satisfying things to watch.
+What to look for over weeks of this: the dog starts to orient toward the handler when they see the trigger instead of fixating on it. That's the conditioned emotional response shifting. It's one of the most satisfying things to watch.
 
 The food needs to be high-value enough to compete with the emotional arousal. A common mistake is using the dog's regular training treats; at threshold, you need the good stuff. A [silicone bento-style treat bag](https://www.amazon.com/s?k=silicone+treat+pouch+dog+training&tag=contentportfo-20) loaded before every walk is a useful option. (Disclosure: the site may earn a commission on that link.) Timing matters significantly. The treat needs to come within a second of the dog noticing the trigger, not after you've both had a five-second staring contest with it.
 
@@ -83,7 +83,7 @@ The food needs to be high-value enough to compete with the emotional arousal. A 
 | Generalization | Practicing with different triggers, environments, stress levels | Months 3-6 |
 | Maintenance | Ongoing management; reactivity usually doesn't fully disappear | Ongoing |
 
-These are rough estimates based on documented training outcomes. A dog with mild reactivity toward one trigger who gets daily consistent practice might see real change in six weeks. A dog with multiple triggers, a history of flooding experiences, or a particularly anxious baseline temperament might need six months before you notice meaningful distance reduction. The research genuinely supports that DS/CC works, but it doesn't work on a schedule you can force.
+These are rough estimates based on documented training outcomes. A dog with mild reactivity toward one trigger who gets daily consistent practice might see real change in six weeks. A dog with multiple triggers, a history of flooding experiences, or a particularly anxious baseline temperament might need six months before you notice meaningful distance reduction. The research supports that DS/CC works, but it doesn't work on a schedule you can force.
 
 The following examples illustrate how timelines can vary in practice:
 
@@ -99,9 +99,9 @@ A front-clip harness or head halter gives you management without pain. The Ruffw
 
 High-value treats in a pouch you can access in under two seconds. The speed of treat delivery cannot be overstated. A treat bag that requires you to dig around costs you the timing.
 
-A standard 6-foot leash. That's it. Not a retractable. Retractable leashes and reactive dogs are a genuinely bad combination because the constant tension trains the dog to pull and limits your control during critical moments.
+A standard 6-foot leash. That's it. Not a retractable. Retractable leashes and reactive dogs are a bad combination because the constant tension trains the dog to pull and limits your control during critical moments.
 
-The AAHA hospital accreditation standards include behavioral wellness guidance that recommends against aversive tools (prong collars, e-collars) for fear-based reactivity, and I agree with that recommendation completely. For the average owner managing a reactive dog, prong collars introduce too much risk of worsening the emotional association with the trigger.
+The AAHA hospital accreditation standards include behavioral wellness guidance that recommends against aversive tools (prong collars, e-collars) for fear-based reactivity, and that recommendation is well supported. For the average owner managing a reactive dog, prong collars introduce too much risk of worsening the emotional association with the trigger.
 
 ## When to Get Professional Help
 
@@ -131,7 +131,7 @@ One more thing: board-and-train programs for reactivity deserve skepticism. Reac
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
 - **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.

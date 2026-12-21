@@ -17,7 +17,7 @@ faqs:
  - q: "Is the leptospirosis vaccine safe for small dogs?"
    a: "Modern four-serovar lepto vaccines are considerably safer than older formulations, but small breed dogs under 10 pounds do have a modestly higher reaction risk. Many vets will pre-treat with diphenhydramine and observe the dog for 30-60 minutes post-injection, which significantly reduces the risk of a reaction going unmanaged."
  - q: "How often does my dog need the lepto vaccine?"
-   a: "After the initial two-dose series (given 2-4 weeks apart), annual boosters are required to maintain protection. Unlike some vaccines where duration of immunity extends to three years, leptospirosis protection wanes more quickly, so annual is genuinely necessary here, not just a revenue play."
+   a: "After the initial two-dose series (given 2-4 weeks apart), annual boosters are required to maintain protection. Unlike some vaccines where duration of immunity extends to three years, leptospirosis protection wanes more quickly, so annual is necessary here, not just a revenue play."
  - q: "Can my dog still get leptospirosis even after being vaccinated?"
    a: "Yes, though it's uncommon. No vaccine is 100% effective, and the four serovars covered don't represent every possible strain your dog could encounter. Vaccinated dogs who do contract lepto typically have much milder illness and better outcomes than unvaccinated dogs."
  - q: "My dog is mostly indoors. Does he still need this vaccine?"
@@ -47,7 +47,7 @@ That said, the risk isn't zero. Small breed dogs under 10 pounds, particularly D
 
 The [AAHA canine vaccination guidelines](https://www.aaha.org/) categorize leptospirosis as a "non-core" vaccine, meaning it's recommended based on risk rather than universally. The "non-core" label can mislead owners into assuming their dog doesn't need it, but that classification depends on individual risk factors.
 
-Risk factors that genuinely push a dog into "vaccinate this one" territory:
+Risk factors that push a dog into "vaccinate this one" territory:
 
 - Regular exposure to standing water, streams, lakes, or flooded areas (this includes backyard dogs in flood-prone regions)
 - Any contact with wildlife, even indirect (a yard where raccoons visit counts)
@@ -61,7 +61,7 @@ Here's a worked example that illustrates how fast this goes wrong:
 
 That is not a scare tactic.
 
-Conversely, a small apartment dog in a high-rise who goes outside only on leash to a dry urban sidewalk and never contacts wildlife or standing water is genuinely lower risk. This is one of the few vaccines where individual lifestyle really does drive the calculus. Your vet should be asking about your dog's actual daily life before either strongly recommending or dismissing it.
+Conversely, a small apartment dog in a high-rise who goes outside only on leash to a dry urban sidewalk and never contacts wildlife or standing water is lower risk. This is one of the few vaccines where individual lifestyle really does drive the calculus. Your vet should be asking about your dog's actual daily life before either strongly recommending or dismissing it.
 
 ## What the Vaccine Schedule Actually Looks Like
 
@@ -81,7 +81,7 @@ This part can be frustrating. You've got 15 minutes in the exam room, the vet is
 
 Ask your vet: "Is lepto endemic in our specific area? What four serovars does your current product cover? And given my dog's lifestyle, do you think the benefit outweighs the reaction risk for their size?"
 
-If your vet gives you a blanket "all dogs should get it" or "no dogs really need it," that's worth a gentle pushback, because neither of those is fully accurate. This decision should be individualized. The good news is most vets genuinely want to have this conversation. They don't always have time to initiate it.
+If your vet gives you a blanket "all dogs should get it" or "no dogs really need it," that's worth a gentle pushback, because neither of those is fully accurate. This decision should be individualized. The good news is most vets want to have this conversation. They don't always have time to initiate it.
 
 If your dog has had a prior reaction to a vaccine (any vaccine), definitely disclose that before the lepto shot is given. Pre-treatment and extended observation should be part of the plan.
 
@@ -103,7 +103,7 @@ If your dog has had a prior reaction to a vaccine (any vaccine), definitely disc
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
 - **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.

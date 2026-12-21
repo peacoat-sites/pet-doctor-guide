@@ -22,7 +22,7 @@ faqs:
   - q: "Could my dog's food be causing the scratching?"
     a: "Yes, and this is more common than most owners expect. Food allergies in dogs typically manifest as year-round itching (not seasonal), often centered on the face, ears, and paws. Chicken and beef proteins are the most frequent triggers. Diagnosing it requires an 8-week strict elimination diet using a novel or hydrolyzed protein, not just a 'grain-free' food."
   - q: "How do I know if my dog's scratching needs a vet visit?"
-    a: "Go to the vet if you see: broken or bleeding skin, signs of infection (smell, redness, discharge, thickening), hair loss, ear involvement, any scratching that hasn't improved in 2 weeks, or a dog who seems genuinely distressed. Mild seasonal scratching with no skin changes can often be managed at home initially, but anything beyond that warrants a proper look."
+    a: "Go to the vet if you see: broken or bleeding skin, signs of infection (smell, redness, discharge, thickening), hair loss, ear involvement, any scratching that hasn't improved in 2 weeks, or a dog who seems distressed. Mild seasonal scratching with no skin changes can often be managed at home initially, but anything beyond that warrants a proper look."
   - q: "Is my dog scratching more at night normal?"
     a: "Some increase in nighttime scratching is common, partly because dogs are less distracted and you're more aware of it. But if nighttime scratching is severe enough to wake you both up regularly, that points toward something that's causing significant discomfort, and significant discomfort deserves a workup, not just management."
 ---
@@ -37,7 +37,7 @@ Scratching has a short list of common causes, and each one points to a different
 
 Fleas top the list, not because they're the most interesting culprit but because they're the most common one. One flea bite on an allergic dog can trigger scratching that lasts days after the flea itself is gone. Flea allergy dermatitis (FAD) is exactly as miserable as it sounds, and owners frequently miss it because they can't find a flea on the dog. You won't always. Look for "flea dirt" instead: tiny black specks at the base of the tail that turn reddish-brown when you put them on a damp paper towel. That's digested blood. That's your answer.
 
-Environmental allergies (atopy) are a close second. Pollen, mold, dust mites, grass. Dogs with atopy tend to scratch their paws, face, armpits, and groin, not randomly distributed all over. There's a seasonality to it, at least at first. Atopic dermatitis in dogs appears to be diagnosed more frequently than in past decades. Better diagnostic awareness accounts for some of this increase, but changes in environmental allergen loads likely play a real role as well. The research here is genuinely still developing.
+Environmental allergies (atopy) are a close second. Pollen, mold, dust mites, grass. Dogs with atopy tend to scratch their paws, face, armpits, and groin, not randomly distributed all over. There's a seasonality to it, at least at first. Atopic dermatitis in dogs appears to be diagnosed more frequently than in past decades. Better diagnostic awareness accounts for some of this increase, but changes in environmental allergen loads likely play a real role as well. The research here is still developing.
 
 Food allergies cause chronic, year-round itching with no seasonal pattern. The face, ears, and paws are common hot spots. A common assumption is that a food allergy means the dog ate something new. Not the case. Dogs can develop an allergy to a protein they've eaten for years. Chicken and beef are the most common culprits in dogs, per dermatology literature, not exotic proteins like duck or venison.
 
@@ -66,7 +66,7 @@ If your dog has mild scratching, no broken skin, no infections, no hair loss, an
 Here's what's actually useful over the counter:
 
 - **Cytopoint** requires a vet injection, but **Benadryl (diphenhydramine)** at 1mg/lb every 8-12 hours can take the edge off mild allergy scratching short-term. It's sedating and inconsistently effective, but it's safe and cheap while you figure things out.
-- **Chlorhexidine shampoo** (brands like Douxo S3 PYO, around $20-28 depending on size) is genuinely helpful for mild skin infections and general skin health. Bath every 1-2 weeks. Leave it on for 5-10 minutes, which almost nobody does.
+- **Chlorhexidine shampoo** (brands like Douxo S3 PYO, around $20-28 depending on size) is helpful for mild skin infections and general skin health. Bath every 1-2 weeks. Leave it on for 5-10 minutes, which almost nobody does.
 - **Omega-3 fatty acids** are one of the few supplements with actual evidence behind them for skin and coat quality in dogs. Nordic Naturals Omega-3 Pet softgels or similar fish oil products (affiliate link disclosure: this site may earn a commission) are a reasonable add-on, not a cure. Dose matters: therapeutic doses for skin are higher than the label often suggests, so ask your vet for the right target by weight.
 - Check and update flea prevention. Today's gold standard options are isoxazoline-class oral preventives (Simparica, NexGard, Bravecto). If your dog is on a topical you've used for years without issues, that's probably fine, but if you're seeing signs of fleas, it's worth discussing an upgrade.
 
@@ -113,7 +113,7 @@ These are real-world ranges, not guaranteed costs. Your geography and clinic pri
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
 - **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.

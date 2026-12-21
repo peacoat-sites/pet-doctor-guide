@@ -51,7 +51,7 @@ If you have one of these breeds, ask your vet to check baseline intraocular pres
 
 ## Recognizing the Signs (and the Ones People Miss)
 
-The classic picture is: red eye, squinting (called blepharospasm), tearing, a slightly cloudy or bluish cornea, and an eye that looks a little bigger than normal. In acute glaucoma, pain can be significant. Dogs sometimes rub their face on the floor, become lethargic, or refuse food because the headache is genuinely debilitating.
+The classic picture is: red eye, squinting (called blepharospasm), tearing, a slightly cloudy or bluish cornea, and an eye that looks a little bigger than normal. In acute glaucoma, pain can be significant. Dogs sometimes rub their face on the floor, become lethargic, or refuse food because the headache is debilitating.
 
 But here's the thing. Chronic, slowly progressive glaucoma can look like almost nothing for weeks. Mild haziness. One pupil slightly larger than the other. A subtle reluctance to go into bright light. By the time owners notice the eye looks "weird," the dog may already have lost significant vision.
 
@@ -94,7 +94,7 @@ For dogs on long-term topical medications, refrigerate dorzolamide/timolol combi
 
 Dogs with controlled glaucoma need pressure checks every 4 to 6 weeks, minimum. That's non-negotiable. Pressure can shift without any visible symptoms, and catching a spike at 32 mmHg is a very different situation than catching it at 58.
 
-If you're managing costs, a [pet first aid kit](https://www.amazon.com/s?k=pet+first+aid+kit) with a symptom log and medication tracker is genuinely useful for chronic disease management (disclosure: this site may earn a commission on purchases). Write down every IOP reading at every visit. Trends matter more than single numbers, and you'll be glad you have the data when you're three ophthalmologists and two emergencies in.
+If you're managing costs, a [pet first aid kit](https://www.amazon.com/s?k=pet+first+aid+kit) with a symptom log and medication tracker is useful for chronic disease management (disclosure: this site may earn a commission on purchases). Write down every IOP reading at every visit. Trends matter more than single numbers, and having the data on hand helps when it's three ophthalmologists and two emergencies in.
 
 ## Sources
 
@@ -113,7 +113,7 @@ If you're managing costs, a [pet first aid kit](https://www.amazon.com/s?k=pet+f
 
 ## Recommended Resources
 
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
+> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
 - **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.
