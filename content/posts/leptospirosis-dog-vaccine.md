@@ -2,7 +2,7 @@
 title: "Does Your Dog Need a Leptospirosis Vaccine?"
 date: 2026-06-29T19:17:43.340812+00:00
 draft: false
-description: "The lepto vaccine for dogs is non-core, so it depends on risk. Learn who needs it, the two-dose schedule, and how safe newer vaccines are."
+description: "The lepto vaccine for dogs is non-core, so need depends on risk. Two doses 2-4 weeks apart, then yearly boosters, covering four serovars."
 image: "/img/heroes/7904450.jpg"
 categories: ["Preventive Care"]
 tags: ["vaccinations", "infectious disease"]
@@ -25,7 +25,7 @@ faqs:
    a: "Yes. Leptospirosis is zoonotic, which means infected dogs can shed the bacteria in their urine and expose people in the household. This is particularly concerning if an infected dog is incontinent or if there are immunocompromised people in the home. If your dog is diagnosed with lepto, your vet should walk you through safe handling protocols immediately."
  - q: "What is the lepto vaccine for dogs, and which dogs should get it?"
    a: "The lepto vaccine protects dogs from leptospirosis, a bacterial infection spread through contaminated water, soil, and wildlife urine. AAHA lists it as non-core, meaning it is recommended based on risk. Dogs that swim, hike, hunt, contact wildlife or standing water, or live in endemic areas are strong candidates. The first round is two doses given two to four weeks apart, then annual boosters. Ask your vet how it fits your dog's lifestyle."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-21T16:00:00Z
 ---
 
 Many pet owners assume leptospirosis is rare and exotic, relevant only to those hiking in remote areas. In reality, the disease can strike quickly and cause serious illness.
@@ -33,6 +33,18 @@ Many pet owners assume leptospirosis is rare and exotic, relevant only to those 
 Leptospirosis is a bacterial infection caused by *Leptospira* spirochetes, and it's been quietly spreading across the U.S. for years. Dogs pick it up through contact with contaminated water or soil, often from the urine of infected wildlife like raccoons, deer, rats, or opossums. And what most people don't realize is that this isn't just a rural dog problem anymore. Urban dogs in cities like Chicago, New York, and Houston are getting it. Puddles in the park. Flooded backyards. A sniff in the wrong corner of the dog run.
 
 The disease can cause kidney failure, liver damage, and in severe cases, death. It's also zoonotic, meaning it can infect humans. So when families ask whether the lepto vaccine is "really necessary," that question deserves a serious answer.
+
+## Does a dog need the lepto vaccine?
+
+The lepto vaccine protects dogs against leptospirosis, a bacterial infection spread through contaminated water, soil, and the urine of wildlife. It is a non-core vaccine, so whether a dog needs it depends on lifestyle and local risk rather than a blanket rule.
+
+- **Who should get it:** dogs with regular exposure to standing water, streams, lakes, or flooded areas, dogs with direct or indirect wildlife contact, dogs that swim, hunt, or hike, dogs in endemic areas, and dogs in multi-dog households where one dog goes outdoors.
+- **Who is lower risk:** a small apartment dog that only walks on dry urban sidewalks and never meets wildlife or standing water.
+- **What it covers:** most modern vaccines protect against four serovars (Canicola, Icterohaemorrhagiae, Grippotyphosa, and Pomona). Older two-serovar vaccines cover only the first two.
+- **Schedule:** two doses given 2-4 weeks apart, then an annual booster. A single dose does not give enough protection.
+- **Safety:** newer subunit vaccines such as Nobivac Lepto4 and Vanguard L4 have a much better safety profile than older versions. Small dogs under 10 pounds still have slightly higher reaction rates, so pre-treatment and observation at the clinic may be advised.
+
+The lepto vaccine is often included in combination shots like DA2PP+L4, so check the product name on the vet record to see whether a dog already has it.
 
 ## Why the Lepto Vaccine Gets a Bad Reputation
 

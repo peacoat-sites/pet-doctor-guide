@@ -1,9 +1,9 @@
 ---
 title: "High White Blood Cell Count in Dogs: Causes and What to Do"
 date: 2026-07-14T18:21:25.555231+00:00
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-21T16:00:00Z
 draft: false
-description: "A high white blood cell count in dogs can come from infection, stress, steroids or inflammation. The differential shows the cause and how urgent it is."
+description: "A high white blood cell count in dogs means the immune system is reacting to infection, stress, steroids or inflammation. See what the number and differential show."
 image: "/img/heroes/6235114.jpg"
 categories: ["Symptoms"]
 tags: ["diagnostics", "infectious disease", "dog health"]
@@ -26,11 +26,26 @@ faqs:
     a: "Isolated eosinophilia usually points toward parasites (intestinal worms, heartworm), environmental or food allergies, or certain inflammatory conditions of the skin, lungs, or GI tract. It warrants investigation but is rarely an emergency on its own. Your vet will likely recommend a heartworm test and fecal exam as starting points."
   - q: "What does a high white blood cell count mean in dogs?"
     a: "A high white blood cell count, called leukocytosis, means the total WBC is above the reference range. Common causes include bacterial infection, stress or excitement, steroid use, and non-infectious inflammation. Less often it points to bone marrow disorders or leukemia. The differential, the breakdown by cell type, shows which cause is likely, so a vet needs to interpret it alongside symptoms."
+  - q: "Is a white blood cell count of 18,000 in a dog serious?"
+    a: "Not usually on its own. A count just above the roughly 6,000 to 17,000 normal range is often a stress response or mild inflammation, especially in an otherwise healthy dog. Vets commonly recheck it in about 2 weeks and may run a urinalysis to rule out infection."
 ---
 
 Your dog just had bloodwork done, and somewhere in that printout is a number that's higher than the reference range. The vet mentioned leukocytosis, or maybe they said "elevated white blood cells," and now you're home, staring at that sheet, trying to figure out what it actually means.
 
 That's exactly where most people are when they find this article. The goal here is to offer something more useful than "talk to your vet about it", because that advice is probably already familiar, and what is actually needed right now is context.
+
+## What does a high white blood cell count mean in dogs?
+
+A high white blood cell count (leukocytosis) means the immune system is responding to something, such as infection, inflammation, stress, or steroids. By itself it does not name the cause or say how serious the problem is. The differential, which breaks the total into cell types, is what shows the likely reason.
+
+The normal adult dog range is roughly 6,000 to 17,000 cells per microliter. How to read the number:
+
+- **Slightly above range (for example 18,000 to 18,500):** often a stress or excitement response from adrenaline, or early inflammation that settles on its own. A recheck in about 2 weeks is common.
+- **On steroids:** prednisone and the body's own cortisol can raise counts, and this is often expected.
+- **Well above range with a left shift (immature band neutrophils):** points to serious, active infection and usually needs same-day attention.
+- **Extremely high (50,000 or more) with unusual cells flagged by the lab:** raises concern for bone marrow disorders or leukemia and calls for specialist follow-up.
+
+The number matters less than the context. A high count in an otherwise normal, healthy dog is managed very differently from a high count in a dog that is lethargic, not eating, vomiting, or feverish (over 102.5°F rectally). Those symptoms alongside a high WBC call for a vet visit the same day.
 
 ## What white blood cells do (and why the count matters)
 

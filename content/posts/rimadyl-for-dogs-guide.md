@@ -2,7 +2,7 @@
 title: "Rimadyl for Dogs: Pain Relief and Side Effects Explained"
 date: 2026-07-06T19:12:23.926074+00:00
 draft: false
-description: "Rimadyl is the brand name for carprofen, a prescription NSAID that eases dog pain and inflammation. See what it treats, side effects, and when to call a vet."
+description: "Rimadyl is carprofen, a prescription NSAID for dog pain from arthritis, surgery and injuries. Learn dosing basics, side effects and warning signs."
 image: "/img/heroes/6235650.jpg"
 categories: ["Common Conditions"]
 tags: ["pain relief", "pet medications", "dog health"]
@@ -25,7 +25,9 @@ faqs:
     a: "In theory you're using the same drug, but calling the vet first is the safer move. Dosing, duration, and appropriateness vary by condition. What was prescribed for a 5-day post-op course might not be the right approach for, say, a new injury without an exam to rule out fractures or internal issues."
   - q: "What is Rimadyl for dogs used for?"
     a: "Rimadyl is a brand name for carprofen, a prescription NSAID that reduces pain and inflammation in dogs. It is most often used for osteoarthritis, pain after surgery, acute soft tissue injuries, and dental pain after extractions. It is less effective for neuropathic pain alone. Your vet sets the dose for your dog's weight, so ask them about monitoring and side effects."
-lastmod: 2026-11-16T16:00:00Z
+  - q: "Can Rimadyl be given with prednisone?"
+    a: "No. Combining Rimadyl with corticosteroids like prednisone, or with other NSAIDs including aspirin, dramatically increases the risk of GI ulceration. If a dog is on steroids for any reason, the vet needs to know before carprofen is started."
+lastmod: 2026-12-21T16:00:00Z
 ---
 
 Your dog has been limping for a few days, your vet just prescribed Rimadyl, and now you're sitting at home staring at the bottle trying to figure out exactly what you've agreed to put in your dog's body. That's a completely reasonable place to be, and what follows is an honest rundown of the kind more people would benefit from having before they start.
@@ -33,6 +35,23 @@ Your dog has been limping for a few days, your vet just prescribed Rimadyl, and 
 Rimadyl is one of the most commonly prescribed drugs in small animal practice. It's also one of the most misunderstood.
 
 ---
+
+## What is Rimadyl for dogs?
+
+Rimadyl is the brand name for carprofen, a prescription NSAID that vets use to ease pain and inflammation in dogs. It is most often prescribed for osteoarthritis, post-surgical pain, acute soft tissue injuries, and dental pain after extractions.
+
+**Quick facts**
+
+- **Forms:** 25mg, 75mg, and 100mg beef-flavored chewable caplets, plus regular caplets.
+- **Typical dosing:** 2.2mg/kg twice daily or 4.4mg/kg once daily. The vet sets the exact dose based on the dog's weight.
+- **Access:** prescription only.
+- **How to give it:** with food, since carprofen can be harder on an empty stomach.
+- **Common side effects:** vomiting, dark or tarry stools, decreased appetite, and lethargy.
+- **Less common but serious:** liver problems. Labrador Retrievers appear to be overrepresented in adverse event reports.
+- **Never combine it with:** other NSAIDs, aspirin, or corticosteroids like prednisone.
+- **Never substitute:** ibuprofen or naproxen, which are toxic to dogs even in small doses.
+
+Baseline bloodwork before starting is recommended, with a recheck at 2 weeks for new patients and then every 6 months for dogs on long-term therapy. If any signs of GI upset appear, stop the medication and call the vet the same day.
 
 ## What Rimadyl Actually Is (And What It Isn't)
 

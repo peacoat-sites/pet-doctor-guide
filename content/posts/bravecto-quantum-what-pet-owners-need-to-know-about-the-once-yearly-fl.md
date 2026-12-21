@@ -2,7 +2,7 @@
 title: "Bravecto Quantum: What Pet Owners Need to Know About the Once-Yearly Flea and Tick Shot"
 date: 2026-07-23T18:43:03.767951+00:00
 draft: false
-description: "Bravecto Quantum is a once-yearly flea and tick prevention shot for pets. Learn how it works, benefits, side effects, and if it's right for your dog or cat."
+description: "Bravecto Quantum is a once-yearly flea and tick injection for dogs 6 months and older, given by a vet. See what it covers, who it's for, and cautions."
 image: "/img/heroes/7468978.jpg"
 categories: ["trending"]
 tags: ["parasite prevention", "pet medications", "tick-borne disease"]
@@ -20,6 +20,18 @@ Bravecto Quantum received its initial FDA approval on July 10, 2025, making it t
 The timing of that label expansion matters more than it might seem at first glance. Both the Asian longhorned tick and the Gulf Coast tick have been spreading steadily across the U.S. over the past several years, and a lot of pet owners don't realize their dogs may now be exposed to species that weren't local five years ago. According to Merck Animal Health's March 2026 news release, the expanded label means the injection now addresses five tick species total, and that coverage kicks in from a single vet visit.
 
 <div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Bravecto Quantum is the first FDA-approved single-injection parasiticide offering 12-month flea and tick protection for dogs.</li><li>As of March 18, 2026, the label covers five tick species, including the Asian longhorned tick and Gulf Coast tick.</li><li>It's approved for dogs and puppies 6 months and older; it is NOT approved for cats.</li><li>Dogs with a history of seizures or neurological disorders need a careful vet conversation before this drug is considered.</li><li>Protection against lone star ticks lasts 8 months, not the full 12, so ask your vet if that species is common in your area.</li></ul></div>
+
+## What is Bravecto Quantum?
+
+Bravecto Quantum is a once-yearly flea and tick injection for dogs, given by a veterinarian. It received FDA approval on July 10, 2025, and is the first parasiticide to offer 12 months of protection from a single dose.
+
+- **Active ingredient:** fluralaner, the same drug used in existing Bravecto products. It targets the nervous system of fleas and ticks.
+- **How it's given:** a subcutaneous injection administered by a licensed veterinarian. It cannot be ordered online and given at home.
+- **Who it's for:** dogs and puppies 6 months of age and older. It is not approved for cats.
+- **What it covers:** fleas and five tick species for 12 months, plus lone star ticks for 8 months. A March 18, 2026 label expansion added the Asian longhorned tick and the Gulf Coast tick.
+- **Key caution:** fluralaner should be used with caution in dogs with a history of seizures or neurological disorders, so discuss this with your vet first.
+
+Whether it fits a particular dog depends on health history, local tick species, and cost, so a vet visit is the right place to decide.
 
 ## What Actually Makes This Different From Oral and Topical Options
 

@@ -2,7 +2,7 @@
 title: "Urinalysis Test Results Meaning in Dogs: What They Show"
 date: 2026-05-18T17:03:13.480607+00:00
 draft: false
-description: "Urinalysis results in dogs mean little alone. Vets read appearance, the dipstick, and the sediment exam together, plus how the sample was collected."
+description: "Urinalysis results in dogs are read together: appearance, dipstick, and sediment exam. See what specific gravity, protein, and glucose can mean."
 image: "/img/heroes/5745263.jpg"
 categories: ["Symptoms"]
 tags: ["diagnostics", "kidney disease"]
@@ -21,11 +21,13 @@ faqs:
    a: "A normal urinalysis is reassuring, but it's not a complete picture of kidney function. Early chronic kidney disease can be present before the urinalysis becomes abnormal. SDMA (a blood marker) and creatinine levels together give a fuller picture. If kidney disease runs in your dog's breed, like in Cocker Spaniels or Bull Terriers, ask your vet about a full kidney panel rather than relying on urinalysis alone."
  - q: "What do abnormal urinalysis test results mean in dogs?"
    a: "Urinalysis results are read together, not one at a time. The vet looks at appearance, the dipstick (glucose, protein, blood, ketones, bilirubin, pH), and the sediment exam for cells, casts, bacteria, and crystals. A specific gravity of 1.025 or above generally signals healthy kidney concentrating ability. Dilute urine, protein, or glucose needs context, such as water intake and how the sample was collected. Ask your vet what each finding means and what comes next."
+ - q: "Does dilute urine on a urinalysis always mean kidney disease?"
+   a: "No. A dog who drank a lot of water before the test will have dilute urine for reasons unrelated to disease. Consistently dilute urine is what raises concern for kidney disease, Cushing's disease, or diabetes insipidus, so vets read it in context."
 author: "Pet Doctor Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-14T16:00:00Z
+lastmod: 2026-12-21T16:00:00Z
 ---
 **A dog urinalysis is three checks on one urine sample (physical appearance, a chemical dipstick, and a microscope sediment exam), and what the results mean depends on the whole picture, not any single reading.** A specific gravity of 1.025 or above generally signals healthy kidney concentrating ability, while dilute urine, protein, or glucose needs context, such as how much the dog drank and how the sample was collected. The dipstick alone does not replace the full sediment exam.
 
@@ -76,6 +78,20 @@ If your vet asks you to bring in a sample, here's how to do it properly.
 Specific gravity measures how concentrated the urine is, and it confuses a lot of owners. Dogs should be able to produce fairly concentrated urine (generally 1.025 or above signals healthy kidney concentrating ability). Dilute urine, especially consistently dilute, can signal kidney disease, Cushing's disease, diabetes insipidus, or just a dog who drinks a lot. Context matters: a dog who drank a liter of water before the test will have dilute urine for reasons that have nothing to do with disease.
 
 Protein in urine deserves its own paragraph. A tiny amount can be normal. Persistent, significant protein is not. The urine protein:creatinine (UPC) ratio is the follow-up test that quantifies how much protein is actually leaking through the kidneys. Glomerulonephritis and protein-losing nephropathy are conditions your vet may bring up if this number is elevated.
+
+## What do urinalysis test results mean?
+
+Urinalysis results mean little on their own. Vets read the appearance, the dipstick, and the sediment exam together, then factor in how the sample was collected and what the dog drank beforehand.
+
+| Part of the test | What it shows |
+| --- | --- |
+| Appearance | Pale yellow to amber is normal. Bright orange, red, or murky brown is a red flag. Cloudy urine usually points to white blood cells, bacteria, or crystals. |
+| Specific gravity | 1.025 or above generally signals healthy kidney concentrating ability. Dilute urine can point to kidney disease, Cushing's disease, diabetes insipidus, or simply a dog who drank a lot. |
+| Glucose | Healthy kidneys filter it back into the blood, so glucose in urine can point to diabetes or a kidney threshold problem. |
+| Protein | A tiny amount can be normal. Persistent, significant protein usually leads to a urine protein:creatinine (UPC) ratio. |
+| Sediment exam | Red and white blood cells, bacteria, casts, and crystals. Casts suggest something is happening in the kidneys, not just the bladder. |
+
+A free-catch sample can look like it has bacteria or blood because of contamination, so an unexpected finding may need a repeat or a cystocentesis sample. Ask the vet what each number means and what the next step is if it stays abnormal.
 
 ## When Results Should Make You Act Fast
 
