@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Pet food ingredients guide: Learn what's in your pet's food, how to read labels, and choose nutritious options for your dog or cat's health and wellness."
 image: "/img/heroes/7086030.jpg"
-categories: ["Nutrition"]
+categories: ["Preventive Care"]
 tags: ["pet nutrition", "dog health", "cat health"]
 slug: "pet-food-ingredients-guide"
 affiliate_disclosure: true

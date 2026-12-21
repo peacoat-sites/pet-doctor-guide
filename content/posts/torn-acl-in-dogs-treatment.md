@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Learn about torn ACL in dogs treatment options including surgery and conservative care to help your dog recover and regain mobility."
 image: "/img/heroes/19202649.jpg"
-categories: ["Orthopedic"]
+categories: ["Common Conditions"]
 tags: ["joint problems", "surgery recovery", "dog health"]
 author: "Pet Doctor Guide Editorial Team"
 author_slug: "editorial-team"

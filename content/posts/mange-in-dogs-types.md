@@ -6,7 +6,7 @@ lastmod: 2026-12-14T16:00:00Z
 draft: false
 description: "Dogs get two main types of mange, sarcoptic (contagious) and demodectic (not contagious), and treatment differs for each. See signs and options."
 image: "/img/heroes/37836877.jpg"
-categories: ["Skin Conditions"]
+categories: ["Common Conditions"]
 tags: ["skin problems", "parasite prevention"]
 author: "Pet Doctor Guide Editorial Team"
 author_slug: "editorial-team"

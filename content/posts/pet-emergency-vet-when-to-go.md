@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Know when to rush your pet to an emergency vet. Learn the warning signs of life-threatening conditions in dogs and cats that require immediate veterinary care."
 image: "/img/heroes/7469224.jpg"
-categories: ["Emergency Care"]
+categories: ["Symptoms"]
 tags: ["emergency care", "dog health", "cat health"]
 slug: "pet-emergency-vet-when-to-go"
 affiliate_disclosure: true

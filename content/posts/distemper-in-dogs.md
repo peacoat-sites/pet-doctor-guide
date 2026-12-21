@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Learn the signs, causes, and prevention of distemper in dogs. Discover how this serious viral disease spreads and how to protect your dog with vaccination."
 image: "/img/heroes/7474857.jpg"
-categories: ["Infectious Disease"]
+categories: ["Common Conditions"]
 tags: ["infectious disease", "vaccinations", "dog health"]
 author: "Pet Doctor Guide Editorial Team"
 author_slug: "editorial-team"

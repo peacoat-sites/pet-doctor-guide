@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: false
 description: "Rimadyl is the brand name for carprofen, a prescription NSAID that eases dog pain and inflammation. See what it treats, side effects, and when to call a vet."
 image: "/img/heroes/6235650.jpg"
-categories: ["Medications"]
+categories: ["Common Conditions"]
 tags: ["pain relief", "pet medications", "dog health"]
 author: "Pet Doctor Guide Editorial Team"
 author_slug: "editorial-team"

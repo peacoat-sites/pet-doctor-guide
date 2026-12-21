@@ -6,7 +6,7 @@ lastmod: 2026-12-14T16:00:00Z
 draft: false
 description: "Toxic chocolate doses depend on your dog's weight and the chocolate type. See theobromine levels, worked examples, and what to do if your dog ate chocolate."
 image: "/img/heroes/3993750.jpg"
-categories: ["Behavior"]
+categories: ["Symptoms"]
 tags: ["toxic substances", "dog health"]
 author: "Pet Doctor Guide Editorial Team"
 author_slug: "editorial-team"

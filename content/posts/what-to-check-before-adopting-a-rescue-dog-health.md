@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Before adopting a rescue dog, learn the essential health checks to make, from vet records and vaccinations to behavioural signs and hidden medical conditions."
 image: "/img/heroes/7469217.jpg"
-categories: ["Breed Info"]
+categories: ["Preventive Care"]
 tags: ["vaccinations", "vet visits", "dog health"]
 slug: "what-to-check-before-adopting-a-rescue-dog-health"
 affiliate_disclosure: true

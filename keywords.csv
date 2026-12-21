@@ -3,30 +3,30 @@ is rawhide safe for dogs,Common Conditions,high
 signs of arthritis in dogs,Symptoms,high
 signs of urinary tract infection in dogs,Symptoms,high
 signs of urinary tract infection in cats,Symptoms,high
-can dogs have peanut butter,Nutrition,high
-can cats eat chocolate,Emergency Care,high
-what to do if dog eats chocolate,Emergency Care,high
-what to do if dog eats xylitol,Emergency Care,high
+can dogs have peanut butter,Preventive Care,high
+can cats eat chocolate,Symptoms,high
+what to do if dog eats chocolate,Symptoms,high
+what to do if dog eats xylitol,Symptoms,high
 why does my dog have diarrhea all of a sudden,Symptoms,high
-why does my dog have diarrhea with blood,Emergency Care,high
+why does my dog have diarrhea with blood,Symptoms,high
 why is my dog limping back leg,Symptoms,high
 how to treat ear mites in cats,Common Conditions,high
 how to treat ear mites in dogs,Common Conditions,high
 what causes itchy skin in dogs,Symptoms,high
-is grain free dog food bad,Nutrition,high
-best food for sensitive stomach dogs,Nutrition,high
-best food for sensitive stomach cats,Nutrition,high
-is wet or dry food better for cats,Nutrition,high
-is wet or dry food better for dogs,Nutrition,high
-is fish oil good for cats,Nutrition,high
+is grain free dog food bad,Preventive Care,high
+best food for sensitive stomach dogs,Preventive Care,high
+best food for sensitive stomach cats,Preventive Care,high
+is wet or dry food better for cats,Preventive Care,high
+is wet or dry food better for dogs,Preventive Care,high
+is fish oil good for cats,Preventive Care,high
 why does my cat throw up hairballs,Symptoms,high
-how to treat hot spots on dogs at home,Skin Conditions,high
+how to treat hot spots on dogs at home,Common Conditions,high
 how to treat ear mites in kittens,Common Conditions,high
 is my dog overweight,Common Conditions,high
 overweight dogs health problems,Common Conditions,high
 why is my rabbit not eating,Symptoms,high
 why is my hamster squeaking,Symptoms,high
-can rabbits have carrots,Nutrition,high
+can rabbits have carrots,Preventive Care,high
 what vaccines does my puppy need,Preventive Care,high
 how to prevent dental disease in cats,Dental Health,high
 is my cat overweight,Common Conditions,high
@@ -47,42 +47,42 @@ dog dental health guide,Dental Health,high
 cat dental disease signs,Dental Health,high
 dog heartworm prevention guide,Preventive Care,high
 flea tick prevention dogs,Preventive Care,high
-pet emergency vet when to go,Emergency Care,high
+pet emergency vet when to go,Symptoms,high
 dog ear infection symptoms treatment,Common Conditions,high
 cat urinary tract infection signs,Common Conditions,high
 dog allergies symptoms treatment,Common Conditions,high
-pet food ingredients guide,Nutrition,high
-dog weight management guide,Nutrition,high
-cat obesity health risks,Nutrition,high
+pet food ingredients guide,Preventive Care,high
+dog weight management guide,Preventive Care,high
+cat obesity health risks,Preventive Care,high
 senior dog care guide,Senior Pets,high
 senior cat care changes,Senior Pets,high
 dog arthritis symptoms treatment,Common Conditions,high
 cat kidney disease diet,Common Conditions,high
 dog anxiety treatment options,Behavior,high
 cat stress signs causes,Behavior,high
-dog poison emergency guide,Emergency Care,high
-toxic plants for cats list,Emergency Care,high
-toxic foods for dogs list,Emergency Care,high
-dog bite wound care,Emergency Care,high
-first aid for pets guide,Emergency Care,high
+dog poison emergency guide,Symptoms,high
+toxic plants for cats list,Symptoms,high
+toxic foods for dogs list,Symptoms,high
+dog bite wound care,Symptoms,high
+first aid for pets guide,Symptoms,high
 finding a good veterinarian,Vet Visits,high
 low-cost vet clinics options,Vet Visits,high
 spay neuter benefits dogs cats,Preventive Care,high
 pet microchipping explained,Preventive Care,high
 dog diabetes management,Common Conditions,high
 dog annual physical exam guide,Preventive Care,medium
-blood work for dogs explained,Diagnostics,medium
-senior pet bloodwork panel,Diagnostics,medium
-dog urinalysis explained,Diagnostics,medium
-pet x-ray costs,Diagnostics,medium
-pet ultrasound explained,Diagnostics,medium
+blood work for dogs explained,Symptoms,medium
+senior pet bloodwork panel,Symptoms,medium
+dog urinalysis explained,Symptoms,medium
+pet x-ray costs,Symptoms,medium
+pet ultrasound explained,Symptoms,medium
 dog surgery recovery guide,Surgery,medium
 cat post-surgery care,Surgery,medium
 pet pain management options,Common Conditions,medium
-dog NSAID risks,Medications,medium
-Rimadyl for dogs guide,Medications,medium
-Gabapentin for dogs,Medications,medium
-dog seizure first aid,Emergency Care,medium
+dog NSAID risks,Common Conditions,medium
+Rimadyl for dogs guide,Common Conditions,medium
+Gabapentin for dogs,Common Conditions,medium
+dog seizure first aid,Symptoms,medium
 cat hyperthyroidism treatment,Common Conditions,medium
 dog hypothyroidism guide,Common Conditions,medium
 Cushing disease dogs symptoms,Common Conditions,medium
@@ -93,31 +93,31 @@ dog cancer signs to watch for,Common Conditions,medium
 cat cancer treatment options,Common Conditions,medium
 canine lymphoma explained,Common Conditions,medium
 mast cell tumor dogs,Common Conditions,medium
-dog hip dysplasia treatment,Orthopedic,medium
-luxating patella dogs,Orthopedic,medium
-torn ACL in dogs treatment,Orthopedic,medium
-cataracts in dogs treatment,Eye Health,medium
-glaucoma in dogs,Eye Health,medium
-dog eye infection treatment,Eye Health,medium
-cat conjunctivitis home care,Eye Health,medium
+dog hip dysplasia treatment,Common Conditions,medium
+luxating patella dogs,Common Conditions,medium
+torn ACL in dogs treatment,Common Conditions,medium
+cataracts in dogs treatment,Symptoms,medium
+glaucoma in dogs,Symptoms,medium
+dog eye infection treatment,Symptoms,medium
+cat conjunctivitis home care,Symptoms,medium
 dog ear hematoma treatment,Ear Health,medium
 tick-borne disease dogs guide,Parasites,medium
 Lyme disease dogs symptoms,Parasites,medium
 anaplasmosis dogs treatment,Parasites,medium
-dog kennel cough treatment,Respiratory,medium
-dog pneumonia signs,Respiratory,medium
-feline asthma explained,Respiratory,medium
-cat upper respiratory infection,Respiratory,medium
-parvovirus dogs signs treatment,Infectious Disease,medium
-distemper in dogs,Infectious Disease,medium
+dog kennel cough treatment,Symptoms,medium
+dog pneumonia signs,Symptoms,medium
+feline asthma explained,Symptoms,medium
+cat upper respiratory infection,Symptoms,medium
+parvovirus dogs signs treatment,Common Conditions,medium
+distemper in dogs,Common Conditions,medium
 leptospirosis dog vaccine,Vaccines,medium
-FIV cats explained,Infectious Disease,medium
-FeLV cats prevention,Infectious Disease,medium
-ringworm in cats and dogs,Skin Conditions,medium
-mange in dogs types,Skin Conditions,medium
-sebaceous cyst dog,Skin Conditions,medium
-dog skin cancer signs,Skin Conditions,medium
-dog wart removal options,Skin Conditions,medium
+FIV cats explained,Common Conditions,medium
+FeLV cats prevention,Common Conditions,medium
+ringworm in cats and dogs,Common Conditions,medium
+mange in dogs types,Common Conditions,medium
+sebaceous cyst dog,Common Conditions,medium
+dog skin cancer signs,Common Conditions,medium
+dog wart removal options,Common Conditions,medium
 puppy socialization guide,Behavior,medium
 dog reactivity training guide,Behavior,medium
 separation anxiety dogs treatment,Behavior,medium
@@ -126,33 +126,33 @@ cat enrichment indoor cats,Behavior,medium
 cat scratching furniture solutions,Behavior,medium
 introducing new pet to home,Behavior,medium
 multi-pet household tips,Behavior,medium
-dog breed health issues guide,Breed Info,medium
-brachycephalic dog health problems,Breed Info,medium
-large breed dog joint health,Breed Info,medium
-small breed dental health dogs,Breed Info,medium
-dog grooming health benefits,Grooming,medium
-cat grooming matting prevention,Grooming,medium
-dog nail trimming fear,Grooming,medium
-ear cleaning dogs guide,Grooming,medium
+dog breed health issues guide,Preventive Care,medium
+brachycephalic dog health problems,Preventive Care,medium
+large breed dog joint health,Preventive Care,medium
+small breed dental health dogs,Preventive Care,medium
+dog grooming health benefits,Preventive Care,medium
+cat grooming matting prevention,Preventive Care,medium
+dog nail trimming fear,Preventive Care,medium
+ear cleaning dogs guide,Preventive Care,medium
 pet records keeping guide,Vet Visits,low
 traveling with pets airline rules,Travel,low
 pet passport guide international,Travel,low
 ESA letter process guide,General Info,low
 pet-friendly rental housing tips,General Info,low
-raw diet for dogs explained,Nutrition,low
-grain-free dog food controversy,Nutrition,low
-DCM and grain-free food,Nutrition,low
-dog food ratings guide,Nutrition,low
-cat food wet vs dry comparison,Nutrition,low
-dog supplement guide,Nutrition,low
-fish oil for dogs benefits,Nutrition,low
-probiotics for dogs guide,Nutrition,low
-CBD for dogs safety,Medications,low
-melatonin for dogs dosage,Medications,low
-benadryl for dogs safety,Medications,low
-aspirin for dogs dangers,Medications,low
-coconut oil for dogs uses,Nutrition,low
-essential oils toxic to pets,Emergency Care,low
+raw diet for dogs explained,Preventive Care,low
+grain-free dog food controversy,Preventive Care,low
+DCM and grain-free food,Preventive Care,low
+dog food ratings guide,Preventive Care,low
+cat food wet vs dry comparison,Preventive Care,low
+dog supplement guide,Preventive Care,low
+fish oil for dogs benefits,Preventive Care,low
+probiotics for dogs guide,Preventive Care,low
+CBD for dogs safety,Common Conditions,low
+melatonin for dogs dosage,Common Conditions,low
+benadryl for dogs safety,Common Conditions,low
+aspirin for dogs dangers,Common Conditions,low
+coconut oil for dogs uses,Preventive Care,low
+essential oils toxic to pets,Symptoms,low
 pet cremation options guide,End of Life,low
 pet loss grief resources,End of Life,low
 adopting vs buying pets,Getting a Pet,low
@@ -163,48 +163,48 @@ dog park safety tips,Safety,low
 holiday food dangers pets,Safety,low
 pool safety for dogs,Safety,low
 hot car danger pets,Safety,low
-pet first aid kit contents,Emergency Care,low
-CPR for pets guide,Emergency Care,low
-Heimlich maneuver dogs,Emergency Care,low
-snake bite dog first aid,Emergency Care,low
-bee sting dog reaction,Emergency Care,low
-burned paws treatment dogs,Emergency Care,low
-frostbite dogs cold weather,Emergency Care,low
-heatstroke dogs signs treatment,Emergency Care,low
+pet first aid kit contents,Symptoms,low
+CPR for pets guide,Symptoms,low
+Heimlich maneuver dogs,Symptoms,low
+snake bite dog first aid,Symptoms,low
+bee sting dog reaction,Symptoms,low
+burned paws treatment dogs,Symptoms,low
+frostbite dogs cold weather,Symptoms,low
+heatstroke dogs signs treatment,Symptoms,low
 Addisons disease dogs,Common Conditions,low
 immune-mediated hemolytic anemia dogs,Common Conditions,low
-intervertebral disc disease dogs,Orthopedic,low
-degenerative myelopathy dogs,Orthopedic,low
+intervertebral disc disease dogs,Common Conditions,low
+degenerative myelopathy dogs,Common Conditions,low
 dilated cardiomyopathy dogs,Heart Health,low
 heart murmur dogs explained,Heart Health,low
 congestive heart failure dogs,Heart Health,low
 hyperthyroidism cats treatment,Common Conditions,low
-feline infectious peritonitis FIP,Infectious Disease,low
+feline infectious peritonitis FIP,Common Conditions,low
 how often should i deworm my indoor cat,Preventive Care,high
 why is my dog throwing up white foam and not eating,Symptoms,high
 how to stop a puppy from biting hands and ankles,Behavior,medium
 how to treat a cat urinary tract infection at home,Common Conditions,medium
-best high protein dog food for weight loss,Nutrition,high
+best high protein dog food for weight loss,Preventive Care,high
 best supplements for senior dogs with arthritis,Senior Pets,high
 how much does a routine vet checkup cost for a dog,Vet Visits,high
-what does a high white blood cell count mean in dogs,Diagnostics,medium
+what does a high white blood cell count mean in dogs,Symptoms,medium
 dog acl surgery recovery time and cost,Surgery,high
-can i give my dog benadryl for allergies dosage chart,Medications,high
-signs of hip dysplasia in large breed puppies,Orthopedic,medium
-how to treat cloudy eyes in older dogs,Eye Health,medium
+can i give my dog benadryl for allergies dosage chart,Common Conditions,high
+signs of hip dysplasia in large breed puppies,Common Conditions,medium
+how to treat cloudy eyes in older dogs,Symptoms,medium
 home remedies for dog ear yeast infection,Ear Health,high
-why is my dog coughing and gagging like something is stuck,Respiratory,high
-kennel cough symptoms and how long it lasts in dogs,Infectious Disease,medium
-how to get rid of hot spots on dogs naturally,Skin Conditions,high
-common health problems in french bulldogs,Breed Info,high
-how often should you bathe a dog with sensitive skin,Grooming,medium
+why is my dog coughing and gagging like something is stuck,Symptoms,high
+kennel cough symptoms and how long it lasts in dogs,Common Conditions,medium
+how to get rid of hot spots on dogs naturally,Common Conditions,high
+common health problems in french bulldogs,Preventive Care,high
+how often should you bathe a dog with sensitive skin,Preventive Care,medium
 how to sedate a cat for car travel safely,Travel,medium
 how to know when to euthanize a dog quality of life scale,End of Life,high
 what to check before adopting a rescue dog health,Getting a Pet,medium
 early signs of heart disease in small breed dogs,Heart Health,high
 how to brush a dog's teeth that hates it,Dental Health,medium
 cat not eating for 2 days but acting normal causes,Symptoms,high
-grain free vs grain inclusive dog food which is better,Nutrition,high
+grain free vs grain inclusive dog food which is better,Preventive Care,high
 how to manage diabetes in cats with insulin,Common Conditions,medium
 pet insurance that covers pre existing conditions options,Pet Insurance,medium
 why is my dog throwing up,Symptoms,high

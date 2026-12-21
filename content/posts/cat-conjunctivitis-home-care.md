@@ -6,7 +6,7 @@ lastmod: 2026-11-16T16:00:00Z
 draft: true
 description: "Learn effective home care strategies for cat conjunctivitis. Discover what works, when to seek help, and how to comfort your cat during recovery."
 image: "/img/heroes/89951.jpg"
-categories: ["Eye Health"]
+categories: ["Symptoms"]
 tags: ["eye problems", "cat health"]
 author: "Pet Doctor Guide Editorial Team"
 author_slug: "editorial-team"

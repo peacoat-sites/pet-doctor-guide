@@ -6,7 +6,7 @@ lastmod: 2026-11-16T16:00:00Z
 draft: true
 description: "Learn how to protect your dog from tick-borne diseases. Essential prevention tips, symptoms to watch for, and when to seek veterinary care."
 image: "/img/heroes/4564889.jpg"
-categories: ["Infectious Disease"]
+categories: ["Common Conditions"]
 tags: ["tick-borne disease", "parasite prevention", "dog health"]
 author: "Pet Doctor Guide Editorial Team"
 author_slug: "editorial-team"

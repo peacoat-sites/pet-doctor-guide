@@ -1,0 +1,75 @@
+{
+ "name": "Pet Doctor Guide",
+ "brand": [
+  "Pet Doctor",
+  "Guide"
+ ],
+ "nav": [
+  {
+   "label": "Symptoms",
+   "url": "/categories/symptoms/"
+  },
+  {
+   "label": "Is it an emergency?",
+   "url": "/#vet"
+  },
+  {
+   "label": "Conditions",
+   "url": "/categories/common-conditions/"
+  },
+  {
+   "label": "Prevention",
+   "url": "/categories/preventive-care/"
+  },
+  {
+   "label": "Toxic foods",
+   "url": "/toxic-foods-dogs/"
+  }
+ ],
+ "foot_note": "General educational information, not veterinary advice. If your pet is in distress, call your vet or an emergency clinic. ASPCA Animal Poison Control: 1-888-426-4435 (a fee may apply).",
+ "tool_rules": [
+  {
+   "re": "chocolat|toxic|poison|ate |eat ",
+   "url": "/chocolate-toxicity-calculator-dogs/"
+  },
+  {
+   "re": "medic|drug|side effect|apoquel|nsaid|dose",
+   "url": "/pet-medication-side-effects/"
+  },
+  {
+   "re": "first aid|wound|bleed|bite|injur|emergenc",
+   "url": "/pet-first-aid-kit-checklist/"
+  },
+  {
+   "re": "breed|lifespan",
+   "url": "/dog-breed-lifespan-health/"
+  },
+  {
+   "re": "calorie|weight|food|feed|diet|obes",
+   "url": "/dog-calorie-calculator/"
+  },
+  {
+   "re": "cost|insurance|price|afford",
+   "url": "/cost-of-owning-a-dog-cat/"
+  },
+  {
+   "re": "\\bage|senior|old",
+   "url": "/dog-age-human-years/"
+  }
+ ],
+ "tool_by_category": {},
+ "fonts_href": "https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400..800&family=Fraunces:opsz,wght@9..144,600..800&display=swap",
+ "tokens": {
+  "--dw-paper-2": "#f5f5f0",
+  "--dw-tint": "#f3f1ea",
+  "--dw-ink": "#1c1917",
+  "--dw-red": "#0f766e",
+  "--dw-red-2": "#0b5c55",
+  "--dw-grey": "#57534e",
+  "--dw-faint": "#e7e5e0",
+  "--dw-line": "#d0ccc4",
+  "--dw-sans": "\"Source Sans 3\",system-ui,-apple-system,\"Segoe UI\",sans-serif"
+ },
+ "extra_css": "body{font-size:18px}\n.dw-h1,.h-title,.vb-title,.vc-title,.dw-prose h2,.hub-sec h2,.hub-tool h2,.h-s>h2,.h-finding h2,.vc-tasks strong{font-family:\"Fraunces\",Georgia,serif;font-weight:700;letter-spacing:-.015em}\n/* prototype variants: b = tool-first, c = editorial */\n.vb-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(2rem,5vw,6rem);align-items:center;padding:clamp(2.5rem,6vw,6rem) clamp(1.25rem,3.8vw,6rem);background:var(--dw-ink);color:#fff}\n.vb-title{color:#fff;font-size:clamp(2.3rem,4.6vw,4.6rem);line-height:1.02;letter-spacing:-.025em;margin:0 0 1rem;text-wrap:balance}\n.vb-copy p{font-size:clamp(1.1rem,1.3vw,1.35rem);line-height:1.45;max-width:36ch;margin:0 0 1.6rem;color:#e9eeec}\n.vb-img{display:block;width:100%;max-width:420px;aspect-ratio:3/2;object-fit:cover;border-radius:14px}\n.vb-tool .h-form{background:#fff;color:var(--dw-ink);box-shadow:0 30px 60px -30px #0008}\n.vb-tool .h-form label{color:var(--dw-ink)}\n.vc-hero{position:relative;height:clamp(380px,62vh,640px);overflow:hidden;background:#222}\n.vc-hero img{width:100%;height:100%;object-fit:cover;display:block}\n.vc-over{position:absolute;inset:auto 0 0 0;padding:clamp(1.5rem,4vw,4.5rem) clamp(1.25rem,3.8vw,6rem);background:linear-gradient(transparent,#000000b8);color:#fff}\n.vc-title{color:#fff;font-size:clamp(2.4rem,5.6vw,6rem);line-height:.98;letter-spacing:-.03em;margin:0 0 .6rem;max-width:16ch}\n.vc-over p{font-size:clamp(1.1rem,1.4vw,1.5rem);margin:0;max-width:40ch}\n.vc-tasks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-bottom:1px solid var(--dw-line)}\n.vc-tasks a{display:grid;gap:.4rem;align-content:start;padding:clamp(1.5rem,3vw,2.75rem) clamp(1.25rem,3vw,3rem);text-decoration:none;border-right:1px solid var(--dw-line);background:var(--dw-paper)}\n.vc-tasks a:last-child{border-right:0}\n.vc-tasks a:hover{background:var(--dw-tint)}\n.vc-tasks small{color:var(--dw-red);font-weight:650}\n.vc-tasks strong{font-size:clamp(1.35rem,1.9vw,1.9rem);line-height:1.15}\n.vc-tasks span{color:var(--dw-grey)}\n.tx-out[data-sev=Critical] .o-pay{color:#b42318}\n.tx-out[data-sev=High] .o-pay{color:#b54708}\n.tx-call{margin:0;font-size:.95rem;color:var(--dw-grey)}\n.tx-call a{color:var(--dw-ink);font-weight:700}\n.h-form select{font:inherit;font-size:1.1rem;padding:.6rem .75rem;border:1px solid var(--dw-line);border-radius:6px;background:#fff;color:var(--dw-ink);width:100%}\n.kp-rows{display:grid;gap:.75rem}\n.kp-row{display:grid;grid-template-columns:minmax(0,1fr) 7.5rem;gap:.75rem}\n.kp-form .h-src{margin:0;font-size:.85rem;color:var(--dw-grey)}\n@media (max-width:860px){.vb-hero{grid-template-columns:1fr}.vb-img{display:none}.vc-tasks{grid-template-columns:1fr}.vc-tasks a{border-right:0;border-top:1px solid var(--dw-line)}}\n.tx-out .o-pay{font-size:clamp(1.5rem,2.2vw,2.1rem);line-height:1.15}\n.vc-hero img{object-position:50% 30%}\n#rl-card .big dd:first-of-type{font-size:clamp(2rem,3.4vw,3.2rem);line-height:1.05}#rl-card div:not(.big) dd{font-size:1.3rem;line-height:1.3}\n.vt-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1.25rem,2.5vw,2.5rem);margin-top:1.5rem}\n.vt-col{border-top:4px solid var(--dw-line);padding-top:1rem}\n.vt-now{border-top-color:#b42318}.vt-today{border-top-color:#b54708}.vt-watch{border-top-color:var(--dw-red)}\n.vt-col h3{font-size:1.25rem;margin:0 0 .8rem}\n.vt-col ul{list-style:none;padding:0;margin:0;display:grid;gap:.9rem}\n.vt-col li{display:grid;gap:.2rem}\n.vt-col li a,.vt-col li strong{font-weight:700;color:var(--dw-ink)}\n.vt-col li span{color:var(--dw-grey);font-size:.95rem;line-height:1.45}\n.vt-find{margin-top:2.25rem;background:var(--dw-paper-2);border-radius:12px;padding:clamp(1.1rem,2.5vw,2rem)}\n.vt-find h3{margin:0 0 .5rem;font-size:1.2rem}\n.vt-find p{margin:0;max-width:75ch}\n@media (max-width:860px){.vt-cols{grid-template-columns:1fr}}\n",
+ "variant": "c"
+}

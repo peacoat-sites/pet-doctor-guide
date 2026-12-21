@@ -1,0 +1,19 @@
+{
+ "hero_a": "/img/heroes/6235013.jpg",
+ "hero_a_alt": "A vet examining a small dog while its owner watches",
+ "hero_b": "/img/heroes/33370635.jpg",
+ "hero_b_alt": "A corgi resting on a step",
+ "hero_c": "/img/heroes/33710354.jpg",
+ "hero_c_alt": "A long-haired dog lying in the grass on a sunny day",
+ "topics": [
+  "Symptoms",
+  "Common Conditions",
+  "Preventive Care"
+ ],
+ "featured": [
+  "/posts/dog-vaccination-schedule-by-breed-2026",
+  "/posts/signs-of-urinary-tract-infection-in-dogs",
+  "/posts/why-does-my-dog-have-diarrhea-with-blood",
+  "/vaccination-schedule"
+ ]
+}

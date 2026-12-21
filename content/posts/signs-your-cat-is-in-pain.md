@@ -6,7 +6,7 @@ lastmod: 2026-11-16T16:00:00Z
 draft: true
 description: "Learn to recognize when your cat is hurting. Discover behavioral and physical signs that indicate pain and when to call your vet."
 image: "/img/heroes/6853523.jpg"
-categories: ["Emergency Care"]
+categories: ["Symptoms"]
 tags: ["pain relief", "cat health"]
 author: "Pet Doctor Guide Editorial Team"
 author_slug: "editorial-team"

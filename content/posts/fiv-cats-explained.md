@@ -6,7 +6,7 @@ lastmod: 2026-11-16T16:00:00Z
 draft: true
 description: "Learn about feline immunodeficiency virus in cats, how it spreads, treatment options, and how to help infected cats live longer, healthier lives."
 image: "/img/heroes/39626.jpg"
-categories: ["Infectious Disease"]
+categories: ["Common Conditions"]
 tags: ["infectious disease", "cat health"]
 author: "Pet Doctor Guide Editorial Team"
 author_slug: "editorial-team"

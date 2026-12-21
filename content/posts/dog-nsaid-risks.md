@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Learn the serious risks of NSAIDs in dogs, including kidney damage, GI bleeding, and toxicity signs every pet owner should recognize before medicating."
 image: "/img/heroes/35342695.jpg"
-categories: ["Medications"]
+categories: ["Common Conditions"]
 tags: ["pain relief", "pet medications"]
 author: "Pet Doctor Guide Editorial Team"
 author_slug: "editorial-team"

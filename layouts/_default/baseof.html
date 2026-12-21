@@ -14,23 +14,11 @@
   <link rel="sitemap" type="application/xml" href="/sitemap.xml">
   <link rel="alternate" type="application/rss+xml" href="/index.xml">
 
-  <!-- Fonts: Authority theme – Playfair + Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-  <!-- Per-site hero gradient colors (set in config.toml [params]) -->
-  <style>
-    :root {
-      --hero-c1: {{ .Site.Params.hero_color_1 | default "#0f172a" }};
-      --hero-c2: {{ .Site.Params.hero_color_2 | default "#1e3a8a" }};
-      --hero-c3: {{ .Site.Params.hero_color_3 | default "#c9a84c" }};
-      --hero-c4: {{ .Site.Params.hero_color_4 | default "#1a2744" }};
-      --site-accent: {{ .Site.Params.primary_color | default "#c9a84c" }};
-    }
-  </style>
-  <style>@media not (prefers-color-scheme: dark) { :root:root { --accent: #86691b; } }</style>
-
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400..800&family=Fraunces:opsz,wght@9..144,600..800&display=swap" rel="stylesheet">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f3f1ea">
 
   <!-- Cloudflare Analytics -->
   {{ if .Site.Params.cloudflare_analytics }}
@@ -42,20 +30,20 @@
   <meta name="impact-site-verification" content="{{ .Site.Params.impact_verification }}">
   {{ end }}
 
-  <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="/css/site.css?v={{ now.Unix }}">
   {{ partial "extend_head.html" . }}
 </head>
 <body>
 
   {{ partial "header.html" . }}
 
-  <main>
+  <main id="main">
     {{ block "main" . }}{{ end }}
   </main>
 
   {{ partial "footer.html" . }}
 
-  <script src="/js/main.js"></script>
+  <script src="/js/site.js?v={{ now.Unix }}" defer></script>
 
   <!-- Impact affiliate tracker (site-specific) -->
   {{ if .Site.Params.impact_tracking_id }}

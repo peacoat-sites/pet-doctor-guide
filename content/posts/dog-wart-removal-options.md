@@ -4,7 +4,7 @@ date: 2026-11-22T22:30:37.672126+00:00
 draft: false
 description: "Explore safe and effective dog wart removal options, from topical treatments to veterinary procedures. Learn what works best for your dog."
 image: "/img/heroes/20241838.jpg"
-categories: ["Skin Conditions"]
+categories: ["Common Conditions"]
 tags: ["skin problems", "infectious disease"]
 author: "Pet Doctor Guide Editorial Team"
 author_slug: "editorial-team"

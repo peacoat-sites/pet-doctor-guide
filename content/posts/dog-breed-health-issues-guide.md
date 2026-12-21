@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover common health issues by dog breed, from hip dysplasia in large breeds to breathing problems in flat-faced dogs. Keep your pet healthy and happy."
 image: "/img/heroes/6235020.jpg"
-categories: ["Breed Info"]
+categories: ["Preventive Care"]
 tags: ["breed health", "dog health"]
 author: "Pet Doctor Guide Editorial Team"
 author_slug: "editorial-team"

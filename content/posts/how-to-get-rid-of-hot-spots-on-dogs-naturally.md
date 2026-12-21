@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Help your dog find relief with natural hot spot remedies. Learn gentle, effective treatments using ingredients from home to soothe irritated skin and promote he"
 image: "/img/heroes/30160750.jpg"
-categories: ["Skin Conditions"]
+categories: ["Common Conditions"]
 tags: ["skin problems", "dog health"]
 slug: "how-to-get-rid-of-hot-spots-on-dogs-naturally"
 affiliate_disclosure: true

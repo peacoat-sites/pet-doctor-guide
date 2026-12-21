@@ -1,5 +1,5 @@
 {
-  "title": "Foods Toxic to Dogs \u2014 Safety Reference",
+  "title": "Foods Toxic to Dogs, Safety Reference",
   "note": "This reference is not exhaustive. When in doubt, consult your veterinarian. In an emergency, call the ASPCA Animal Poison Control Center at 1-888-426-4435.",
   "search": true,
   "search_placeholder": "Search foods...",
@@ -65,7 +65,7 @@
       "category": "Fruits",
       "toxic_compound": "Unknown (tartaric acid suspected)",
       "symptoms": "Vomiting, lethargy, acute kidney failure",
-      "action": "Emergency vet immediately \u2014 even one grape can be fatal"
+      "action": "Emergency vet immediately, even one grape can be fatal"
     },
     {
       "food": "Raisins",
@@ -81,7 +81,7 @@
       "category": "Sweeteners",
       "toxic_compound": "Xylitol",
       "symptoms": "Rapid insulin release, low blood sugar, seizures, liver failure",
-      "action": "Emergency vet immediately \u2014 acts within 30 minutes"
+      "action": "Emergency vet immediately, acts within 30 minutes"
     },
     {
       "food": "Onions",
@@ -89,7 +89,7 @@
       "category": "Vegetables",
       "toxic_compound": "N-propyl disulfide, thiosulfate",
       "symptoms": "Hemolytic anemia, weakness, pale gums, collapse",
-      "action": "Contact vet \u2014 toxic cooked or raw, all forms"
+      "action": "Contact vet, toxic cooked or raw, all forms"
     },
     {
       "food": "Garlic",
@@ -97,7 +97,7 @@
       "category": "Vegetables",
       "toxic_compound": "Thiosulfate",
       "symptoms": "Hemolytic anemia, GI upset, weakness, pale gums",
-      "action": "Contact vet \u2014 5\u00d7 more toxic than onions per weight"
+      "action": "Contact vet, 5× more toxic than onions per weight"
     },
     {
       "food": "Chives",
@@ -113,7 +113,7 @@
       "category": "Nuts",
       "toxic_compound": "Unknown",
       "symptoms": "Weakness, hyperthermia, vomiting, tremors, inability to walk",
-      "action": "Contact vet \u2014 symptoms within 12 hours"
+      "action": "Contact vet, symptoms within 12 hours"
     },
     {
       "food": "Avocado",
@@ -145,7 +145,7 @@
       "category": "Baked Goods",
       "toxic_compound": "Ethanol (fermentation), CO2 expansion",
       "symptoms": "Bloat, GI rupture risk, alcohol toxicity",
-      "action": "Emergency vet \u2014 dough continues rising in stomach"
+      "action": "Emergency vet, dough continues rising in stomach"
     },
     {
       "food": "Cooked bones",
@@ -153,14 +153,14 @@
       "category": "Meat/Bones",
       "toxic_compound": "Bone splinters",
       "symptoms": "GI perforation, choking, internal injury",
-      "action": "Monitor closely; vet if any distress \u2014 never give cooked bones"
+      "action": "Monitor closely; vet if any distress, never give cooked bones"
     },
     {
       "food": "Apple seeds / core",
       "severity": "Moderate",
       "category": "Fruits",
       "toxic_compound": "Amygdalin (cyanide)",
-      "symptoms": "Cyanide poisoning \u2014 dilated pupils, panting, shock",
+      "symptoms": "Cyanide poisoning, dilated pupils, panting, shock",
       "action": "Remove seeds; contact vet if seeds were consumed"
     },
     {
@@ -209,7 +209,7 @@
       "category": "Fungi",
       "toxic_compound": "Amatoxins, phallotoxins (species-dependent)",
       "symptoms": "Liver failure, kidney failure, death",
-      "action": "Emergency vet immediately \u2014 collect mushroom sample for ID"
+      "action": "Emergency vet immediately, collect mushroom sample for ID"
     },
     {
       "food": "Raw salmon / trout",
@@ -217,7 +217,7 @@
       "category": "Fish",
       "toxic_compound": "Neorickettsia helminthoeca (salmon poisoning disease)",
       "symptoms": "Fever, vomiting, diarrhea, swollen lymph nodes, death if untreated",
-      "action": "Emergency vet \u2014 only in Pacific Northwest USA"
+      "action": "Emergency vet, only in Pacific Northwest USA"
     },
     {
       "food": "Blue cheese (Roquefort, Stilton)",
@@ -225,7 +225,7 @@
       "category": "Dairy",
       "toxic_compound": "Roquefortine C (mold toxin)",
       "symptoms": "Tremors, seizures, vomiting, high temperature",
-      "action": "Contact vet \u2014 other cheeses lower risk"
+      "action": "Contact vet, other cheeses lower risk"
     },
     {
       "food": "Citrus oils / citrus extracts",
@@ -249,7 +249,7 @@
       "category": "Vegetables",
       "toxic_compound": "Solanine, tomatine",
       "symptoms": "GI upset, drooling, weakness, slow heart rate",
-      "action": "Contact vet \u2014 ripe tomato fruit is low risk"
+      "action": "Contact vet, ripe tomato fruit is low risk"
     },
     {
       "food": "Potato leaves, stems, green skin",
@@ -257,7 +257,7 @@
       "category": "Vegetables",
       "toxic_compound": "Solanine",
       "symptoms": "Vomiting, diarrhea, weakness, confusion",
-      "action": "Contact vet \u2014 cooked plain potato is generally safe"
+      "action": "Contact vet, cooked plain potato is generally safe"
     },
     {
       "food": "Rhubarb leaves",
@@ -281,7 +281,7 @@
       "category": "Medications",
       "toxic_compound": "Iron, other vitamins in toxic doses",
       "symptoms": "Vomiting blood, diarrhea, organ damage",
-      "action": "Emergency vet \u2014 never give human vitamins to dogs"
+      "action": "Emergency vet, never give human vitamins to dogs"
     },
     {
       "food": "Nicotine (cigarettes, patches, e-cig liquid)",
@@ -289,7 +289,7 @@
       "category": "Tobacco",
       "toxic_compound": "Nicotine",
       "symptoms": "Vomiting, tremors, seizures, respiratory failure, death",
-      "action": "Emergency vet immediately \u2014 e-cig liquids especially concentrated"
+      "action": "Emergency vet immediately, e-cig liquids especially concentrated"
     },
     {
       "food": "Marijuana / cannabis",
@@ -297,7 +297,7 @@
       "category": "Drugs",
       "toxic_compound": "THC",
       "symptoms": "Disorientation, dilated pupils, urine dribbling, vomiting, coma",
-      "action": "Contact vet \u2014 rarely fatal but distressing; edibles more dangerous"
+      "action": "Contact vet, rarely fatal but distressing; edibles more dangerous"
     },
     {
       "food": "Chewing gum (xylitol-containing)",
@@ -305,22 +305,22 @@
       "category": "Sweeteners",
       "toxic_compound": "Xylitol",
       "symptoms": "Rapid hypoglycemia, seizures, liver failure",
-      "action": "Emergency vet immediately \u2014 check ingredient list"
+      "action": "Emergency vet immediately, check ingredient list"
     },
     {
       "food": "Corn on the cob",
       "severity": "Moderate",
       "category": "Vegetables",
       "toxic_compound": "Physical obstruction",
-      "symptoms": "GI blockage \u2014 vomiting, straining, abdominal pain",
-      "action": "Emergency vet if large piece swallowed \u2014 corn kernels are safe"
+      "symptoms": "GI blockage, vomiting, straining, abdominal pain",
+      "action": "Emergency vet if large piece swallowed, corn kernels are safe"
     },
     {
       "food": "Ice cream (dairy)",
       "severity": "Low",
       "category": "Dairy",
       "toxic_compound": "Lactose, sugar, xylitol (check label)",
-      "symptoms": "GI upset, diarrhea \u2014 sugar-free versions may contain xylitol (Critical)",
+      "symptoms": "GI upset, diarrhea, sugar-free versions may contain xylitol (Critical)",
       "action": "Small amounts low risk; always check for xylitol in sugar-free"
     },
     {
@@ -329,7 +329,7 @@
       "category": "Spoiled Food",
       "toxic_compound": "Mycotoxins, tremorgenic toxins",
       "symptoms": "Tremors, seizures, vomiting, hyperthermia",
-      "action": "Contact vet \u2014 the 'garbage toxicosis' \u2014 secure trash cans"
+      "action": "Contact vet, the 'garbage toxicosis', secure trash cans"
     }
   ]
 }

@@ -1,0 +1,98 @@
+{
+ "go_now": [
+  {
+   "sign": "Working hard to breathe",
+   "detail": "Belly heaving, neck stretched out or elbows held wide means the body is short of oxygen.",
+   "url": "/dog-pneumonia-signs/"
+  },
+  {
+   "sign": "Straining to pee with nothing coming out",
+   "detail": "A blocked bladder lets waste and potassium build up in the blood, and a pet can get worse fast.",
+   "url": "/signs-of-urinary-tract-infection-in-dogs/"
+  },
+  {
+   "sign": "Cat retching again and again, nothing comes up",
+   "detail": "Repeated retching with no hairball can mean a blockage or an airway problem.",
+   "url": "/why-does-my-cat-throw-up-hairballs/"
+  },
+  {
+   "sign": "One eye looks bigger than the other",
+   "detail": "This can be glaucoma, and vision can be lost within hours.",
+   "url": "/glaucoma-in-dogs/"
+  },
+  {
+   "sign": "Diabetic cat that is wobbly, glassy-eyed or having a seizure",
+   "detail": "These are signs of dangerously low blood sugar.",
+   "url": "/how-to-manage-diabetes-in-cats-with-insulin/"
+  },
+  {
+   "sign": "Black, tarry stool or vomit that looks like coffee grounds",
+   "detail": "This can mean bleeding higher in the gut. Go to an emergency clinic rather than waiting for morning.",
+   "url": "/why-does-my-dog-have-diarrhea-with-blood/"
+  }
+ ],
+ "call_today": [
+  {
+   "sign": "Cough with a fever over 104°F",
+   "detail": "A high fever with a cough can point to a serious infection that needs to be seen within hours.",
+   "url": "/dog-pneumonia-signs/"
+  },
+  {
+   "sign": "Cat sneezing and breathing through the mouth or not eating",
+   "detail": "Breathing trouble in cats can get worse quickly.",
+   "url": "/why-is-my-cat-sneezing/"
+  },
+  {
+   "sign": "Vomiting repeatedly, seems painful, or can't keep water down",
+   "detail": "Severe pancreatitis is one cause and can be life-threatening.",
+   "url": "/pancreatitis-dogs-diet/"
+  },
+  {
+   "sign": "Urinary signs with fever, low energy or back pain",
+   "detail": "Together these can mean a kidney infection.",
+   "url": "/signs-of-urinary-tract-infection-in-dogs/"
+  },
+  {
+   "sign": "Cat vomiting several times a day",
+   "detail": "That is not a hairball problem and needs a call the same day.",
+   "url": "/why-does-my-cat-throw-up-hairballs/"
+  },
+  {
+   "sign": "Vomiting or dark stools on a pain medicine like Rimadyl",
+   "detail": "Stop giving it and call your vet the same day.",
+   "url": "/rimadyl-for-dogs-guide/"
+  }
+ ],
+ "watch": [
+  {
+   "sign": "Occasional sneezing in a cat that is eating normally",
+   "detail": "Watch for 5 to 7 days. Yellow or green discharge means a vet visit within 24 to 48 hours.",
+   "url": "/why-is-my-cat-sneezing/"
+  },
+  {
+   "sign": "Mild cough in a dog that is eating and has no fever",
+   "detail": "Watch for 24 hours and call if it isn't improving. Any effort to breathe makes it an emergency.",
+   "url": "/dog-pneumonia-signs/"
+  },
+  {
+   "sign": "A little bright red blood on one or two loose stools",
+   "detail": "In a vaccinated adult dog that is acting normally, it can be watched for up to 24 hours.",
+   "url": "/why-does-my-dog-have-diarrhea-with-blood/"
+  },
+  {
+   "sign": "Soft, squishy swelling on a dog's ear flap",
+   "detail": "It can usually wait for your regular vet. Fever, a hard ear or bleeding means an emergency clinic tonight.",
+   "url": "/dog-ear-hematoma-treatment/"
+  },
+  {
+   "sign": "One hairball, then the cat acts normal",
+   "detail": "Brush more often. Hairballs every 1 to 2 weeks are worth a routine visit.",
+   "url": "/why-does-my-cat-throw-up-hairballs/"
+  },
+  {
+   "sign": "Strong-smelling urine and nothing else",
+   "detail": "Mention it at the next visit. Straining, blood or low energy raises the urgency.",
+   "url": "/signs-of-urinary-tract-infection-in-dogs/"
+  }
+ ]
+}

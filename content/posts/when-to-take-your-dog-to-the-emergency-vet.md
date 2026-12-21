@@ -6,7 +6,7 @@ lastmod: 2026-11-16T16:00:00Z
 draft: true
 description: "Learn which symptoms require an immediate vet visit and which can wait. Knowing the difference could save your dog's life."
 image: "/img/heroes/6235020.jpg"
-categories: ["Emergency Care"]
+categories: ["Symptoms"]
 tags: ["emergency care", "dog health"]
 author: "Pet Doctor Guide Editorial Team"
 author_slug: "editorial-team"

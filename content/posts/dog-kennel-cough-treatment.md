@@ -6,7 +6,7 @@ lastmod: 2026-11-16T16:00:00Z
 draft: true
 description: "Learn effective kennel cough treatments for dogs, including veterinary care options and home remedies to help your dog recover faster."
 image: "/img/heroes/6235013.jpg"
-categories: ["Respiratory"]
+categories: ["Symptoms"]
 tags: ["respiratory problems", "infectious disease"]
 author: "Pet Doctor Guide Editorial Team"
 author_slug: "editorial-team"

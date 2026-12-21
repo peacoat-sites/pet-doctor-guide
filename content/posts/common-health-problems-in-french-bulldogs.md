@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Discover the most common health problems in French Bulldogs, from breathing issues to skin conditions, and learn how to keep your Frenchie happy and healthy."
 image: "/img/heroes/36831228.jpg"
-categories: ["Breed Info"]
+categories: ["Preventive Care"]
 tags: ["breed health", "respiratory problems", "skin problems"]
 slug: "common-health-problems-in-french-bulldogs"
 affiliate_disclosure: true

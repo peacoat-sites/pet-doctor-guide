@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Keep your cat safe with our complete toxic plants for cats list. Learn which common household and garden plants to avoid and protect your feline friend today."
 image: "/img/heroes/33024522.jpg"
-categories: ["Emergency Care"]
+categories: ["Symptoms"]
 tags: ["toxic substances", "cat health"]
 slug: "toxic-plants-for-cats-list"
 affiliate_disclosure: true

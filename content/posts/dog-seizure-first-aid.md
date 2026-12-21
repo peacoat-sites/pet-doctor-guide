@@ -6,7 +6,7 @@ lastmod: 2026-11-16T16:00:00Z
 draft: true
 description: "Learn what to do if your dog has a seizure, including step-by-step first aid, when to call the vet, and how to prevent injury during an episode."
 image: "/img/heroes/6517563.jpg"
-categories: ["Emergency Care"]
+categories: ["Symptoms"]
 tags: ["emergency care", "dog health"]
 author: "Pet Doctor Guide Editorial Team"
 author_slug: "editorial-team"

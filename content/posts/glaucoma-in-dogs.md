@@ -6,7 +6,7 @@ lastmod: 2026-12-14T16:00:00Z
 draft: false
 description: "Glaucoma in dogs is treated by lowering eye pressure with drops, oral medication or surgery, depending on remaining vision. See signs, costs and urgency."
 image: "/img/heroes/24595746.jpg"
-categories: ["Eye Health"]
+categories: ["Symptoms"]
 tags: ["eye problems", "dog health"]
 author: "Pet Doctor Guide Editorial Team"
 author_slug: "editorial-team"

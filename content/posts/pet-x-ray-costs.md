@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Find out how much pet X-rays cost, what factors affect the price, and how to save money on your furry friend's diagnostic imaging needs."
 image: "/img/heroes/10972100.jpg"
-categories: ["Diagnostics"]
+categories: ["Symptoms"]
 tags: ["diagnostics", "pet costs"]
 slug: "pet-x-ray-costs"
 affiliate_disclosure: true

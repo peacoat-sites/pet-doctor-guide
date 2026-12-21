@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Learn how to safely clean your dog's ears at home. Discover the best techniques, tools, and frequency to prevent infections and keep your pet comfortable."
 image: "/img/heroes/9635029.jpg"
-categories: ["Grooming"]
+categories: ["Preventive Care"]
 tags: ["ear problems", "grooming"]
 author: "Pet Doctor Guide Editorial Team"
 author_slug: "editorial-team"

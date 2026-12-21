@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Learn what blood work for dogs reveals about their health, why vets recommend it, and how to understand your dog's test results with confidence."
 image: "/img/heroes/4040561.jpg"
-categories: ["Diagnostics"]
+categories: ["Symptoms"]
 tags: ["diagnostics", "dog health", "vet visits"]
 slug: "blood-work-for-dogs-explained"
 affiliate_disclosure: true

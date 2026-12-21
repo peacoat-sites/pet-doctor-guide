@@ -6,7 +6,7 @@ lastmod: 2026-11-16T16:00:00Z
 draft: true
 description: "Learn about effective dog hip dysplasia treatments, success rates, and recovery options to help your pet stay active and pain-free."
 image: "/img/heroes/6235124.jpg"
-categories: ["Orthopedic"]
+categories: ["Common Conditions"]
 tags: ["joint problems", "pain relief"]
 author: "Pet Doctor Guide Editorial Team"
 author_slug: "editorial-team"

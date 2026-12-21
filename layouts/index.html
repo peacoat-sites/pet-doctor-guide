@@ -1,281 +1,140 @@
 {{ define "main" }}
+{{- $ui := site.Data.site_ui -}}
+{{- $h := site.Data.home -}}
+{{- $tx := site.Data.toxic_foods -}}
+{{- $rl := site.Data.rabies_laws -}}
+{{- $ranked := partialCached "popular-posts.html" site "all" -}}
 
-{{ $pop := partialCached "pop-scores.html" site "pop" }}
-{{ $ranked := partialCached "popular-posts.html" site "all" }}
-{{ $carousel := slice }}
-{{ range where $ranked "Params.featured_depth" true }}{{ $carousel = $carousel | append . }}{{ end }}
-{{ range where $ranked "Params.featured_depth" "!=" true }}{{ $carousel = $carousel | append . }}{{ end }}
 
-<!-- ── ANIMATED GRADIENT HERO ───────────────────────────────────────────── -->
-<section class="hero hero-authority hero-v4">
-  <div class="hero-authority-inner">
 
-    <div class="hero-auth-text">
-      {{ $np := len (where site.RegularPages "Section" "posts") }}<div class="hero-pill"><span class="hero-pill-dot" aria-hidden="true"></span>{{ if ge $np 20 }}{{ mul (div $np 10) 10 }}+ free guides{{ else }}Free guides{{ end }} &middot; Updated {{ site.Lastmod.Format "January 2006" }}</div>
-      {{ $tag := .Site.Params.tagline | default .Site.Title }}<h1 class="hero-auth-title{{ if gt (len $tag) 42 }} hero-auth-title-long{{ end }}">{{ $tag }}</h1>
-      <p class="hero-auth-sub">{{ .Site.Params.description }}</p>
-      <div class="hero-auth-actions"><a href="/posts/" class="hero-browse-btn">Browse all guides</a></div>
-      {{ with site.Data.tools }}{{ with where . "spotlight" true }}{{ with index . 0 }}
-      <a href="{{ .url }}" class="hero-data"><span class="hero-data-ic" aria-hidden="true">{{ .icon }}</span><span class="hero-data-body"><span class="hero-data-kicker">Updated data</span><span class="hero-data-title">{{ .label }}</span><span class="hero-data-desc">{{ .desc }}</span></span><span class="hero-data-go" aria-hidden="true">&rarr;</span></a>
-      {{ end }}{{ end }}{{ end }}
-      {{ with .Site.Data.tools }}{{ if . }}
-      <div class="hero-tools">
-        <span class="hero-tools-label">Free Tools &amp; Calculators</span>
-        <div class="hero-tools-chips">
-          {{ range where . "spotlight" "!=" true }}<a href="{{ .url }}" class="hero-tool-chip"><span class="htc-ic" aria-hidden="true">{{ .icon }}</span>{{ .label }}</a>{{ end }}
-        </div>
-      </div>
-      <style>
-      .hero-tools{margin-top:22px}
-      .hero-tools-label{display:block;font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.72);margin-bottom:10px}
-      .hero-tools-chips{display:flex;flex-wrap:wrap;gap:8px}
-      .hero-tool-chip{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);color:#fff;font-size:.82rem;font-weight:600;text-decoration:none;backdrop-filter:blur(4px);transition:background .18s,transform .18s}
-      .hero-tool-chip:hover{background:rgba(255,255,255,.24);transform:translateY(-1px)}
-      .htc-ic{font-size:.95rem;line-height:1}
-      @media(max-width:900px){.hero-tools{text-align:center}.hero-tools-chips{justify-content:center}}
-      </style>
-      {{ end }}{{ end }}
-    </div>
-
-    {{/* Hero carousel — up to 6 recent articles with images */}}
-    {{ $slides := slice }}
-    {{ range first 20 $carousel }}
-      {{ if and .Params.image (ne .Params.image "") }}
-        {{ if lt (len $slides) 6 }}{{ $slides = $slides | append . }}{{ end }}
-      {{ end }}
-    {{ end }}
-    {{ if gt (len $slides) 0 }}
-    <div class="hero-carousel" id="hero-carousel" aria-roledescription="carousel" aria-label="Featured articles">
-      <div class="hero-carousel-viewport">
-        <div class="hero-carousel-track" id="hero-track">
-          {{ range $i, $p := $slides }}
-          <div class="hero-slide" aria-label="Article {{ add $i 1 }} of {{ len $slides }}">
-            <a href="{{ $p.Permalink }}" class="hero-feature-card">
-              <div class="hero-feature-img">
-                <img src="{{ $p.Params.image }}" alt="{{ $p.Title }}" loading="{{ if lt $i 3 }}eager{{ else }}lazy{{ end }}"{{ if eq $i 0 }} fetchpriority="high"{{ end }}>
-              </div>
-              <div class="hero-feature-body">
-                <div class="hero-feature-labels">
-                  {{ if $p.Params.featured_depth }}
-                  <span class="hero-feature-badge hero-feature-badge-depth">Based on public data</span>
-                  {{ else }}
-                  <span class="hero-feature-label">Latest</span>
-                  {{ end }}
-                  {{ if $p.Params.categories }}<span class="hero-feature-cat">{{ index $p.Params.categories 0 }}</span>{{ end }}
-                </div>
-                <h2 class="hero-feature-title">{{ $p.Title }}</h2>
-                <span class="hero-feature-read">{{ $p.ReadingTime }} min read &rarr;</span>
-              </div>
-            </a>
-          </div>
-          {{ end }}
-        </div>
-        {{ if gt (len $slides) 1 }}
-        <button type="button" class="hero-arrow hero-arrow-prev" aria-label="Previous article"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg></button>
-        <button type="button" class="hero-arrow hero-arrow-next" aria-label="Next article"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></button>
-        {{ end }}
-      </div>
-      {{ if gt (len $slides) 1 }}
-      <div class="hero-carousel-dots">
-        {{ range $i, $_ := $slides }}<button type="button" class="hero-dot{{ if eq $i 0 }} active{{ end }}" data-idx="{{ $i }}" aria-label="Go to article {{ add $i 1 }}"></button>{{ end }}
-      </div>
-      {{ end }}
-    </div>
-    {{ if gt (len $slides) 1 }}
-    <script>
-    (function(){
-      var root=document.getElementById('hero-carousel');
-      var track=document.getElementById('hero-track');
-      if(!root||!track) return;
-      var n=track.children.length, cur=0, timer=null, stopped=false;
-      var dots=root.querySelectorAll('.hero-dot');
-      function goTo(i){
-        cur=((i%n)+n)%n;
-        track.style.transform='translateX(-'+(cur*100)+'%)';
-        for(var k=0;k<dots.length;k++) dots[k].classList.toggle('active',k===cur);
-      }
-      function next(){goTo(cur+1);}
-      function prev(){goTo(cur-1);}
-      /* autoplay: desktop pointers only, honors reduced-motion, stops for good on manual nav */
-      var canAuto=window.matchMedia('(min-width: 901px)').matches&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      function pause(){if(timer){clearInterval(timer);timer=null;}}
-      function play(){if(canAuto&&!stopped&&!timer)timer=setInterval(next,6000);}
-      function stopAuto(){stopped=true;pause();}
-      root.querySelector('.hero-arrow-next').addEventListener('click',function(){stopAuto();next();});
-      root.querySelector('.hero-arrow-prev').addEventListener('click',function(){stopAuto();prev();});
-      for(var k=0;k<dots.length;k++)(function(k){dots[k].addEventListener('click',function(){stopAuto();goTo(k);});})(k);
-      root.addEventListener('keydown',function(e){
-        if(e.key==='ArrowRight'){stopAuto();next();}
-        else if(e.key==='ArrowLeft'){stopAuto();prev();}
-      });
-      var sx=0,sy=0,swiping=false;
-      track.addEventListener('touchstart',function(e){sx=e.touches[0].clientX;sy=e.touches[0].clientY;swiping=true;},{passive:true});
-      track.addEventListener('touchend',function(e){
-        if(!swiping)return; swiping=false;
-        var dx=e.changedTouches[0].clientX-sx, dy=e.changedTouches[0].clientY-sy;
-        if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)){stopAuto();if(dx<0){next();}else{prev();}}
-      },{passive:true});
-      root.addEventListener('mouseenter',pause);
-      root.addEventListener('mouseleave',play);
-      play();
-    })();
-    </script>
-    {{ end }}
-    {{ end }}
-
-  </div>
+<section class="vc-hero" aria-labelledby="h-title">
+  <img src="{{ $h.hero_c }}" alt="{{ $h.hero_c_alt }}" width="940" height="627" fetchpriority="high">
+  <div class="vc-over"><h1 class="vc-title" id="h-title">Pet health questions, answered plainly</h1><p>Symptoms, emergencies and everyday care for dogs and cats.</p></div>
+</section>
+<section class="vc-tasks" aria-label="Start here">
+  <a href="/categories/symptoms/"><small>Something seems wrong</small><strong>Check a symptom</strong><span>Vomiting, limping, coughing, itching and what each one can mean.</span></a>
+  <a href="#vet"><small>Not sure if it can wait</small><strong>Is it an emergency?</strong><span>The signs that mean go now, call today, or watch at home.</span></a>
+  <a href="/categories/preventive-care/"><small>Keeping them well</small><strong>Prevention and vaccines</strong><span>Checkups, vaccine schedules, weight and grooming.</span></a>
 </section>
 
-<!-- ── ARTICLES ──────────────────────────────────────────────────────────── -->
+{{- with site.Data.vet_triage }}
+<section class="h-s vt" id="vet" aria-labelledby="h-vt-t">
+  <h2 id="h-vt-t">When to see a vet</h2>
+  <p class="h-lead">A quick guide to how urgent common signs are. It can't rule anything out, so if you're unsure, call your vet: most practices will tell you over the phone whether to come in.</p>
+  <div class="vt-cols">
+    {{- range slice (dict "k" "go_now" "t" "Go to a vet now" "c" "now") (dict "k" "call_today" "t" "Call your vet today" "c" "today") (dict "k" "watch" "t" "Usually fine to watch at home" "c" "watch") }}
+    <div class="vt-col vt-{{ .c }}">
+      <h3>{{ .t }}</h3>
+      <ul>{{ range index $.Site.Data.vet_triage .k }}<li>{{ if .url }}<a href="{{ .url }}">{{ .sign }}</a>{{ else }}<strong>{{ .sign }}</strong>{{ end }}<span>{{ .detail }}</span></li>{{ end }}</ul>
+    </div>
+    {{- end }}
+  </div>
+  <div class="vt-find">
+    <h3>Finding a vet after hours</h3>
+    <p>Save your regular vet's number and the nearest 24-hour animal hospital in your phone now, before you need them. After hours, search for an emergency vet or 24-hour animal hospital near you and call ahead so the team can get ready. If your pet ate something toxic, ASPCA Animal Poison Control is open around the clock at <a href="tel:18884264435">1-888-426-4435</a> (a fee may apply).</p>
+  </div>
+</section>
+{{- end }}
+
+<section class="h-s" id="featured" aria-labelledby="h-ft-t">
+  <h2 id="h-ft-t">Start with these guides</h2>
+  <ol class="h-guides">
+    {{- range $h.featured }}{{ with site.GetPage . }}
+    <li><a href="{{ .RelPermalink }}">{{ with .Params.image }}<img class="h-gi" src="{{ . }}" alt="" width="600" height="338" loading="lazy" decoding="async">{{ end }}<span class="h-gt">{{ .Title }}</span><span class="h-gd">{{ with .Description }}{{ . | truncate 150 }}{{ end }}</span></a></li>
+    {{- end }}{{ end }}
+  </ol>
+</section>
+
+{{- with site.Data.pet_drug_reports }}
+<section class="h-s h-finding" aria-labelledby="h-dr-t">
+  <h2 id="h-dr-t">Which pet medicines get the most side effect reports</h2>
+  <p class="h-lead">{{ index .findings 0 }}</p>
+  <ul class="h-bars" aria-label="{{ .bars.title }}">
+    {{- $max := (index .bars.items 0).value }}
+    {{- range first 6 .bars.items }}
+    <li><span class="h-bl">{{ .label }}</span><span class="h-bt"><span class="h-bf" style="--w:{{ printf "%.1f" (mul (div (float .value) (float $max)) 100) }}%"></span></span><span class="h-bv">{{ .display }}</span></li>
+    {{- end }}
+  </ul>
+  <p class="h-src">{{ .note }} Source: <a href="{{ .source_url }}">FDA</a>, {{ .as_of }}. <a href="/pet-medication-side-effects/">All 24 medicines</a></p>
+</section>
+{{- end }}
+
+<section class="h-s" id="tools" aria-labelledby="h-tools-t">
+  <h2 id="h-tools-t">{{ len site.Data.tools }} free tools, no sign-up</h2>
+  <ul class="h-tools">{{ range site.Data.tools }}<li><a href="{{ .url }}"><span class="h-tn">{{ .label }}</span><span class="h-td">{{ .desc }}</span></a></li>{{ end }}</ul>
+</section>
+
+<section class="h-s h-calc" id="toxic" aria-labelledby="h-tx-t">
+  <div>
+    <h2 id="h-tx-t">Did your dog eat something?</h2>
+    <p>Pick the food to see how serious it is, what it does and what to do.</p>
+    <p><a class="dw-btn dw-btn-2" href="/toxic-foods-dogs/">Full toxic foods table</a></p>
+  </div>
+  {{ partial "pet-lookup.html" . }}
+</section>
+
+<section class="h-s" id="guides" aria-labelledby="h-g-t">
+  <h2 id="h-g-t">What pet owners look up most</h2>
+  <ol class="h-guides">
+    {{- range first 6 (where $ranked "Params.googlebot_noindex" "!=" true) }}
+    <li><a href="{{ .RelPermalink }}">{{ with .Params.image }}<img class="h-gi" src="{{ . }}" alt="" width="600" height="338" loading="lazy" decoding="async">{{ end }}<span class="h-gt">{{ .Title }}</span><span class="h-gd">{{ with .Description }}{{ . | truncate 150 }}{{ else }}{{ .Summary | plainify | truncate 150 }}{{ end }}</span></a></li>
+    {{- end }}
+  </ol>
+</section>
+
 {{ partial "plan-claude.html" . }}
+
+{{- with $rl }}
+<section class="h-s" id="rabies" aria-labelledby="h-rl-t">
+  <h2 id="h-rl-t">Rabies vaccine rules in your state</h2>
+  <label class="h-pick">State
+    <select id="rl-pick" data-rows="{{ jsonify .rows }}">{{ range $i, $r := .rows }}<option value="{{ $i }}"{{ if eq $r.state "Texas" }} selected{{ end }}>{{ $r.state }}</option>{{ end }}</select>
+  </label>
+  {{- $r := index (where .rows "state" "Texas") 0 }}
+  <dl class="h-st" id="rl-card">
+    <div class="big"><dt>Requirement</dt><dd>{{ $r.requirement }}</dd></div>
+    <div><dt>Booster interval</dt><dd>{{ $r.interval }}</dd></div>
+    <div><dt>Exemption</dt><dd>{{ $r.exemption }}</dd></div>
+  </dl>
+  <p class="h-src">Compiled from state statutes via the Animal Legal &amp; Historical Center. Local rules can be stricter. <a href="/rabies-vaccine-laws-by-state/">All states</a></p>
+</section>
+{{- end }}
+
 {{ partial "home-howto.html" . }}
 
-<section class="articles-section">
-  <div class="articles-inner">
-    <div class="articles-wrap">
-
-      <div class="articles-main">
-        <!-- Topic-grouped article sections sorted by category size (most articles first) -->
-        {{ $catList := slice }}
-        {{ range $name, $pages := .Site.Taxonomies.categories }}
-          {{ $display := replace $name "-" " " | title }}
-          {{ with index $pages.Pages 0 }}
-            {{ range .Params.categories }}
-              {{ if eq (. | urlize) $name }}{{ $display = . }}{{ end }}
-            {{ end }}
-          {{ end }}
-          {{/* Fix acronyms that title-case incorrectly */}}
-          {{ $display = replace $display "Pm " "PM " }}{{ $display = replace $display "Pm\n" "PM\n" }}
-          {{ $display = replace $display "Seo " "SEO " }}{{ $display = replace $display "Diy " "DIY " }}
-          {{ $display = replace $display "Rv " "RV " }}{{ $display = replace $display "Roi " "ROI " }}
-          {{ $display = replace $display "Llc " "LLC " }}{{ $display = replace $display "Ui " "UI " }}
-          {{ $display = replace $display "Ux " "UX " }}{{ $display = replace $display "Api " "API " }}
-          {{ $display = replace $display "Hvac " "HVAC " }}{{ $display = replace $display "Ac " "AC " }}
-          {{ $display = strings.TrimRight " " $display }}
-          {{ if hasSuffix $display " Pm" }}{{ $display = printf "%s PM" (strings.TrimSuffix " Pm" $display) }}{{ end }}
-          {{ if hasSuffix $display " Rv" }}{{ $display = printf "%s RV" (strings.TrimSuffix " Rv" $display) }}{{ end }}
-          {{ $display = replace $display "pm " "PM " }}{{ $display = replace $display "seo " "SEO " }}{{ $display = replace $display "rv " "RV " }}{{ $display = replace $display "diy " "DIY " }}{{ $display = replace $display "llc " "LLC " }}{{ $display = replace $display "ui " "UI " }}{{ $display = replace $display "ux " "UX " }}{{ $display = replace $display "api " "API " }}{{ $display = replace $display "hvac " "HVAC " }}{{ $display = replace $display "ac " "AC " }}
-          {{ $ranked := partial "rank-posts.html" $pages.Pages }}
-          {{ $score := 0 }}{{ range $ranked }}{{ $score = add $score (index $pop .RelPermalink | default 0) }}{{ end }}
-          {{ $catList = $catList | append (dict "name" $name "display" $display "pages" $pages "ranked" $ranked "count" (len $pages) "key" (add (mul $score 1000) (len $pages))) }}
-        {{ end }}
-        {{ $catList = sort $catList "key" "desc" }}
-        {{ $tools := .Site.Data.tools }}
-        {{ $renderable := slice }}
-        {{ range $catList }}{{ if and (ge (len .pages.Pages) 2) (gt (len .ranked) 0) }}{{ $renderable = $renderable | append . }}{{ end }}{{ end }}
-        {{ $placed := 0 }}{{ $G := len $renderable }}{{ $T := len $tools }}
-        <style>
-        .hte-card{display:flex;align-items:center;gap:16px;margin:6px 0 30px;padding:18px 20px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)}
-        .hte-ic{font-size:1.9rem;line-height:1;flex-shrink:0}
-        .hte-main{flex:1;min-width:0}
-        .hte-kicker{font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent,#4338ca)}
-        .hte-title{font-size:1.12rem;font-weight:700;margin:2px 0 3px;color:var(--heading,#1e293b)}
-        .hte-sub{font-size:.85rem;color:var(--muted,#64748b);margin:0;line-height:1.5}
-        .hte-card a.hte-cta{flex-shrink:0;display:inline-block;padding:10px 17px;border-radius:8px;background:var(--accent,#4338ca);color:#fff;font-size:.85rem;font-weight:600;text-decoration:none;white-space:nowrap}
-        .hte-card a.hte-cta:visited{color:#fff}
-        .hte-card a.hte-cta:hover{opacity:.92;color:#fff;text-decoration:none}
-        @media(max-width:560px){.hte-card{flex-wrap:wrap}.hte-card a.hte-cta{width:100%;text-align:center}}
-        </style>
-        <div class="topic-groups">
-          {{ range $ri, $cat := $renderable }}
-          {{ $catName := $cat.name }}
-          {{ $catDisplay := $cat.display }}
-          {{ $sorted := $cat.pages.Pages.ByPublishDate.Reverse }}
-          {{ $lead := $cat.ranked }}
-          {{ range where $sorted "Params.googlebot_noindex" true }}{{ if lt (len $lead) 4 }}{{ $lead = $lead | append . }}{{ end }}{{ end }}
-          <section class="topic-group">
-            <div class="topic-group-header">
-              <h2 class="topic-group-title">{{ $catDisplay }}</h2>
-              {{ if gt (len $sorted) 4 }}
-              <a href="/categories/{{ $catName | anchorize }}/" class="topic-view-all">View all {{ len $sorted }} &rarr;</a>
-              {{ end }}
-            </div>
-            <div class="articles-grid">
-              {{ range $i, $p := first 4 $lead }}
-              <a href="{{ $p.Permalink }}" class="article-card{{ if eq $i 0 }} article-card-lead{{ end }}">
-                {{ if $p.Params.image }}
-                <div class="article-card-image">
-                  <img src="{{ $p.Params.image }}" alt="{{ $p.Title }}" loading="lazy">
-                </div>
-                {{ end }}
-                <div class="article-card-body">
-                  {{ if $p.Params.categories }}
-                  <span class="article-cat">{{ index $p.Params.categories 0 }}</span>
-                  {{ end }}
-                  <h3 class="article-title">{{ $p.Title }}</h3>
-                  {{ if eq $i 0 }}<p class="article-excerpt">{{ $p.Summary | plainify | truncate 180 }}</p>{{ end }}
-                  <div class="article-meta">
-                    <span>{{ $p.ReadingTime }} min read</span>
-                    <span class="card-read-more">Read &rarr;</span>
-                  </div>
-                </div>
-              </a>
-              {{ end }}
-            </div>
-          </section>
-          {{ if and $tools (gt (sub $T $placed) 0) (or (eq (mod $ri 2) 0) (ge (sub $T $placed) (sub $G $ri))) }}{{ $tool := index $tools $placed }}
-          <div class="hte-card">
-            <div class="hte-ic" aria-hidden="true">{{ $tool.icon }}</div>
-            <div class="hte-main">
-              <span class="hte-kicker">Free tool</span>
-              <div class="hte-title">{{ $tool.label }}</div>
-              <p class="hte-sub">{{ $tool.desc | default "A free interactive tool. Get results tailored to your situation in under a minute." }}</p>
-            </div>
-            <a href="{{ $tool.url }}" class="hte-cta">Open tool &rarr;</a>
-          </div>
-          {{ $placed = add $placed 1 }}
-          {{ end }}
-          {{ end }}
-        </div>
-      </div>
-
-      <aside class="sidebar">
-        {{ partial "cta-box.html" . }}
-        {{ if and .Site.Params.adsense_slot_sidebar (ne .Site.Params.adsense_slot_sidebar "auto") }}
-        <div class="widget">
-          <ins class="adsbygoogle" style="display:block"
-            data-ad-client="{{ .Site.Params.adsense_id }}"
-            data-ad-slot="{{ .Site.Params.adsense_slot_sidebar }}"
-            data-ad-format="rectangle"
-            data-full-width-responsive="true"></ins>
-          <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-        </div>
-        {{ end }}
-        <div class="widget">
-          <div class="widget-title">Browse Topics</div>
-          <ul class="widget-list">
-            {{ range $name, $taxonomy := .Site.Taxonomies.categories }}
-            <li><a href="/categories/{{ $name | anchorize }}/">{{ partial "topic-label.html" $name }}</a></li>
-            {{ end }}
-          </ul>
-        </div>
-        <div class="widget">
-          <div class="widget-title">Recent Articles</div>
-          <div class="ra-list">
-            {{ range first 6 (where (where .Site.RegularPages "Section" "posts").ByDate.Reverse "Params.googlebot_noindex" "!=" true) }}
-            <a href="{{ .RelPermalink }}" class="ra-card">
-              {{ if .Params.image }}<img src="{{ .Params.image }}" alt="{{ .Title }}" class="ra-thumb" loading="lazy" />{{ end }}
-              <div class="ra-body">
-                <h4 class="ra-title">{{ .Title }}</h4>
-                <span class="ra-time">{{ .ReadingTime }} min read</span>
-              </div>
-            </a>
-            {{ end }}
-          </div>
-        </div>
-        <style>
-          .ra-list{display:flex;flex-direction:column;gap:10px}
-          .ra-card{display:grid;grid-template-columns:70px 1fr;gap:12px;align-items:center;padding:8px;border-radius:8px;border:1px solid var(--border,#e7e5e4);background:var(--surface,#fff);text-decoration:none;color:inherit;transition:background .2s,transform .2s}
-          .ra-card:hover{transform:translateY(-1px);background:var(--surface2,#f5f2ec)}
-          .ra-thumb{width:70px;height:50px;object-fit:cover;border-radius:5px}
-          .ra-body{display:flex;flex-direction:column;gap:3px;min-width:0}
-          .ra-title{font-size:.88rem;font-weight:600;color:var(--text,#1c1917);margin:0;line-height:1.3;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
-          .ra-time{font-size:.76rem;color:var(--muted,#a8a29e)}
-        </style>
-      </aside>
-
-    </div>
-  </div>
+<section class="h-s" id="topics" aria-labelledby="h-t-t">
+  <h2 id="h-t-t">Find guides by topic</h2>
+  <ul class="h-topics">
+    {{- range $h.topics }}{{ $key := urlize . }}{{ with index site.Taxonomies.categories $key }}{{ $pages := where .Pages "Params.googlebot_noindex" "!=" true }}{{ $hub := index (site.Data.hubs | default dict) $key }}{{ if ge (len $pages) 3 }}
+    <li class="h-topic"><h3><a href="/categories/{{ $key }}/">{{ with $hub }}{{ .h1 }}{{ else }}{{ partial "topic-label.html" $key }}{{ end }}</a> <span class="h-cnt">{{ len $pages }} guides</span></h3>
+      <ul>{{ range first 3 $pages }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul></li>
+    {{- end }}{{ end }}{{ end }}
+  </ul>
 </section>
 
+<section class="h-s" id="how" aria-labelledby="h-how-t">
+  <h2 id="h-how-t">How these guides are made</h2>
+  <div class="h-cols">
+    <p>Articles are drafted with AI writing tools from public veterinary sources, then pass an automated accuracy check before they are published. Everything appears under one byline, the {{ site.Title }} Editorial Team.</p>
+    <p>Nothing here replaces an exam. If your pet is struggling to breathe, has collapsed, is bleeding heavily or ate something toxic, call your vet or an emergency clinic now.</p>
+  </div>
+  <p class="h-links"><a class="dw-btn dw-btn-2" href="/editorial-standards/">Editorial standards</a><a class="dw-btn dw-btn-2" href="/about/">About this site</a></p>
+</section>
+<script>
+(function(){
+  var sev={Critical:'Critical: call your vet now',High:'High risk: call your vet',Moderate:'Moderate risk: watch closely',Low:'Low risk'};
+  document.querySelectorAll('.tx-form').forEach(function(F){
+    var R=JSON.parse(F.dataset.rows),s=F.querySelector('.tx-pick'),o=F.querySelector('.tx-out');
+    s.addEventListener('change',function(){
+      var r=R.filter(function(x){return x.food===s.value})[0],big=o.querySelector('.o-pay'),m=o.querySelector('.tx-msg'),n=o.querySelector('.o-int');
+      if(!r){big.innerHTML='&nbsp;';m.textContent='Pick a food to see how serious it is and what to do.';n.textContent='';o.dataset.sev='';return}
+      big.textContent=sev[r.severity]||r.severity;o.dataset.sev=r.severity;
+      m.textContent=r.symptoms?('Signs to watch for: '+r.symptoms+'.'):'';
+      n.textContent=(r.toxic_compound?('Toxic part: '+r.toxic_compound+'. '):'')+(r.action||'');
+    });
+  });
+  var p=document.getElementById('rl-pick'),c=document.getElementById('rl-card');
+  if(p&&c){var D=JSON.parse(p.dataset.rows);p.addEventListener('change',function(){var d=D[p.value],dd=c.querySelectorAll('dd');dd[0].textContent=d.requirement;dd[1].textContent=d.interval;dd[2].textContent=d.exemption;});}
+})();
+</script>
 {{ end }}

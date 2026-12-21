@@ -1,0 +1,214 @@
+{
+ "preventive-care": {
+  "h1": "Keep your dog healthy",
+  "intro": "You are here to make sure your dog is protected and cared for before problems start. Use the calculator for daily food, then work out which vaccines, parasite prevention and routine care to plan with your vet.",
+  "tool_heading": "How many calories does your dog need?",
+  "list_heading": "Habits that keep dogs well",
+  "ordered": false,
+  "items": [
+   {
+    "name": "Puppy vaccine series",
+    "text": "Puppies need several doses rather than one shot, because antibodies from their mother can block early vaccines. The DHPP series starts at 6 to 8 weeks, and the first rabies vaccine comes at 14 to 16 weeks. Rabies vaccination is legally required in most U.S. states.",
+    "url": "/puppy-vet-schedule-first-year/"
+   },
+   {
+    "name": "Adult booster timing",
+    "text": "Core vaccine immunity lasts at least 3 years after the puppy series plus one booster, so many healthy adults no longer need yearly DHPP shots. Rabies frequency follows your state law. If a clinic recommends annual boosters, ask why.",
+    "url": "/dog-vaccination-schedule-by-breed-age-2026-guide/"
+   },
+   {
+    "name": "Vaccines based on lifestyle",
+    "text": "Bordetella (kennel cough) is worth considering if your dog goes to boarding, daycare, training classes or dog parks. Whether a dog needs it depends on how they live, not just their age.",
+    "url": "/dog-vaccination-schedule-by-breed-age-2026-guide/"
+   },
+   {
+    "name": "Leptospirosis protection",
+    "text": "Dogs pick up lepto from contaminated water, soil or wildlife urine, and urban dogs are affected too. The first round is two doses given 2 to 4 weeks apart, followed by annual boosters. Your vet can tell you whether it fits your dog's daily life.",
+    "url": "/leptospirosis-dog-vaccine/"
+   },
+   {
+    "name": "Heartworm and intestinal parasite prevention",
+    "text": "Monthly heartworm prevention should start by eight weeks of age. Heartworm is present in all 50 states, and a puppy older than six months needs a heartworm test before starting. Bring a fresh stool sample to puppy visits so your vet can screen for intestinal worms.",
+    "url": "/puppy-vet-schedule-first-year/"
+   },
+   {
+    "name": "Flea and tick control",
+    "text": "Not every flea and tick product is safe for young puppies, since many have age and weight minimums. Check with your vet before buying one over the counter.",
+    "url": null
+   },
+   {
+    "name": "Health checks before senior vaccines",
+    "text": "Dogs 7 and older should have a physical exam and baseline bloodwork before vaccines, so hidden problems such as kidney disease are caught first. If your senior dog has health concerns, ask your vet about titer testing instead of automatic boosters.",
+    "url": "/dog-vaccination-schedule-by-breed-age-2026-guide/"
+   },
+   {
+    "name": "Nail trims without the fear",
+    "text": "A dog that shakes, snaps or shuts down at nail time will not get over it in one session. Gradual desensitization takes days to weeks. If the nails are already touching the ground or curling, get a quick trim from a groomer or vet rather than waiting.",
+    "url": "/dog-nail-trimming-fear/"
+   }
+  ],
+  "meta": "Plan your dog's preventive care: check daily calories, then see vaccine timing, parasite prevention, and nail care to discuss with your vet."
+ },
+ "symptoms": {
+  "h1": "Check a symptom",
+  "intro": "You are here because your pet is doing something that worries you and you need to know what to do next. Find the closest match below to decide whether it needs an emergency visit, a same-day call, or a closer look at home.",
+  "list_heading": "Symptoms and what they can mean",
+  "ordered": false,
+  "items": [
+   {
+    "name": "Dog coughing or breathing with effort",
+    "text": "Belly heaving, an extended neck, or blue or gray gums means go to an emergency clinic now. A cough with fever or lethargy needs a vet the same day, and only a vet exam and chest X-rays can confirm pneumonia.",
+    "url": "/dog-pneumonia-signs/"
+   },
+   {
+    "name": "Bloody diarrhea in a dog",
+    "text": "Bright red streaks in an otherwise bright, eating adult dog are often colitis. Black tarry stool, large amounts of bloody liquid, or any blood in a puppy needs a vet the same day.",
+    "url": "/why-does-my-dog-have-diarrhea-with-blood/"
+   },
+   {
+    "name": "Straining, frequent peeing, or blood in a dog's urine",
+    "text": "These can point to a urinary tract infection, but stones and other problems look similar. Straining with little or no urine coming out is an emergency, especially in male dogs.",
+    "url": "/signs-of-urinary-tract-infection-in-dogs/"
+   },
+   {
+    "name": "A red, squinting, or enlarged dog eye",
+    "text": "Suspected glaucoma is an emergency because a vet needs to measure eye pressure right away. Treatment can control pressure, but nothing restores vision that is already lost.",
+    "url": "/glaucoma-in-dogs/"
+   },
+   {
+    "name": "A dog who is slowing down or stiff",
+    "text": "Hesitating at stairs, stiffness after rest, or sudden irritability can be joint pain rather than just age. Never give human painkillers, and see a vet the same day if your dog suddenly won't put weight on a leg.",
+    "url": "/signs-of-arthritis-in-dogs/"
+   },
+   {
+    "name": "A dog scratching constantly",
+    "text": "Fleas, allergies, mange, and skin infections all cause itching, and each needs a different response. Open wounds, ear infections, or a puppy who is scratching need a vet visit.",
+    "url": "/why-is-my-dog-scratching-so-much/"
+   },
+   {
+    "name": "A sneezing cat",
+    "text": "An occasional sneeze with normal eating can be watched at home. Yellow or green discharge calls for a vet within 24 to 48 hours, and mouth breathing or refusing food is a same-day problem.",
+    "url": "/why-is-my-cat-sneezing/"
+   },
+   {
+    "name": "A rabbit that has stopped eating",
+    "text": "No food and no droppings for 8 to 12 hours is an emergency, because a rabbit's gut has to keep moving. Call a vet who treats rabbits today rather than waiting overnight.",
+    "url": "/why-is-my-rabbit-not-eating/"
+   }
+  ],
+  "meta": "Match what your dog, cat, or rabbit is doing to the right level of urgency, from emergency signs to problems you can watch at home."
+ },
+ "common-conditions": {
+  "h1": "Understand common conditions",
+  "intro": "You are trying to work out what is going on with your pet and what to do next. Use this page to match what you see to a condition, then decide whether it can wait for a regular appointment or needs a vet soon.",
+  "list_heading": "Conditions vets see most",
+  "ordered": false,
+  "items": [
+   {
+    "name": "Ear hematoma in dogs",
+    "text": "A swollen, squishy ear flap full of blood, usually after hard head shaking or scratching. It is not life-threatening, but it needs treatment, and the ear infection or allergy behind it has to be dealt with too.",
+    "url": "/dog-ear-hematoma-treatment/"
+   },
+   {
+    "name": "Ear mites in dogs",
+    "text": "Intense scratching, head shaking, and dark, crumbly discharge that looks like coffee grounds. Every pet in the home usually needs treatment, and a vet should look first if the ear is swollen or painful.",
+    "url": "/how-to-treat-ear-mites-in-dogs/"
+   },
+   {
+    "name": "Ear mites in rabbits",
+    "text": "Thick, bark-like crusts in the ears, head shaking, and flaky skin around the ears or neck. Rabbits need a vet-prescribed medication, and a head tilt or loss of balance is an emergency.",
+    "url": "/how-to-treat-ear-mites-in-rabbits/"
+   },
+   {
+    "name": "Mange in dogs",
+    "text": "Two different mite problems: sarcoptic mange is contagious and very itchy, while demodectic mange is not contagious and often causes patchy hair loss. A vet needs to confirm which type it is before treatment.",
+    "url": "/mange-in-dogs-types/"
+   },
+   {
+    "name": "Ringworm in cats and dogs",
+    "text": "A fungal skin infection, not a worm, that causes patchy hair loss and flaky skin. It can spread to people and other pets, and treatment usually runs 6 to 12 weeks.",
+    "url": "/ringworm-in-cats-and-dogs/"
+   },
+   {
+    "name": "Warts on dogs",
+    "text": "Most warts clear up on their own within one to five months. See a vet if one bleeds repeatedly, grows fast, or gets in the way of eating, and never cut or tie one off at home.",
+    "url": "/dog-wart-removal-options/"
+   },
+   {
+    "name": "Mast cell tumors in dogs",
+    "text": "A common malignant skin tumor that can look like any ordinary lump. You cannot tell by looking, so a new lump needs to be sampled by a vet rather than watched.",
+    "url": "/mast-cell-tumor-dogs/"
+   },
+   {
+    "name": "Diabetes in cats",
+    "text": "Usually managed with insulin injections twice a day, about twelve hours apart, given with food. Never switch insulin types without your vet, and treat a wobbly or unresponsive cat as an emergency.",
+    "url": "/how-to-manage-diabetes-in-cats-with-insulin/"
+   },
+   {
+    "name": "Pancreatitis in dogs",
+    "text": "Inflammation of the pancreas, where diet plays a big role in recovery and prevention. A dog that keeps vomiting, seems painful, or cannot keep water down should be seen by a vet right away.",
+    "url": "/pancreatitis-dogs-diet/"
+   }
+  ],
+  "compare": {
+   "caption": "Conditions compared by signs, first step, and urgency",
+   "columns": [
+    "Condition",
+    "Common signs",
+    "Usual first step",
+    "When it is urgent"
+   ],
+   "rows": [
+    [
+     "Ear hematoma",
+     "Squishy, swollen ear flap; head shaking",
+     "Vet exam; keep a cone on to stop scratching",
+     "Hard ear, fever, bleeding, or constant distress"
+    ],
+    [
+     "Ear mites (dogs)",
+     "Coffee-ground discharge, intense ear scratching",
+     "Confirm mites, then treat every pet",
+     "Swollen or painful ear, or no change after 3 weeks"
+    ],
+    [
+     "Ear mites (rabbits)",
+     "Thick crusts in ears, head shaking",
+     "Vet confirms and prescribes treatment",
+     "Head tilt, loss of balance, or not eating"
+    ],
+    [
+     "Mange (dogs)",
+     "Itching or patchy hair loss",
+     "Vet identifies the mange type",
+     "Raw skin from scratching; vet visit needed"
+    ],
+    [
+     "Ringworm",
+     "Patchy hair loss, flaky or crusty skin",
+     "Vet testing, then treatment and cleaning",
+     "Vet visit needed; it can spread to people"
+    ],
+    [
+     "Dog warts",
+     "Small cauliflower-like bumps, often near mouth",
+     "Often watch; vet confirms if unsure",
+     "Bleeding, fast growth, or a wart near the eye"
+    ],
+    [
+     "Mast cell tumor",
+     "Any new or changing lump",
+     "Fine needle aspirate by a vet",
+     "Vomiting or facial swelling alongside a lump"
+    ],
+    [
+     "Diabetes (cats)",
+     "Insulin routine with food and monitoring",
+     "Follow the vet's insulin plan",
+     "Wobbly, glassy-eyed, or unresponsive; skipped meal after insulin"
+    ]
+   ]
+  },
+  "meta": "Match what you see in your pet to common conditions like ear problems, mites, ringworm, lumps, and diabetes, and learn when to call a vet."
+ }
+}

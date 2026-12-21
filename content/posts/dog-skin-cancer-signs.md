@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Learn the warning signs of dog skin cancer including lumps, sores, and color changes. Early detection can save your dogs life."
 image: "/img/heroes/6234635.jpg"
-categories: ["Skin Conditions"]
+categories: ["Common Conditions"]
 tags: ["cancer", "skin problems"]
 author: "Pet Doctor Guide Editorial Team"
 author_slug: "editorial-team"

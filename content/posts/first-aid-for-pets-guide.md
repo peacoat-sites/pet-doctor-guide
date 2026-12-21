@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: true
 description: "Learn essential first aid for pets with our comprehensive guide. Discover how to handle emergencies, treat injuries, and keep your furry friends safe and health"
 image: "/img/heroes/7469221.jpg"
-categories: ["Emergency Care"]
+categories: ["Symptoms"]
 tags: ["emergency care", "vet visits"]
 slug: "first-aid-for-pets-guide"
 affiliate_disclosure: true

@@ -6,7 +6,7 @@ lastmod: 2026-11-16T16:00:00Z
 draft: false
 description: "Learn how to identify ringworm in cats and dogs, treat fungal infections effectively, and prevent spread to other pets and family members."
 image: "/img/heroes/21579851.jpg"
-categories: ["Skin Conditions"]
+categories: ["Common Conditions"]
 tags: ["skin problems", "infectious disease"]
 author: "Pet Doctor Guide Editorial Team"
 author_slug: "editorial-team"

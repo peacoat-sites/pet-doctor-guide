@@ -20,7 +20,7 @@
       "age_weeks": "14-16",
       "vaccine": "DHPP + Rabies",
       "route": "Subcutaneous/IM",
-      "notes": "Final core series. Rabies provides lifelong protection; some states allow 3-year or annual formulations."
+      "notes": "Final core series. The first rabies dose is boosted one year later, then every 1 or 3 years depending on the vaccine and state law."
     },
     {
       "age_weeks": "18-20",
@@ -94,12 +94,24 @@
   ],
   "breed_specific_risk_mapping": {
     "small_breeds": {
-      "breeds": ["Dachshund", "Chihuahua", "Toy Poodle", "Shih Tzu", "Yorkshire Terrier"],
+      "breeds": [
+        "Dachshund",
+        "Chihuahua",
+        "Toy Poodle",
+        "Shih Tzu",
+        "Yorkshire Terrier"
+      ],
       "weight_threshold": "≤5 kg",
       "adverse_event_rate": "Dachshund 49.4/10,000 visits; French Bulldog 55.9/10,000 (highest)",
       "high_risk_vaccines": [
-        {"vaccine": "Rabies", "rate": "20.9/10,000 when given alone"},
-        {"vaccine": "Lyme", "rate": "21.3/10,000 when given alone"}
+        {
+          "vaccine": "Rabies",
+          "rate": "20.9/10,000 when given alone"
+        },
+        {
+          "vaccine": "Lyme",
+          "rate": "21.3/10,000 when given alone"
+        }
       ],
       "mitigation_strategies": [
         "Stagger vaccines 2+ weeks apart (separate core and non-core)",
@@ -109,7 +121,13 @@
       ]
     },
     "large_giant_breeds": {
-      "breeds": ["German Shepherd", "Great Dane", "Labrador Retriever", "Golden Retriever", "Saint Bernard"],
+      "breeds": [
+        "German Shepherd",
+        "Great Dane",
+        "Labrador Retriever",
+        "Golden Retriever",
+        "Saint Bernard"
+      ],
       "weight_threshold": ">25 kg",
       "adverse_event_rate": "Inversely proportional to body weight; lower than small breeds",
       "special_considerations": [
@@ -122,39 +140,69 @@
   "geographic_vaccine_recommendations": [
     {
       "region": "Northeast (endemic for Lyme)",
-      "recommended_non_core": ["Lyme", "Leptospirosis", "Bordetella"],
+      "recommended_non_core": [
+        "Lyme",
+        "Leptospirosis",
+        "Bordetella"
+      ],
       "notes": "Lyme is primary concern; two-dose initial series recommended for puppies in endemic counties"
     },
     {
       "region": "Upper Midwest (Lyme, Leptospirosis)",
-      "recommended_non_core": ["Lyme", "Leptospirosis", "Bordetella"],
+      "recommended_non_core": [
+        "Lyme",
+        "Leptospirosis",
+        "Bordetella"
+      ],
       "notes": "Similar to Northeast; expanding southward"
     },
     {
       "region": "Pacific Coast (WA, OR, CA—Lyme expansion zone)",
-      "recommended_non_core": ["Lyme", "Leptospirosis", "Bordetella"],
+      "recommended_non_core": [
+        "Lyme",
+        "Leptospirosis",
+        "Bordetella"
+      ],
       "notes": "Lyme now endemic; expansion ongoing. Tick exposure high in forested areas."
     },
     {
       "region": "South & Southwest (Leptospirosis, Bordetella)",
-      "recommended_non_core": ["Leptospirosis", "Bordetella"],
+      "recommended_non_core": [
+        "Leptospirosis",
+        "Bordetella"
+      ],
       "notes": "Lyme not endemic but expanding; Leptospirosis risk from wildlife and water exposure"
     },
     {
       "region": "Shelters & Boarding Facilities (nationwide)",
-      "recommended_non_core": ["Bordetella", "Canine Influenza"],
+      "recommended_non_core": [
+        "Bordetella",
+        "Canine Influenza"
+      ],
       "notes": "High-density environments increase respiratory disease risk"
     }
   ],
   "vaccine_adverse_events": {
     "definition": "Mild (fever, soreness) vs. Severe (anaphylaxis, collapse, autoimmune disease)",
-    "most_common": ["Mild fever", "Lethargy (24-48 hours post-vaccine)", "Local swelling at injection site"],
-    "rare_severe": ["Anaphylactic shock", "Hemolytic anemia", "Immune-mediated thrombocytopenia"],
+    "most_common": [
+      "Mild fever",
+      "Lethargy (24-48 hours post-vaccine)",
+      "Local swelling at injection site"
+    ],
+    "rare_severe": [
+      "Anaphylactic shock",
+      "Hemolytic anemia",
+      "Immune-mediated thrombocytopenia"
+    ],
     "reporting": "Report to veterinarian and consider reporting to VAERS (Veterinary Adverse Event Reporting System)"
   },
   "titer_testing_alternative": {
     "purpose": "Assess protective immunity without revaccination",
-    "vaccines_validated": ["Canine Distemper Virus (CDV)", "Canine Parvovirus (CPV)", "Canine Adenovirus-2 (CAV2)"],
+    "vaccines_validated": [
+      "Canine Distemper Virus (CDV)",
+      "Canine Parvovirus (CPV)",
+      "Canine Adenovirus-2 (CAV2)"
+    ],
     "rabies_limitation": "Titer testing NOT validated for rabies; legal requirements supersede test results in all states",
     "cost_trend": "Declining; increasingly accessible for dogs with prior adverse reactions",
     "use_cases": [

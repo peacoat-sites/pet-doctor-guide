@@ -6,7 +6,7 @@ lastmod: 2026-11-16T16:00:00Z
 draft: true
 description: "Learn the right bathing frequency for dogs with sensitive skin, plus tips for choosing gentle products and preventing irritation."
 image: "/img/heroes/4432261.jpg"
-categories: ["Grooming"]
+categories: ["Preventive Care"]
 tags: ["skin problems", "grooming"]
 author: "Pet Doctor Guide Editorial Team"
 author_slug: "editorial-team"

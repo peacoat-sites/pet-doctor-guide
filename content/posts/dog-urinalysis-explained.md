@@ -5,7 +5,7 @@ googlebot_noindex: true
 draft: false
 description: "Urinalysis results in dogs mean little alone. Vets read appearance, the dipstick, and the sediment exam together, plus how the sample was collected."
 image: "/img/heroes/5745263.jpg"
-categories: ["Diagnostics"]
+categories: ["Symptoms"]
 tags: ["diagnostics", "kidney disease"]
 slug: "dog-urinalysis-explained"
 affiliate_disclosure: true

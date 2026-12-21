@@ -1,0 +1,11 @@
+{{- $tx := site.Data.toxic_foods -}}
+<form class="h-form tx-form" onsubmit="return false" data-rows="{{ jsonify $tx.rows }}">
+  <label>Food or substance
+    <select class="tx-pick">
+      <option value="">Choose what your dog ate</option>
+      {{- range $i, $r := sort $tx.rows "food" }}<option value="{{ $r.food }}">{{ $r.food }}</option>{{ end -}}
+    </select>
+  </label>
+  <output class="tx-out" aria-live="polite"><span class="o-pay">&nbsp;</span><span class="tx-msg">Pick a food to see how serious it is and what to do.</span><span class="o-int"></span></output>
+  <p class="tx-call">Emergency? Call your vet or ASPCA Animal Poison Control at <a href="tel:18884264435">1-888-426-4435</a> (a fee may apply).</p>
+</form>
