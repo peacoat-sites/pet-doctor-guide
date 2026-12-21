@@ -19,7 +19,7 @@ Pet owners aren't imagining it. Spending on pets, pet products and related servi
 The hard part isn't the average. It's the surprise bill. A pet that needs a dental procedure or a diagnostic workup can blow past a monthly budget in one afternoon, and owners end up weighing treatment against rent. This guide covers where the money goes, what's worth paying for early, and how insurance fits in.
 
 
-<div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Pet food and treat prices have risen sharply since early 2020.</li><li style="margin:5px 0">A $70 to $150 well visit can catch problems before $1,000 to $4,000 dental bills.</li><li style="margin:5px 0">NY pet insurance averages $38/month for dogs, $23 for cats, with $500+ deductibles.</li><li style="margin:5px 0">Insurance usually excludes pre-existing conditions, so enroll while your pet is healthy.</li></ul></div>
+<div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Pet food and treat prices have risen sharply since early 2020.</li><li>A $70 to $150 well visit can catch problems before $1,000 to $4,000 dental bills.</li><li>NY pet insurance averages $38/month for dogs, $23 for cats, with $500+ deductibles.</li><li>Insurance usually excludes pre-existing conditions, so enroll while your pet is healthy.</li></ul></div>
 
 
 ## What pets actually cost right now
