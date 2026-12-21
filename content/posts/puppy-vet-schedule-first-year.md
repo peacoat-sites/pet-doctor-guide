@@ -23,7 +23,7 @@ author: "Pet Doctor Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-21T20:00:00Z
 ---
 You bring home an eight-week-old puppy on a Saturday afternoon, and by Sunday morning you're already Googling "when does my puppy need shots." That search is something nearly every new puppy owner does, and for good reason. The first year of a dog's life is medically the densest period they'll ever experience. More vaccines, more parasite prevention choices, more developmental checkpoints crammed into twelve months than at any other time. Get it right from the start, and you're protecting your dog for years. Get it wrong, and you're looking at preventable illness, legal liability with licensing, and a vet relationship built on playing catch-up.
 
@@ -47,7 +47,7 @@ The standard puppy vaccine protocol recommended by most veterinarians, and consi
 
 **12 to 16 months:** One-year boosters for DHPP and rabies. After this, your vet will recommend boosters on a 1-year or 3-year cycle depending on the specific vaccine product used.
 
-DHPP is considered a "core" vaccine, meaning it's recommended for essentially every dog regardless of lifestyle. Bordetella, leptospirosis, Lyme disease, and canine influenza are "non-core" vaccines recommended based on risk factors. Where you live and how your dog lives matters. A dog hiking in tick-heavy New England has different risks than an apartment dog in Phoenix.
+DHPP is considered a "core" vaccine, meaning it's recommended for essentially every dog regardless of lifestyle. Leptospirosis is also core for all dogs [under AAHA's 2024 update](https://www.aaha.org/newstat/publications/leptospirosis-vaccination-recommended-to-be-core-for-most-dogs/). Bordetella, Lyme disease, and canine influenza are "non-core" vaccines recommended based on risk factors. Where you live and how your dog lives matters. A dog hiking in tick-heavy New England has different risks than an apartment dog in Phoenix.
 
 ## Parasite Prevention: Starting Right From Week One
 

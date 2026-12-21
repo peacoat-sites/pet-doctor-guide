@@ -8,7 +8,7 @@ author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 date: 2026-06-28
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-21T20:00:00Z
 faqs:
  - q: "When can puppies start vaccines?"
    a: "Puppies can receive their first vaccine at 6-8 weeks of age. The series continues every 2-4 weeks until 16-20 weeks, when they've built enough immunity despite maternal antibodies."
@@ -16,10 +16,12 @@ faqs:
    a: "No. Current AAHA guidelines (2022) recommend core vaccine boosters every 3 years for healthy adults. Studies show immunity lasts at least 3 years; annual boosters are unnecessary and increase adverse event risk."
  - q: "Is Lyme vaccine safe for small breeds like Dachshunds?"
    a: "Dachshunds have the 2nd-highest adverse event rate (49.4/10,000 visits) among all breeds. If your Dachshund is in an endemic area, discuss risk vs. benefit with your vet, stagger vaccines 2 weeks apart, and monitor closely for 48-72 hours post-shot."
- - q: "What&#x2019;s the difference between 1-year and 3-year rabies vaccines?"
+ - q: "What's the difference between 1-year and 3-year rabies vaccines?"
    a: "Both provide the same protection. The difference is legal: your state law dictates how often boosters are needed. Some require annual rabies, others allow 3-year. Discuss with your vet which formulation your state allows."
  - q: "Should my senior dog get fewer vaccines?"
-   a: "Maybe. Dogs 7+ should have a pre-vaccination health screening (bloodwork + exam) before any shots. If they&#x2019;re healthy, they can continue 3-year boosters. But if they&#x2019;ve had prior vaccine reactions or have chronic illness, your vet might recommend titer testing instead."
+   a: "Maybe. Dogs 7+ should have a pre-vaccination health screening (bloodwork + exam) before any shots. If they're healthy, they can continue 3-year boosters. But if they've had prior vaccine reactions or have chronic illness, your vet might recommend titer testing instead."
+ - q: "How often do dogs need rabies vaccines?"
+   a: "Most dogs need a first rabies shot at about 3 months of age, a booster one year later, and then a booster every one or three years, depending on the vaccine's label and the law where you live."
 categories: ["Preventive Care"]
 keywords: ["dog vaccination schedule", "puppy shots", "vaccine boosters", "breed-specific vaccine risk", "senior dog vaccines"]
 featured_depth: true
@@ -35,7 +37,7 @@ This guide reflects what we actually know now, not what clinic handouts from 201
 | Vaccine | Puppy Schedule | Adult Schedule | Booster Frequency | Notes |
 | --- | --- | --- | --- | --- |
 | DHPP (core) | 6, 10, 14, 18 weeks; final dose after 16 weeks | Starting dose + 1 booster | Every 3 years | Immunity lasts 3+ years after initial series |
-| Rabies (core) | 16+ weeks | Per initial series | 1-year or 3-year per state law | State law governs frequency |
+| Rabies (core) | One dose at 3 months or older; state law sets the deadline | Booster 1 year after the first shot | Every 1 or 3 years, per vaccine label and state law | State law governs frequency |
 | Bordetella (non-core) | Single intranasal or two injectable doses 2-4 weeks apart | Single intranasal or injectable | Annual or before boarding | For dogs in boarding, daycare, training, dog parks |
 | Lyme (non-core) | Two doses 8 and 12 weeks or starting 12+ weeks | Starting at 12+ weeks | Annual | Risk-benefit varies by breed; high adverse event rate in Dachshunds (21.3/10,000) |
 | Leptospirosis (core) | Two doses at 8 and 12 weeks | Starting at 12+ weeks | Annual | Shorter immunity duration (12-18 months); use 4-serovar vaccines when possible |
@@ -50,7 +52,7 @@ Here's the core schedule, this is what every puppy gets:
 
 The spacing matters. Spacing vaccines 2-4 weeks apart, especially non-core vaccines separately from core, measurably reduces reactions.
 
-### First-Person Example: Why Timing Matters
+### Example: a late start
 
 For example, a rescue mixed breed might start her series late at 12 weeks instead of 6. The first dose could be DPV alone, the second full DHPP, and the third DHPP plus rabies. Because of the late start, the series could be extended to 20 weeks to be safe. When a titer is checked at 2 years, dogs in this situation can still show solid parvovirus and distemper immunity despite starting behind. The lesson: spacing and finishing past 16 weeks works. Missing the "perfect" 6-week start isn't a death sentence.
 
@@ -71,6 +73,17 @@ Senior dogs need a pre-vaccination workup: physical exam plus baseline bloodwork
 For a healthy senior: continue 3-year DHPP boosters. Rabies per state law.
 
 For a senior with health concerns (arthritis, early kidney disease, history of vaccine reactions): talk to your vet about titer testing instead of automatic boosters. It's more expensive upfront ($40-80 per test) but avoids unnecessary shots and the small risk of adverse reactions.
+
+## How often do dogs need rabies vaccines?
+
+Most dogs need a first rabies shot at about 3 months of age, a booster one year later, and then a booster every one or three years, depending on the vaccine's label and the law where you live.
+
+- **First shot:** [AAHA's rabies guidance](https://www.aaha.org/resources/2022-aaha-canine-vaccination-guidelines/rabies/) says licensed products are labeled for puppies 3 months and older.
+- **One-year booster:** AAHA recommends it for every dog, whichever product was used and however old the dog was at the first shot.
+- **After that:** a 3-year vaccine lets most dogs go three years between shots, but some states, counties and cities still require yearly boosters.
+- **If you are overdue:** call your vet. State or local rules decide how a late booster is handled.
+
+Look up your state's interval in our table of [rabies vaccine laws by state](/rabies-vaccine-laws-by-state/), then confirm the local rule with your vet or county animal control office.
 
 ## Non-Core Vaccines: Lifestyle Decides
 
@@ -96,9 +109,9 @@ But here's the catch: Dachshunds have the 2nd-highest adverse event rate (49.4/1
 
 Large breeds (Labs, Goldens, German Shepherds) don't have elevated reaction rates. Standard protocol.
 
-### Leptospirosis: Now Core (2022 Update)
+### Leptospirosis: Now Core (2024 Update)
 
-This is one of the bigger changes. Leptospirosis is now considered core for most dogs, water exposure, wildlife carriers (raccoons, skunks), it's everywhere. If your dog drinks from streams or puddles, or you live near water, they need it.
+This is one of the bigger changes. AAHA has recommended the [leptospirosis vaccine](/leptospirosis-dog-vaccine/) as core for all dogs [since its 2024 update](https://www.aaha.org/newstat/publications/leptospirosis-vaccination-recommended-to-be-core-for-most-dogs/). Wildlife such as raccoons and skunks carry the bacteria, and dogs that drink from streams or puddles face the highest risk.
 
 Schedule: two doses at 8 and 12 weeks (puppies) or starting at 12+ weeks (adults).
 

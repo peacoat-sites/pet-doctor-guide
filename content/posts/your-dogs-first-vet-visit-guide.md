@@ -11,7 +11,7 @@ author: "Pet Doctor Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-07-07
+lastmod: 2026-12-21T20:00:00Z
 draft: true
 ---
 That first vet visit can feel overwhelming, especially with a squirmy puppy or a nervous rescue dog. But knowing what to expect makes the whole thing easier for both of you.
@@ -55,7 +55,7 @@ Depending on your dog's age and what they've had before, the vet may start or co
 - **Rabies:** Required by law in most states
 - **Bordetella (kennel cough):** If your dog goes to dog parks, boarding, or grooming
 
-Non-core vaccines like Lyme, leptospirosis, and influenza depend on where you live and your dog's lifestyle.
+Leptospirosis is core for all dogs under AAHA's 2024 update. Non-core vaccines like Lyme and influenza depend on where you live and your dog's lifestyle.
 
 The vet will also discuss [heartworm prevention](/dog-heartworm-prevention-guide/) and flea/tick control. These aren't optional in most of the US, they're standard preventive care, and skipping them gets expensive fast.
 

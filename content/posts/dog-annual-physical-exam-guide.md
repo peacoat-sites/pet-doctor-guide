@@ -24,7 +24,7 @@ author: "Pet Doctor Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-21T20:00:00Z
 ---
 Most dog owners walk into the annual exam thinking it's basically a formality: the vet listens to the heart, gives a few shots, and everyone goes home. I thought the same thing for years, honestly. What surprised me when I started working in clinical practice was just how much gets caught in those 20-30 minutes that owners had no idea about. Heart murmurs in seemingly healthy 4-year-olds. Early kidney disease in dogs showing zero symptoms. Dental disease so advanced in a dog whose owner thought "bad breath is just a dog thing" that three teeth had to come out that same week. The annual physical isn't a formality. It's often the only safety net your dog has.
 
@@ -63,7 +63,7 @@ If your dog is on long-term medications like NSAIDs, phenobarbital, or cyclospor
 | Rabies (Core) | Virtually every dog | Per local law; typically every 1-3 years |
 | DAP - Distemper, Adenovirus, Parvovirus (Core) | Virtually every dog | Every 3 years after initial series |
 | Bordetella (Non-Core) | Dogs attending parks, boarding, grooming | As recommended by lifestyle risk |
-| Leptospirosis (Non-Core) | Dogs in high-risk areas | Annually (shorter immunity duration) |
+| Leptospirosis (Core since 2024) | All dogs | Annually (shorter immunity duration) |
 | Lyme Disease (Non-Core) | Dogs in tick-heavy regions | As recommended by lifestyle risk |
 | Canine Influenza (Non-Core) | Dogs attending parks, boarding, grooming | As recommended by lifestyle risk |
 
@@ -71,7 +71,7 @@ Vaccines at the annual visit aren't automatically given every year anymore, and 
 
 **Core vaccines** (recommended for virtually every dog): Rabies, DAP (distemper, adenovirus, parvovirus). After the initial puppy series and one-year boosters, DAP is often given every 3 years in adult dogs.
 
-**Non-core vaccines** (given based on risk): Bordetella (kennel cough), leptospirosis, Lyme disease, canine influenza. If your dog goes to dog parks, boarding facilities, grooming salons, or hiking in tick-heavy areas, these become much more relevant. Leptospirosis in particular is recommended annually because immunity duration is shorter.
+**Non-core vaccines** (given based on risk): Bordetella (kennel cough), Lyme disease, canine influenza. If your dog goes to dog parks, boarding facilities, grooming salons, or hiking in tick-heavy areas, these become much more relevant. Leptospirosis became a core vaccine for all dogs in AAHA's 2024 update and is given annually because immunity duration is shorter.
 
 Ask your vet directly: "Which of these does my dog's actual lifestyle warrant?" You're entitled to that conversation. Clinics that have earned [AAHA hospital accreditation](https://www.aaha.org/) are held to standards that include individualized vaccination protocols, so that's a good marker if you're evaluating a new practice.
 
