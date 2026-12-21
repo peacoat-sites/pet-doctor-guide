@@ -1,7 +1,6 @@
 ---
 title: "Dog Ear Hematoma: When Surgery Is Needed and the Alternatives"
 date: 2026-07-21T18:45:46.518447+00:00
-googlebot_noindex: true
 lastmod: 2026-11-16T16:00:00Z
 draft: false
 description: "Learn how vets treat dog ear hematomas, from surgical drainage to non-invasive options, and what to expect during recovery."

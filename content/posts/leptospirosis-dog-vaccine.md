@@ -1,7 +1,6 @@
 ---
 title: "Does Your Dog Need a Leptospirosis Vaccine?"
 date: 2026-06-29T19:17:43.340812+00:00
-googlebot_noindex: true
 draft: false
 description: "The lepto vaccine for dogs is non-core, so it depends on risk. Learn who needs it, the two-dose schedule, and how safe newer vaccines are."
 image: "/img/heroes/7904450.jpg"

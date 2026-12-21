@@ -1,7 +1,6 @@
 ---
 title: "Urinalysis Test Results Meaning in Dogs: What They Show"
 date: 2026-05-18T17:03:13.480607+00:00
-googlebot_noindex: true
 draft: false
 description: "Urinalysis results in dogs mean little alone. Vets read appearance, the dipstick, and the sediment exam together, plus how the sample was collected."
 image: "/img/heroes/5745263.jpg"

@@ -1,7 +1,6 @@
 ---
 title: "Mange Types in Dogs and Treatment Options Explained"
 date: 2026-08-07T18:06:09.458522+00:00
-googlebot_noindex: true
 lastmod: 2026-12-14T16:00:00Z
 draft: false
 description: "Dogs get two main types of mange, sarcoptic (contagious) and demodectic (not contagious), and treatment differs for each. See signs and options."

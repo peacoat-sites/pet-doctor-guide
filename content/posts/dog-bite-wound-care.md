@@ -1,7 +1,6 @@
 ---
 title: "How to Clean and Treat a Dog Bite Wound"
 date: 2026-05-27T09:37:55.838990+00:00
-googlebot_noindex: true
 draft: false
 description: "Learn how to properly clean and treat a dog bite wound at home, when to seek medical care, and how to reduce the risk of infection and complications."
 image: "/img/heroes/6519904.jpg"

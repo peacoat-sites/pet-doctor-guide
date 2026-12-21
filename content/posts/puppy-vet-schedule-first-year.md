@@ -1,7 +1,6 @@
 ---
 title: "Your Puppy's First Year Vet Visits: The Complete Schedule"
 date: 2026-05-22T01:53:57.162204+00:00
-googlebot_noindex: true
 draft: false
 description: "Help your puppy thrive with our complete first-year vet schedule guide. Learn which vaccines, checkups, and treatments your pup needs and when to book them."
 image: "/img/heroes/37173533.jpg"

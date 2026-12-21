@@ -1,7 +1,6 @@
 ---
 title: "High White Blood Cell Count in Dogs: Causes and What to Do"
 date: 2026-07-14T18:21:25.555231+00:00
-googlebot_noindex: true
 lastmod: 2026-11-16T16:00:00Z
 draft: false
 description: "A high white blood cell count in dogs can come from infection, stress, steroids or inflammation. The differential shows the cause and how urgent it is."

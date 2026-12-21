@@ -1,7 +1,6 @@
 ---
 title: "How Much Chocolate Is Toxic to Dogs? Dose by Weight and Type"
 date: 2026-07-10T18:49:01.314734+00:00
-googlebot_noindex: true
 lastmod: 2026-12-14T16:00:00Z
 draft: false
 description: "Toxic chocolate doses depend on your dog's weight and the chocolate type. See theobromine levels, worked examples, and what to do if your dog ate chocolate."

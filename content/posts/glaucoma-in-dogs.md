@@ -1,7 +1,6 @@
 ---
 title: "How to Treat Glaucoma in Dogs and Protect Their Vision"
 date: 2026-07-24T18:51:58.503174+00:00
-googlebot_noindex: true
 lastmod: 2026-12-14T16:00:00Z
 draft: false
 description: "Glaucoma in dogs is treated by lowering eye pressure with drops, oral medication or surgery, depending on remaining vision. See signs, costs and urgency."
