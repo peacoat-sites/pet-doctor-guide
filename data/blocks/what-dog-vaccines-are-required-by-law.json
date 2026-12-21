@@ -1,0 +1,17 @@
+{
+ "steps": {
+  "title": "Get your dog legally compliant",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "watch": {
+   "1": "What goes wrong: moving states and assuming the old rules carry over, using a rabies certificate that doesn't list the vaccine duration, or letting the license lapse while the vaccine is current (or the reverse).",
+   "2": "Don't self-administer rabies vaccines for a legal certificate, and don't guess at an exemption."
+  }
+ }
+}
