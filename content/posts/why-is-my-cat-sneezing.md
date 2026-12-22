@@ -2,7 +2,7 @@
 title: "When to Worry About Cat Sneezing and What Causes It"
 date: 2026-11-16T15:59:48.608050+00:00
 draft: false
-description: "Cat sneezing is a concern when it lasts several days or comes with colored discharge, poor appetite or lethargy. See causes and when to call the vet."
+description: "Cat sneezing is worth worrying about after several days, or with colored discharge, poor appetite, lethargy or mouth breathing. See the timeline."
 image: "/img/heroes/24821709.jpg"
 categories: ["Symptoms"]
 tags: ["respiratory problems", "cat health", "dental care"]
@@ -23,7 +23,9 @@ faqs:
     a: "Eye involvement alongside sneezing strongly suggests feline herpesvirus, which has a known affinity for ocular tissue. Conjunctivitis, eye discharge, or squinting paired with sneezing means you should see a vet within 24-48 hours. Herpetic eye disease can cause corneal ulceration if left untreated."
   - q: "How do I know if my cat has a nasal foreign body?"
     a: "Sudden onset of intense sneezing, especially if it starts after your cat was outside or in a dusty area, with discharge from only one nostril is the classic pattern. Cats sometimes inhale grass blades or plant material. This needs a vet visit the same day if sneezing is violent and persistent, because foreign bodies don't resolve on their own and can cause serious secondary infection."
-lastmod: 2026-12-14T16:00:00Z
+  - q: "How long does a cat's sneezing from a cold usually last?"
+    a: "Many mild upper respiratory infections resolve in 7 to 10 days. Cats with feline herpesvirus may sneeze again during stress or illness, and sneezing that lasts beyond 2 to 3 weeks needs a vet workup."
+lastmod: 2026-12-22T16:00:00Z
 ---
 
 **A cat's sneezing is worth worrying about when it continues for several days, comes with eye or nose discharge, or is paired with not eating, lethargy or mouth breathing.** An occasional sneeze with no discharge and normal eating can be watched at home for 5 to 7 days. Yellow or green discharge calls for a vet visit within 24 to 48 hours, and mouth breathing or refusing food is a same-day problem. Kittens and senior cats need a lower threshold for a visit than healthy adults.
@@ -31,6 +33,26 @@ lastmod: 2026-12-14T16:00:00Z
 The rest of the article covers the main causes, including upper respiratory infections, household irritants, dental disease and nasal polyps. It also gives an urgency table, explains what a workup for chronic sneezing involves, and lists supportive care for mild cases at home.
 
 <div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Most cat sneezing is caused by upper respiratory infections (URIs), and many mild cases resolve in 7-10 days.</li><li>Yellow or green nasal discharge, eye involvement, or loss of appetite means a vet visit shouldn't wait past 24-48 hours.</li><li>Chronic sneezing (lasting more than 2-3 weeks) warrants a full workup, rhinoscopy and imaging may be needed to rule out polyps or nasal tumors.</li><li>Feline herpesvirus (FHV-1) is the single most common cause of recurrent sneezing in cats, and it's not curable, but it is manageable.</li><li>Household irritants (candles, cleaning sprays, plug-in air fresheners) cause sneezing more often than most owners realize, and they're easy to rule out.</li></ul></div>
+
+## How long is too long for a cat to sneeze?
+
+A cat that sneezes now and then, with no discharge and a normal appetite, can be watched at home for 5 to 7 days. Sneezing that goes beyond that, or that comes with other signs, is the point to call the vet.
+
+**A rough timeline**
+
+- **Days 1 to 3:** Remove possible irritants such as scented candles, plug-in air fresheners, aerosol sprays, smoke or dusty litter. If sneezing improves within a few days, an irritant was likely the cause.
+- **Days 5 to 7:** Occasional sneezing with no discharge is still reasonable to monitor. Many mild upper respiratory infections clear in 7 to 10 days.
+- **Beyond 10 days, or any worsening:** Book a vet visit, especially if discharge turns yellow or green, which calls for a visit within 24 to 48 hours.
+- **More than 2 to 3 weeks:** Chronic sneezing needs a full workup, which may include rhinoscopy and imaging.
+
+**Do not wait on the timeline if there is:**
+
+- Mouth breathing, lethargy or refusing food (same-day problem)
+- No eating for more than 24 to 36 hours
+- Blood from the nose, even once (vet within 24 hours)
+- A kitten under 8 weeks old with any symptoms (same-day)
+
+Kittens and senior cats should see the vet sooner than healthy adults.
 
 ## The Most Likely Culprit: Upper Respiratory Infections
 

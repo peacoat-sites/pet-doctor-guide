@@ -1,9 +1,9 @@
 ---
 title: "Pancreatitis Diet for Dogs: Foods to Feed and Avoid"
 date: 2026-07-20T19:14:04.139767+00:00
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-22T16:00:00Z
 draft: false
-description: "Learn which foods are safe for dogs with pancreatitis and how to manage their diet to prevent flare-ups and support recovery."
+description: "Foods to avoid for dogs with pancreatitis: high-fat table scraps, fatty chews and treats, and misleading 'light' foods. Learn the fat limits that matter."
 image: "/img/heroes/3860309.jpg"
 categories: ["Common Conditions"]
 tags: ["digestive problems", "pet nutrition", "dog health"]
@@ -24,6 +24,8 @@ faqs:
     a: "Plain canned pumpkin (not pie filling) is a low-fat, high-fiber option that many GI vets recommend in small amounts for digestive support. Sweet potato is generally fine too, given in moderation, baked plain. Neither is high in fat. Just don't add butter, oil, or any seasoning."
   - q: "Should I give my dog probiotics if they have pancreatitis?"
     a: "Probiotics are a reasonable supportive measure, and there's some evidence they support gut barrier function during GI illness, but they should not be expected to prevent pancreatitis flares on their own. A product like Purina Fortiflora (the one consistently studied in dogs, about $30 for a 30-count box) is fine to use under vet guidance, but it's an adjunct, not a treatment."
+  - q: "Are treats and chews safe for dogs with pancreatitis?"
+    a: "Only if the fat content is known and low. Some dental chews contain around 20% fat, and large amounts of training treats can also trigger a flare. If a treat bag does not list fat content, skip it or ask the manufacturer."
 ---
 
 Most dog owners have heard "keep the fat low" when it comes to pancreatitis, and they leave the vet's office thinking that's the whole story. It's not. The diet piece is more complicated, more individualized, and more important than that one-liner suggests.
@@ -43,6 +45,23 @@ Fat content should be below 10% on a dry matter basis for dogs with a documented
 To find dry matter fat, take the guaranteed analysis on the bag, subtract the moisture percentage from 100, then divide the stated fat percentage by that number and multiply by 100. It's tedious. But it's the actual number that matters, not the marketing language on the front of the bag.
 
 A few commercial foods that consistently come up in low-fat feeding: Royal Canin Gastrointestinal Low Fat (around 7% fat on a dry matter basis), Hill's i/d Low Fat, and Purina Pro Plan EN Gastroenteric Low Fat. These are prescription diets, so you'll need your vet on board, which is reasonable given the stakes. Over-the-counter options like Natural Balance Fat Dog or Merrick Grain Free Chicken are sometimes recommended, but check the math yourself every time a formula changes, because manufacturers quietly reformulate.
+
+## What foods should dogs with pancreatitis avoid?
+
+Dogs with pancreatitis should avoid high-fat foods first and foremost, including table scraps, greasy leftovers, and any food or treat with more than about 10% fat on a dry matter basis. Fat can come from sources owners often overlook.
+
+**Foods and items to avoid:**
+
+- **Table scraps and fatty leftovers**, including butter from a dropped piece of toast
+- **Dental chews with high fat content**, since some contain around 20% fat
+- **Commercial training treats**, especially when given in large quantities
+- **Any treat with no fat percentage listed**, which should be skipped unless the manufacturer can confirm the number
+- **"Light" or "weight management" foods that have not been checked**, because some still run about 14% fat on a dry matter basis
+- **Fish oil, unless a vet approves it**, because it adds fat and the research for pancreatitis is mixed
+
+Meal size matters too. Large twice-daily meals put more demand on the pancreas than 3-4 small meals.
+
+For chronic cases and Miniature Schnauzers, aim for 8-10% fat or lower on a dry matter basis. Check the label math every time, since manufacturers can reformulate. A vet can help choose a suitable diet for an individual dog.
 
 ## Frequency and Portions: The Underrated Variable
 
