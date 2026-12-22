@@ -50,17 +50,6 @@ Ask your vet to walk you through the estimate in tiers: what's included in the b
 
 ## How to Compare Estimates Without Getting It Wrong
 
-| Line Item | What to Ask |
-|---|---|
-| Pre-anesthetic bloodwork | Included, optional, or required? What panel? |
-| IV catheter and fluids | Included? (Should be standard for any anesthesia.) |
-| Anesthesia monitoring | Who monitors? Tech or automated only? |
-| Dental radiographs | Full mouth, or just problem areas? Included or per image? |
-| Scaling and polishing | Above and below gumline? Both included? |
-| Extractions | Per tooth? Flat fee? Simple vs. surgical rate? |
-| Post-operative pain medication | Included or billed separately? |
-| Fluoride treatment or sealant | Optional add-on? |
-
 If you're getting quotes from multiple clinics, you need to compare apples to apples. Here's a simple breakdown of what to look for:
 
 | Line Item | What to Ask |

@@ -47,7 +47,7 @@ Why are dogs uniquely sensitive? Humans, cats, and most other mammals don't rele
 
 This is where I want to slow down, because the public conversation about xylitol is still largely stuck on "sugar-free gum," and that framing is dangerously outdated.
 
-The shift happened gradually over the last several years as xylitol became a popular sugar substitute marketed as beneficial for [dental health](/small-breed-dental-health-dogs/). As of 2026, you'll find it in:
+The shift happened gradually over the last several years as xylitol became a popular sugar substitute marketed as beneficial for [dental health](/dog-breed-lifespan-health/). As of 2026, you'll find it in:
 
 **Sugar-free gum**: Still the most concentrated source. Some brands pack 0.3 to 0.4 grams of xylitol per piece. A standard pack of 15 pieces could contain enough to hospitalize a large dog.
 

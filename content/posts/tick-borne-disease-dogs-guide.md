@@ -27,7 +27,7 @@ faqs:
     a: "For dogs in endemic areas with regular outdoor exposure, yes, I think it's worth it. The vaccine (currently available as Nobivac Lyme or Recombitek Lyme) significantly reduces the risk of clinical Lyme disease. It won't protect against other tick-borne diseases, and it doesn't replace tick preventives, but stacking protections is always smarter than relying on one layer alone."
 ---
 
-Roughly 300,000 dogs in the United States test positive for [Lyme disease](/lyme-disease-dogs-symptoms/) every year. That number comes from Companion Animal Parasite Council data, and it represents only the cases that get tested and reported. The actual infection rate is almost certainly higher, because plenty of dogs with tick-borne disease look fine for weeks or months before anything goes wrong.
+Roughly 300,000 dogs in the United States test positive for [Lyme disease](/) every year. That number comes from Companion Animal Parasite Council data, and it represents only the cases that get tested and reported. The actual infection rate is almost certainly higher, because plenty of dogs with tick-borne disease look fine for weeks or months before anything goes wrong.
 
 Most articles on this topic spend too much time listing tick species and not enough time telling you what to actually do when your dog has been exposed, when to panic, and when to wait. Let's fix that.
 
@@ -89,7 +89,7 @@ For confirmatory testing (titers, PCR), your vet may send to a reference lab. Ad
 
 Doxycycline, the first-line treatment for most tick-borne diseases, is inexpensive. A month's course for a 60-pound dog runs roughly $25-$40 generic. What drives costs up is everything else: the exam, the bloodwork, hospitalization if the dog deteriorates, IV fluids. A straightforward Lyme case diagnosed early might total $200-$350 start to finish. An ehrlichiosis case caught late with hospitalization? Realistically $800-$2,000+. The prevention math is not complicated.
 
-On prevention: the current options are genuinely good. Isoxazoline-class oral preventives (Bravecto, Nexgard, Simparica) kill ticks before the attachment time needed to transmit most pathogens. Bravecto lasts 12 weeks per dose; Nexgard and Simparica are monthly. Topicals like Frontline Plus or K9 Advantix II remain options but require intact, dry skin to work consistently. There's also the Lyme vaccine (two-dose initial series, annual booster), which I'd recommend for any dog with regular outdoor exposure in endemic areas, it's not a replacement for [tick prevention](/flea-tick-prevention-dogs/), but it's a solid additional layer.
+On prevention: the current options are genuinely good. Isoxazoline-class oral preventives (Bravecto, Nexgard, Simparica) kill ticks before the attachment time needed to transmit most pathogens. Bravecto lasts 12 weeks per dose; Nexgard and Simparica are monthly. Topicals like Frontline Plus or K9 Advantix II remain options but require intact, dry skin to work consistently. There's also the Lyme vaccine (two-dose initial series, annual booster), which I'd recommend for any dog with regular outdoor exposure in endemic areas, it's not a replacement for [tick prevention](/), but it's a solid additional layer.
 
 A common mistake is assuming the Lyme vaccine means tick preventive use can be relaxed. That's wrong. The vaccine doesn't cover Anaplasmosis, Ehrlichiosis, or RMSF.
 

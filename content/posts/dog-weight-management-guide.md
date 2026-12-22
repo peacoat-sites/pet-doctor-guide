@@ -62,7 +62,7 @@ Before you start cutting calories, you need to figure out why your dog is gainin
 
 **Overfeeding:** The feeding guidelines on commercial dog food bags are notoriously generous. They're written to sell food, and most healthy adult dogs need 10 to 25% fewer calories than those guidelines suggest. Treats are also a sneaky source of excess calories. A single medium Milk-Bone for a small dog can account for 10% of their daily calorie allowance.
 
-**Wrong food type:** Foods marketed as "premium" or "high protein" aren't always lower calorie. Some grain-free diets are actually calorie-dense. [Read the label](/pet-food-ingredients-guide/).
+**Wrong food type:** Foods marketed as "premium" or "high protein" aren't always lower calorie. Some grain-free diets are actually calorie-dense. [Read the label](/petflation-how-pet-owners-are-managing-rising-vet-and-food-costs/).
 
 **Medical causes:** Hypothyroidism in dogs can cause weight gain even when calorie intake is normal. Dogs with hypothyroidism often also show lethargy, hair loss, and cold intolerance. Cushing's disease is another hormonal condition that causes fat redistribution and a pot-bellied appearance. If your dog is gaining weight despite normal eating habits and activity, ask your vet about bloodwork to check thyroid levels and rule out metabolic disease before assuming it's purely a diet problem.
 
@@ -109,10 +109,6 @@ You might also consider a quality joint supplement if your overweight dog is alr
 
 Weight management is one of the few things you can do for your dog that has a measurable, meaningful impact on both how long they live and how good those years feel. It's not glamorous. It involves saying no to the begging face and actually measuring food every single day. The change is real and it's worth the effort. Your dog can't make these choices for himself. You're the one who can.
 
-## Sources
-
-- [Son Tuyen Dinh](https://www.pexels.com/@son-tuyen-dinh-1298468817)
-
 *Photo: [Son Tuyen Dinh](https://www.pexels.com/@son-tuyen-dinh-1298468817) via Pexels*
 
 ---
@@ -127,4 +123,3 @@ Weight management is one of the few things you can do for your dog that has a me
 
 - **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
 - **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.
-

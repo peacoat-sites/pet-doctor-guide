@@ -66,11 +66,11 @@ Grade I: Watch and wait, almost always. Weight management. Avoid activities that
 
 Grade II: Genuinely case-by-case. A young, active dog whose patella luxates frequently and causes noticeable lameness is a different conversation than a 9-year-old who occasionally skips a step. I lean toward conservative management first unless there's clear pain or worsening trajectory.
 
-Grades III and IV: Surgery is typically the recommendation, and in most cases, it's the right one. Untreated high-grade luxation causes abnormal loading, accelerates cartilage wear, and increases the risk of [cranial cruciate ligament (CCL) tears](/torn-acl-in-dogs-treatment/). That's a much bigger, more expensive surgery.
+Grades III and IV: Surgery is typically the recommendation, and in most cases, it's the right one. Untreated high-grade luxation causes abnormal loading, accelerates cartilage wear, and increases the risk of [cranial cruciate ligament (CCL) tears](/signs-of-arthritis-in-dogs/). That's a much bigger, more expensive surgery.
 
 Delaying Grade III surgery for months risks a secondary CCL tear, which can turn a $2,500 patella repair into a $5,500 TPLO. Dogs on medications like Galliprant may appear to manage well while progressive damage occurs.
 
-Marco → Owner delayed patella surgery, opted for pain management at Grade III → Partial CCL tear at month seven, [full TPLO required](/torn-acl-in-dogs-treatment/), total cost approximately $5,800 versus the original $2,200 patella surgery quote.
+Marco → Owner delayed patella surgery, opted for pain management at Grade III → Partial CCL tear at month seven, [full TPLO required](/signs-of-arthritis-in-dogs/), total cost approximately $5,800 versus the original $2,200 patella surgery quote.
 
 ---
 

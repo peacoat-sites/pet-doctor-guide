@@ -11,40 +11,21 @@
       <label style="display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;color:var(--muted)">Weight
         <div style="display:flex;gap:6px">
           <input id="pc-weight" type="number" min="0.5" max="200" step="0.5" value="20" style="flex:1;padding:12px 13px;border:1.5px solid var(--border-strong);border-radius:10px;font-size:16px;color:var(--text);background:var(--surface);box-sizing:border-box;font-family:inherit;transition:border-color .15s,box-shadow .15s" onfocus="this.style.borderColor='var(--accent)';this.style.boxShadow='0 0 0 3px color-mix(in srgb,var(--accent) 20%,transparent)'" onblur="this.style.borderColor='var(--border-strong)';this.style.boxShadow='none'">
-          <select id="pc-unit" style="padding:12px 10px;border:1.5px solid var(--border-strong);border-radius:10px;font-size:14px;color:var(--text);background:var(--surface);font-family:inherit">
+          <select id="pc-unit" aria-label="Weight unit" style="padding:12px 10px;border:1.5px solid var(--border-strong);border-radius:10px;font-size:14px;color:var(--text);background:var(--surface);font-family:inherit">
             <option value="lbs">lbs</option>
             <option value="kg">kg</option>
           </select>
         </div>
       </label>
       <label style="display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;color:var(--muted)">Life Stage
-        <select id="pc-stage" style="width:100%;padding:12px 13px;border:1.5px solid var(--border-strong);border-radius:10px;font-size:16px;color:var(--text);background:var(--surface);box-sizing:border-box;font-family:inherit">
-          <option value="2.0">Puppy / Kitten (&lt;1 yr)</option>
-          <option value="1.0" selected>Adult (1-7 yr)</option>
-          <option value="0.8">Senior (7+ yr)</option>
-        </select>
-      </label>
-      <label style="display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;color:var(--muted)">Activity Level
-        <select id="pc-activity" style="width:100%;padding:12px 13px;border:1.5px solid var(--border-strong);border-radius:10px;font-size:16px;color:var(--text);background:var(--surface);box-sizing:border-box;font-family:inherit">
-          <option value="1.2">Sedentary (indoor/lap)</option>
-          <option value="1.4">Low active</option>
-          <option value="1.6" selected>Moderately active</option>
-          <option value="1.8">Active</option>
-          <option value="3.0">Working / Athletic</option>
-        </select>
-      </label>
-      <label style="display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;color:var(--muted)">Reproductive Status
-        <select id="pc-repro" style="width:100%;padding:12px 13px;border:1.5px solid var(--border-strong);border-radius:10px;font-size:16px;color:var(--text);background:var(--surface);box-sizing:border-box;font-family:inherit">
-          <option value="1.0">Intact</option>
-          <option value="0.85" selected>Neutered / Spayed</option>
-        </select>
+        <select id="pc-stage" style="width:100%;padding:12px 13px;border:1.5px solid var(--border-strong);border-radius:10px;font-size:16px;color:var(--text);background:var(--surface);box-sizing:border-box;font-family:inherit"></select>
       </label>
     </div>
     <button onclick="pcCalc()" style="margin-top:18px;width:100%;padding:13px;background:var(--accent);color:#fff;border:none;border-radius:10px;font-size:16px;font-weight:700;cursor:pointer;font-family:inherit">Calculate Daily Calories</button>
     <div id="pc-results" style="display:none;margin-top:4px">
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:20px">
         <div style="background:var(--surface2);border-radius:12px;padding:14px 16px;text-align:center">
-          <span style="display:block;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)">RER (kcal/day)</span>
+          <span style="display:block;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)">Resting need (kcal/day)</span>
           <span id="pc-rer" style="display:block;font-size:1.7rem;font-weight:800;color:var(--accent);line-height:1.15;margin:2px 0">-</span>
         </div>
         <div style="background:var(--surface2);border-radius:12px;padding:14px 16px;text-align:center">
@@ -62,31 +43,36 @@
         </div>
       </div>
       <div id="pc-callout" style="margin-top:16px;padding:14px 18px;border-radius:12px;background:color-mix(in srgb,var(--accent) 10%,#fff);border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);font-size:.95rem;line-height:1.5"></div>
-      <p style="margin:16px 0 0;font-size:12px;color:var(--stone)">These are estimates. Food caloric density varies widely - check your food's label. Adjust by 10-15% based on your pet's weight trend. Consult your vet for medical conditions.</p>
+      <p style="margin:16px 0 0;font-size:12px;color:var(--stone)">Life stage factors come from the <a href="https://www.merckvetmanual.com/multimedia/table/daily-maintenance-energy-requirements-for-dogs-and-cats" rel="noopener" target="_blank">Merck Veterinary Manual</a>. They are starting points: check your food's label for its calories, weigh your pet every few weeks and adjust. Working dogs need more, and a sick, pregnant or overweight pet needs a plan from your vet.</p>
     </div>
   </div>
 </div>
 <script>
-function pcCalc(){
-  var wt=parseFloat(document.getElementById('pc-weight').value)||20;
-  var unit=document.getElementById('pc-unit').value;
-  var stageEl=document.getElementById('pc-stage');
-  var stage=parseFloat(stageEl.value);
-  var stageTxt=stageEl.options[stageEl.selectedIndex].text;
-  var activity=parseFloat(document.getElementById('pc-activity').value);
-  var repro=parseFloat(document.getElementById('pc-repro').value);
-  var kg=unit==='lbs'?wt*0.453592:wt;
-  var rer=Math.round(70*Math.pow(kg,0.75));
-  var daily=Math.round(rer*stage*activity*repro);
-  var mealsPerDay=stage===2.0?3:2;
-  var perMeal=Math.round(daily/mealsPerDay);
-  var cups=(daily/360).toFixed(1);
-  document.getElementById('pc-rer').textContent=rer+' kcal';
-  document.getElementById('pc-daily').textContent=daily+' kcal';
-  document.getElementById('pc-meal').textContent=perMeal+' kcal';
-  document.getElementById('pc-meals-note').textContent=mealsPerDay+' meals/day';
-  document.getElementById('pc-cups').textContent=cups+' cups';
-  document.getElementById('pc-callout').innerHTML='For a <strong>'+wt+' '+unit+'</strong> pet at <strong>'+stageTxt.split('(')[0].trim()+'</strong>: RER=<strong>'+rer+' kcal</strong> x multipliers=<strong>'+daily+' kcal/day</strong>. Split into '+mealsPerDay+' meals = '+perMeal+' kcal each. At 360 kcal/cup = <strong>'+cups+' cups/day</strong>.';
-  document.getElementById('pc-results').style.display='block';
-}
+(function(){
+  var F={dog:[['Adult, spayed or neutered',1.6],['Adult, intact',1.8],['Adult, gains weight easily',1.4],['Puppy under 4 months',3],['Puppy over 4 months',2]],
+         cat:[['Adult, spayed or neutered',1.2],['Adult, intact',1.4],['Adult, gains weight easily',1],['Kitten',2.5]]};
+  var $=function(id){return document.getElementById(id);};
+  function fill(){
+    $('pc-stage').innerHTML=F[$('pc-type').value].map(function(o){return '<option value="'+o[1]+'">'+o[0]+'</option>';}).join('');
+  }
+  window.pcCalc=function(){
+    var wt=parseFloat($('pc-weight').value), unit=$('pc-unit').value, co=$('pc-callout'), type=$('pc-type').value;
+    $('pc-results').style.display='block';
+    if(!(wt>0)){
+      ['pc-rer','pc-daily','pc-meal','pc-cups'].forEach(function(i){$(i).textContent='-';}); $('pc-meals-note').textContent='';
+      co.textContent='Enter a weight above 0.'; return;
+    }
+    var st=$('pc-stage'), factor=parseFloat(st.value), name=st.options[st.selectedIndex].text;
+    var kg=unit==='lbs'?wt*0.453592:wt, rer=70*Math.pow(kg,0.75), daily=Math.round(rer*factor);
+    var meals=/Puppy|Kitten/.test(name)?3:2, cups=(daily/360).toFixed(1);
+    $('pc-rer').textContent=Math.round(rer)+' kcal';
+    $('pc-daily').textContent=daily+' kcal';
+    $('pc-meal').textContent=Math.round(daily/meals)+' kcal';
+    $('pc-meals-note').textContent=meals+' meals/day';
+    $('pc-cups').textContent=cups+' cups';
+    co.innerHTML='A <strong>'+wt+' '+unit+'</strong> '+type+' ('+name.toLowerCase()+') needs about <strong>'+daily+' kcal a day</strong>: resting need of '+Math.round(rer)+' kcal times '+factor+'. That is about '+cups+' cups of a food with 360 kcal per cup.';
+  };
+  $('pc-type').addEventListener('change',function(){fill(); if($('pc-results').style.display!=='none') pcCalc();});
+  fill();
+})();
 </script>

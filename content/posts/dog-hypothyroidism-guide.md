@@ -88,7 +88,7 @@ Costs vary by region, dog size, and whether you're using a specialist or general
 
 The [ASPCA Poison Control Center](https://www.aspca.org/pet-care/animal-poison-control) notes that levothyroxine overdose in dogs is actually a real concern, not from the dog's own prescription, but from accidental ingestion of a human family member's thyroid medication. A human dose (often 0.1-0.3 mg) taken by a small dog can cause tachycardia, tremors, and hyperthermia. Keep human medications completely separate and stored out of reach.
 
-If you're managing a hypothyroid dog at home, a good pet [first aid](/first-aid-for-pets-guide/) kit (Amazon link, site may earn a commission) is always worth having on hand, though it won't treat thyroid issues specifically. What it will do is help you manage any unrelated emergency while waiting to reach your vet.
+If you're managing a hypothyroid dog at home, a good pet [first aid](/pet-first-aid-kit-checklist/) kit (Amazon link, site may earn a commission) is always worth having on hand, though it won't treat thyroid issues specifically. What it will do is help you manage any unrelated emergency while waiting to reach your vet.
 
 Worked example 2: A 9-year-old Doberman, confirmed hypothyroid, started on 0.8 mg levothyroxine twice daily. Owner used a compounding pharmacy for the first year, switched to Soloxine brand in year two for convenience. Dog's T4 levels dropped at the next recheck despite no dose change. Increased dose, switched back to Soloxine, rechecked at 6 weeks: T4 back in range. The formulation switch was the variable. Brand consistency matters more than many owners realize, and a formulation switch is worth considering whenever T4 levels drop unexpectedly despite no dose change.
 

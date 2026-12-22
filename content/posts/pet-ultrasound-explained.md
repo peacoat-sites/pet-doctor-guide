@@ -42,7 +42,7 @@ This is why ultrasound and X-rays are often used together. They answer different
 
 The range is genuinely broad. Common reasons a vet will recommend an ultrasound include:
 
-**Abdominal concerns.** This is probably the most frequent use. Vomiting, diarrhea, unexplained weight loss, blood in the urine, or [abnormal bloodwork values](/blood-work-for-dogs-explained/) will often prompt an abdominal ultrasound to look at the liver, spleen, kidneys, bladder, adrenal glands, and intestinal walls. A skilled sonographer can identify bladder stones as small as a few millimeters, detect splenic masses before they rupture, or spot the thickened intestinal walls associated with inflammatory bowel disease.
+**Abdominal concerns.** This is probably the most frequent use. Vomiting, diarrhea, unexplained weight loss, blood in the urine, or [abnormal bloodwork values](/) will often prompt an abdominal ultrasound to look at the liver, spleen, kidneys, bladder, adrenal glands, and intestinal walls. A skilled sonographer can identify bladder stones as small as a few millimeters, detect splenic masses before they rupture, or spot the thickened intestinal walls associated with inflammatory bowel disease.
 
 **Cardiac evaluation.** An echocardiogram is simply a cardiac ultrasound. It's the gold standard for diagnosing conditions like dilated cardiomyopathy in Dobermans, mitral valve disease in Cavalier King Charles Spaniels, and hypertrophic cardiomyopathy in cats. No other tool gives you a real-time view of how the heart is actually pumping.
 

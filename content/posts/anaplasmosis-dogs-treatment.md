@@ -29,7 +29,7 @@ faqs:
 
 Roughly 1 in 5 dogs tested for tick-borne illness in the United States comes back positive for *Anaplasma phagocytophilum* exposure, according to IDEXX Laboratories' tick-borne disease surveillance data, and most of their owners had no idea anything was wrong until the dog stopped eating or couldn't get off the couch.
 
-Anaplasmosis can be tricky to identify. Affected dogs often show vague symptoms like lethargy, low fever, or joint stiffness. Owners frequently suspect [Lyme disease](/lyme-disease-dogs-symptoms/) or canine flu first, which is understandable since deer ticks can carry both Lyme and Anaplasma, and co-infection does occur.
+Anaplasmosis can be tricky to identify. Affected dogs often show vague symptoms like lethargy, low fever, or joint stiffness. Owners frequently suspect [Lyme disease](/) or canine flu first, which is understandable since deer ticks can carry both Lyme and Anaplasma, and co-infection does occur.
 
 The good news: when caught and treated correctly, anaplasmosis responds quickly. I'm talking 24 to 48 hours until you start seeing real improvement. But the window between "this can wait until Monday" and "we need to go now" is narrower than you'd think, so let me break this down the way I wish every client came in already knowing.
 

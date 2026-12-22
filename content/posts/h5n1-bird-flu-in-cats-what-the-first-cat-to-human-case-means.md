@@ -15,7 +15,7 @@ slug: "h5n1-bird-flu-in-cats-what-the-first-cat-to-human-case-means"
 affiliate_disclosure: true
 ---
 
-A cat died in a Los Angeles home last winter. Then another. Then more, until 14 cats across five households were dead or euthanized, and a veterinary professional who'd been caring for sick cats without full protective gear quietly became the first human in history confirmed to have caught H5N1 bird flu from a domestic cat. That case, documented in a CDC MMWR report published May 7, 2026, changed the conversation around this virus permanently. If you own a cat, especially one that eats [raw food](/raw-pet-food-recalls-are-piling-up-what-owners-need-to-know/) or goes outside, this summer is the time to pay attention.
+A cat died in a Los Angeles home last winter. Then another. Then more, until 14 cats across five households were dead or euthanized, and a veterinary professional who'd been caring for sick cats without full protective gear quietly became the first human in history confirmed to have caught H5N1 bird flu from a domestic cat. That case, documented in a CDC MMWR report published May 7, 2026, changed the conversation around this virus permanently. If you own a cat, especially one that eats [raw food](/petflation-how-pet-owners-are-managing-rising-vet-and-food-costs/) or goes outside, this summer is the time to pay attention.
 
 The details matter here. The LA cluster involved 19 cats across five households who got sick between November 2024 and January 2025. The common thread: commercially purchased raw animal products. Nine of those cats tested positive for H5N1. Fourteen died or were euthanized. Of 25 people who'd been exposed to infected cats and agreed to antibody testing, one came back positive. That person, a veterinary professional, had performed high-exposure procedures including intubation, surgery assistance, and CPR on sick cats, wearing only gloves. No respiratory protection. No face shield. They never developed symptoms, but the serologic evidence was clear. Cat-to-human transmission had happened.
 
@@ -33,7 +33,7 @@ The procedures this person performed, intubation and CPR especially, generate ae
 
 ## The Raw Food Connection Is Real and Direct
 
-I've had this conversation with clients more times than I can count over the past year and a half. Someone comes in with a sick cat and mentions they feed raw. I'm not here to debate the raw feeding community, but the LA cluster should settle at least one question: contaminated [raw pet food](/raw-pet-food-recalls-are-piling-up-what-owners-need-to-know/) is a real, documented route for H5N1 to reach your cat.
+I've had this conversation with clients more times than I can count over the past year and a half. Someone comes in with a sick cat and mentions they feed raw. I'm not here to debate the raw feeding community, but the LA cluster should settle at least one question: contaminated [raw pet food](/petflation-how-pet-owners-are-managing-rising-vet-and-food-costs/) is a real, documented route for H5N1 to reach your cat.
 
 The five LA households had one thing in common. Not backyard chickens. Not proximity to a farm. Commercially purchased raw animal products. The AVMA's ongoing guidance on H5N1 in cats lists the key exposure routes clearly:
 
@@ -50,7 +50,7 @@ If your cat eats raw food, this is the moment to either switch to a commercially
 
 ## What Sick Looks Like, and When to Call Your Vet
 
-H5N1 in cats doesn't look like a standard [upper respiratory infection](/cat-upper-respiratory-infection/). What I've read in case reports and what came out of the 2026 AVMA Convention panel (held July 10 to 14 in Anaheim, where H5N1 in cats had its own dedicated session) is that neurological signs are common and can be alarming: seizures, loss of coordination, extreme lethargy. Respiratory signs including labored breathing, open-mouth breathing, and discharge also appear. High fever. Rapid deterioration.
+H5N1 in cats doesn't look like a standard [upper respiratory infection](/why-is-my-cat-sneezing/). What I've read in case reports and what came out of the 2026 AVMA Convention panel (held July 10 to 14 in Anaheim, where H5N1 in cats had its own dedicated session) is that neurological signs are common and can be alarming: seizures, loss of coordination, extreme lethargy. Respiratory signs including labored breathing, open-mouth breathing, and discharge also appear. High fever. Rapid deterioration.
 
 This is not a "wait and see over the weekend" situation. If your cat is showing neurological symptoms or struggling to breathe, that's same-day emergency care. If your cat ate raw food and develops a fever and is suddenly lethargic, call your vet that day and mention the raw food history and the H5N1 risk. Your vet needs that context to make the right call on testing and isolation.
 

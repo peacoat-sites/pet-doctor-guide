@@ -49,7 +49,7 @@ The drug is primarily cleared by the kidneys, which matters if your dog has any 
 
 Here's where it gets interesting, because the list is longer than most owners realize.
 
-**Chronic pain**, especially neuropathic pain, is probably the most common use. Dogs with degenerative joint disease, intervertebral disc disease (IVDD), or spinal cord injuries often have a nerve pain component that [NSAIDs like Carprofen or Galliprant](/dog-nsaid-risks/) don't fully address. Gabapentin fills that gap. It can make a meaningful difference in dogs on adequate NSAID dosing who still seem uncomfortable.
+**Chronic pain**, especially neuropathic pain, is probably the most common use. Dogs with degenerative joint disease, intervertebral disc disease (IVDD), or spinal cord injuries often have a nerve pain component that [NSAIDs like Carprofen or Galliprant](/pet-medication-side-effects/) don't fully address. Gabapentin fills that gap. It can make a meaningful difference in dogs on adequate NSAID dosing who still seem uncomfortable.
 
 **Seizure management** is the original use, and gabapentin is still used as an add-on medication for dogs with epilepsy who aren't fully controlled on phenobarbital or potassium bromide alone.
 

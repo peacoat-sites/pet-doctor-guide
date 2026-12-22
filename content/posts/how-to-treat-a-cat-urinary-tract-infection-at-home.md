@@ -76,10 +76,6 @@ Tell them how many times you've seen your cat attempt to urinate in the last 12 
 
 If cost is a concern (and it often is, this is real not shameful), say so directly. A vet who knows your budget can sometimes prioritize the most critical tests rather than a full workup. A urinalysis and blood pressure check is cheaper than a full senior panel, and for a first-time young cat with mild symptoms, it might be the right starting point.
 
-## Sources
-
-- [SaL your PaL](https://www.pexels.com/@sal-your-pal-17123104)
-
 ---
 
 *This article is for general informational purposes only and does not constitute veterinary advice. Pet health symptoms can have many causes and require professional evaluation. Always consult a licensed veterinarian for diagnosis and treatment specific to your pet.*
@@ -94,4 +90,3 @@ If cost is a concern (and it often is, this is real not shameful), say so direct
 
 - **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
 - **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.
-

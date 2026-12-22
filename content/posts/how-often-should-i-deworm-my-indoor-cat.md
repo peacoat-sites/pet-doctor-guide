@@ -55,7 +55,7 @@ The [American Veterinary Medical Association (AVMA)](https://www.avma.org/) does
 
 **For kittens:** Every two weeks from two weeks of age until twelve weeks, then monthly until six months. This is standard, and it's non-negotiable. Roundworm burden in young kittens can be heavy and can cause real harm, including respiratory issues from larval migration.
 
-**For adult indoor-only cats with truly minimal risk:** No fleas, no contact with other animals, no outdoor access, owner doesn't work with soil or animals. An annual [fecal exam is reasonable](/cat-annual-vet-visit-what-to-expect/). Routine prophylactic deworming every month isn't necessary or well-supported for this group. You're treating a problem that may not exist.
+**For adult indoor-only cats with truly minimal risk:** No fleas, no contact with other animals, no outdoor access, owner doesn't work with soil or animals. An annual [fecal exam is reasonable](/dog-cat-vaccine-schedule/). Routine prophylactic deworming every month isn't necessary or well-supported for this group. You're treating a problem that may not exist.
 
 **For adult indoor cats with any of these factors:** another pet that goes outside, a history of fleas, hunting behavior (even just insects), a new cat or kitten introduced to the home, or an owner who works in veterinary medicine, agriculture, or animal rescue. A fecal exam every six months is advisable, with a low threshold for treating if anything looks off.
 
@@ -79,7 +79,7 @@ For cats genuinely at minimal risk, a simple over-the-counter tapeworm tablet li
 
 The word "schedule" can sound more rigid than it needs to be for a healthy adult indoor cat with low risk factors. Here is a practical way to approach it:
 
-Start with a fecal exam if your cat hasn't had one in the past year, especially at the next [annual wellness visit](/cat-annual-vet-visit-what-to-expect/). If it's clean, great. You've got a baseline. If something shows up, treat specifically for what's there, not with a broad-spectrum product that may not target the right parasite. Pyrantel pamoate is great for roundworms and hookworms. Praziquantel is what you want for tapeworms. Fenbendazole covers a broader range including some protozoa. These aren't interchangeable.
+Start with a fecal exam if your cat hasn't had one in the past year, especially at the next [annual wellness visit](/dog-cat-vaccine-schedule/). If it's clean, great. You've got a baseline. If something shows up, treat specifically for what's there, not with a broad-spectrum product that may not target the right parasite. Pyrantel pamoate is great for roundworms and hookworms. Praziquantel is what you want for tapeworms. Fenbendazole covers a broader range including some protozoa. These aren't interchangeable.
 
 Recheck the fecal in 2-3 weeks after treating to confirm clearance.
 

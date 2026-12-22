@@ -34,5 +34,3 @@ The cups-per-day estimate uses 360 kcal/cup as an average for standard dry kibbl
 The best real-world calibration is your pet's body condition score. You should be able to feel ribs easily without pressing hard, but not see them prominently. There should be a visible waist from above and a slight abdominal tuck from the side. If your pet is gaining weight unexpectedly, reduce portions by 10 percent and recheck in three weeks.
 
 Medical conditions like hypothyroidism, Cushing's disease, or diabetes can significantly alter caloric needs. Always work with your vet or a board-certified veterinary nutritionist when managing pets with health conditions.
-
-Becca Hamlin is Pet Doctor Guide's health editor, with over a decade of experience navigating pet nutrition, vet costs, and animal care decisions.

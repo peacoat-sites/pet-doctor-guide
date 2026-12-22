@@ -36,7 +36,7 @@ Take "ingredient splitting." A manufacturer might list corn as the third ingredi
 
 The guaranteed analysis panel, that little box with crude protein, crude fat, crude fiber, and moisture percentages, tells you minimums and maximums, not exact amounts. A food showing 30% crude protein doesn't tell you whether that protein comes from high-quality muscle meat or from feathers and hooves (both count as protein when analyzed). The source matters just as much as the number.
 
-Here's one more: "complete and balanced" is a meaningful claim. A food can only use that phrase if it meets AAFCO nutritional profiles either through formulation or through feeding trials. A food labeled "for supplemental feeding only" isn't appropriate as your pet's sole diet. If you're ever unsure what your pet's current food qualifies as, their annual wellness visit is a great time to ask. Our guide on [what to expect at a cat annual vet visit](/cat-annual-vet-visit-what-to-expect/) breaks down how to use that appointment efficiently.
+Here's one more: "complete and balanced" is a meaningful claim. A food can only use that phrase if it meets AAFCO nutritional profiles either through formulation or through feeding trials. A food labeled "for supplemental feeding only" isn't appropriate as your pet's sole diet. If you're ever unsure what your pet's current food qualifies as, their annual wellness visit is a great time to ask. Our guide on [what to expect at a cat annual vet visit](/dog-cat-vaccine-schedule/) breaks down how to use that appointment efficiently.
 
 ## The Good Stuff: Ingredients Worth Seeing on That List
 
@@ -99,9 +99,9 @@ Food allergies in pets are real, but they're also one of the most misunderstood 
 
 If your vet suspects a food allergy, they'll likely recommend a hydrolyzed protein diet or a novel protein diet, which means an animal protein your pet has never eaten before, like venison, kangaroo, or duck. Over-the-counter limited ingredient diets can be a starting point, but true elimination trials require strict compliance and usually a prescription or veterinary-grade food. Cross-contamination in manufacturing facilities is a real concern with OTC options.
 
-Life stage matters significantly. Puppies and kittens need higher protein, fat, calcium, and phosphorus to support growth. Senior pets, particularly cats, often need higher protein, not lower, to maintain muscle mass. Dogs with joint concerns may benefit from foods supplemented with glucosamine and chondroitin. If you're managing a dog dealing with mobility issues, understanding how diet fits into overall care is relevant alongside our piece on [dog limping causes and treatment](/dog-limping-causes-treatment/).
+Life stage matters significantly. Puppies and kittens need higher protein, fat, calcium, and phosphorus to support growth. Senior pets, particularly cats, often need higher protein, not lower, to maintain muscle mass. Dogs with joint concerns may benefit from foods supplemented with glucosamine and chondroitin. If you're managing a dog dealing with mobility issues, understanding how diet fits into overall care is relevant alongside our piece on [dog limping causes and treatment](/signs-of-arthritis-in-dogs/).
 
-Pairing good food with appropriate preventive care (flea and tick prevention, heartworm coverage, dental hygiene) is the whole picture. For dogs, our [flea and tick prevention guide](/flea-tick-prevention-dogs/) is a practical companion.
+Pairing good food with appropriate preventive care (flea and tick prevention, heartworm coverage, dental hygiene) is the whole picture. For dogs, our [flea and tick prevention guide](/) is a practical companion.
 
 If you want a simple addition to support your pet's coat and joint health, a quality omega-3 supplement can complement a good diet. [Fish oil capsules formulated for pets](https://www.amazon.com/s?k=fish+oil+for+dogs+omega+3) are widely available on Amazon. As an Amazon Associate, this site earns from qualifying purchases made through links like this. Always check with your vet on appropriate dosing for your pet's weight and health status.
 

@@ -68,14 +68,6 @@ Spay or neuter surgery, assuming your vet recommends it and you've agreed. This 
 
 Your kitten is now technically an adult cat. Boosters are given for FVRCP and rabies. The rabies vaccine given at 4 months is typically a 1-year vaccine; after that, many areas accept a 3-year product. Your vet will discuss transitioning from kitten food to adult food, do a full wellness exam, and assess dental health. Feline dental disease starts early. It genuinely surprises people how often a 12-month-old cat already shows early tartar accumulation.
 
-| Visit | Age | Key Items |
-|---|---|---|
-| First kitten visit | 6 to 8 weeks | Full exam, fecal, FVRCP #1, dewormer |
-| Second visit | 10 to 12 weeks | FVRCP #2, FeLV discussion, fecal recheck |
-| Third visit | 14 to 16 weeks | FVRCP #3, rabies #1, FeLV #2 if indicated |
-| Spay/neuter | 4 to 6 months | Surgery, pre-op exam, bloodwork |
-| One-year wellness | 12 months | Boosters, adult food transition, dental check |
-
 ## Parasites: The Part New Owners Underestimate
 
 Many new owners assume their indoor kitten doesn't need parasite prevention. That assumption is dead wrong. Indoor kittens absolutely still get parasites. Roundworms can be transmitted in utero or through nursing. You can track fleas into your home on your clothing or shoes. Ear mites spread like wildfire in multi-cat households or if your kitten spent any time in a shelter environment.
@@ -121,10 +113,6 @@ New kitten owners often err in one of two directions: they panic over normal kit
 
 The first year is a lot of appointments, some needle sticks, a surgery, and a few moments where you'll Google something at 2 a.m. and convince yourself the worst is happening. Owners who stay on schedule, ask questions without embarrassment, and build a real relationship with their vet during this first year consistently end up with healthier adult cats and far fewer expensive surprises later. Start right, and you're already ahead.
 
-## Sources
-
-- [DUONG QUÁCH](https://www.pexels.com/@quachtungduong)
-
 ---
 
 *This article is for general informational purposes only and does not constitute veterinary advice. Pet health symptoms can have many causes and require professional evaluation. Always consult a licensed veterinarian for diagnosis and treatment specific to your pet.*
@@ -141,4 +129,3 @@ The first year is a lot of appointments, some needle sticks, a surgery, and a fe
 - **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.
 - **[Certified Pet First Aid Kit with Guide Book](https://www.amazon.com/dp/B07DYSG92T/?tag=contentportfo-20)** (~$22), Certified pet first aid kit with step-by-step instructions, an essential item for every pet owner.
 - **[Nutramax Proviable Probiotics for Dogs & Cats (80ct)](https://www.amazon.com/dp/B001O3UE9E/?tag=contentportfo-20)** (~$32), Multi-strain probiotic for both dogs and cats, supports digestive health and immune function.
-

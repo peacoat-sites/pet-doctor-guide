@@ -43,7 +43,7 @@ Canine diabetes is almost always Type 1, meaning the pancreas has basically give
 
 Here's what catches most people off guard: certain dogs are dramatically more vulnerable. Intact females are twice as likely to develop it because progesterone surges during their heat cycle cause insulin resistance. Spaying a diabetic intact female is often the first recommendation. Samoyeds, Australian Terriers, Miniature Schnauzers, Pugs, and Bichons Frises all show higher rates. Most get it between 7 and 10 years old, though it can happen younger.
 
-Obesity, chronic pancreatitis, and [long-term steroid use](/dog-allergies-symptoms-treatment/) are major risk factors too. Dogs on long-term prednisone for allergies can develop diabetes, sometimes without obvious early warning signs. If your dog's on long-term corticosteroids, blood glucose monitoring's worth asking your vet about before symptoms show up.
+Obesity, chronic pancreatitis, and [long-term steroid use](/) are major risk factors too. Dogs on long-term prednisone for allergies can develop diabetes, sometimes without obvious early warning signs. If your dog's on long-term corticosteroids, blood glucose monitoring's worth asking your vet about before symptoms show up.
 
 ## The Four Pillars of Daily Management
 

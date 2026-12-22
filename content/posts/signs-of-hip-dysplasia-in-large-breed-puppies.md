@@ -74,10 +74,6 @@ Anti-inflammatory medications, prescription-grade like meloxicam or carprofen, a
 
 For a puppy who's going to manage this long-term, an orthopedic dog bed makes a real difference. Memory foam, firm support, ideally with a low entry so they're not having to step up. This kind of supportive orthopedic bed is one of the lower-cost things that genuinely helps day-to-day comfort.
 
-## Sources
-
-- [Josef Holub](https://www.pexels.com/@josef-holub-2160999439)
-
 *Photo: [Josef Holub](https://www.pexels.com/@josef-holub-2160999439) via Pexels*
 
 ---
@@ -92,4 +88,3 @@ For a puppy who's going to manage this long-term, an orthopedic dog bed makes a 
 
 - **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
 - **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.
-

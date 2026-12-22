@@ -86,7 +86,9 @@ For example, if an owner adopts a 4-year-old FIV-positive cat while already havi
 
 Contrast that with a scenario involving a family with an FIV-positive male cat who was also intact and living with another intact male. Both were indoor-outdoor cats. The fighting was regular in this hypothetical situation. If the FIV-negative cat tested positive 18 months later, that outcome would be exactly what the transmission data predicts: intact males who fight are the primary risk population.
 
-One more: a 7-year-old FIV cat came in last spring with a third bout of [upper respiratory infection](/cat-upper-respiratory-infection/) in six months. If the owner has been feeding a boutique raw diet and skipping annual checkups, those are likely contributing factors. Switching to a cooked high-protein food, scheduling six-month rechecks, and adding a daily lysine supplement can produce a meaningful turnaround, with zero URI episodes twelve months later.
+One more: a 7-year-old FIV cat came in last spring with a third bout of [upper respiratory infection](/why-is-my-cat-sneezing/) in six months. If the owner has been feeding a boutique raw diet and skipping annual checkups, those are likely contributing factors. Switching to a cooked high-protein food, scheduling six-month rechecks, and adding a daily lysine supplement can produce a meaningful turnaround, with zero URI episodes twelve months later.
+
+FIV cats are not broken cats. They're cats with a condition that requires slightly more attention than average, and they repay that attention the same way any cat does: by being completely indifferent to your feelings while somehow making your life better.
 
 ## Sources
 
@@ -97,8 +99,6 @@ One more: a 7-year-old FIV cat came in last spring with a third bout of [upper r
 - Yamamoto JK et al. (1988): Original characterization of FIV, establishing it as a distinct lentivirus from HIV
 
 ---
-
-FIV cats are not broken cats. They're cats with a condition that requires slightly more attention than average, and they repay that attention the same way any cat does: by being completely indifferent to your feelings while somehow making your life better.
 
 *Photo: [Pixabay](https://www.pexels.com/@pixabay) via Pexels*
 
@@ -114,4 +114,3 @@ FIV cats are not broken cats. They're cats with a condition that requires slight
 
 - **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
 - **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.
-

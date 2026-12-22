@@ -60,7 +60,7 @@ A few things to bring to your vet's attention proactively:
 
 That last cluster of symptoms can signal canine cognitive dysfunction, a condition similar to Alzheimer's in humans. It's underdiagnosed partly because owners assume confusion is just "being old." It's not inevitable, and there are real treatment options.
 
-For more context on what a thorough wellness exam covers, [this breakdown of what to expect at your cat's annual vet visit](/cat-annual-vet-visit-what-to-expect/) parallels what a senior dog exam should include, and can help you ask better questions.
+For more context on what a thorough wellness exam covers, [this breakdown of what to expect at your cat's annual vet visit](/dog-cat-vaccine-schedule/) parallels what a senior dog exam should include, and can help you ask better questions.
 
 ## Nutrition for Senior Dogs: Rethinking What Goes in the Bowl
 
@@ -72,10 +72,10 @@ Practical nutrition priorities for most senior dogs:
 
 - **Protein quality over quantity.** Named meat sources (chicken, salmon, beef) as the first ingredient, not "meat meal" or "by-product meal" as the sole protein.
 - **Joint-supporting nutrients.** Look for glucosamine and chondroitin in the ingredient list. Many senior formulas include these; the amounts vary widely.
-- **Appropriate caloric density.** Obesity is a genuine health crisis in older dogs, accelerating joint degeneration, increasing cardiac strain, and shortening lifespans. You can read more about those risks in this article on [cat obesity health risks](/cat-obesity-health-risks/), and while it's written for cats, the physiological parallels are direct.
+- **Appropriate caloric density.** Obesity is a genuine health crisis in older dogs, accelerating joint degeneration, increasing cardiac strain, and shortening lifespans. You can read more about those risks in this article on [cat obesity health risks](/dog-calorie-calculator/), and while it's written for cats, the physiological parallels are direct.
 - **Omega-3 fatty acids.** EPA and DHA from fish oil have solid evidence behind them for both joint and cognitive support. Your vet can recommend an appropriate dose based on your dog's weight.
 
-On the topic of dental health: this matters more than most owners realize. Periodontal disease is nearly universal in dogs over 8, and the bacteria involved don't stay in the mouth. There's a well-documented link between severe dental disease and heart, kidney, and liver damage. The [comprehensive dog dental health guide](/dog-dental-health-guide/) on this site is worth a thorough read. Regular dental cleanings, home brushing, and quality dental chews aren't cosmetic care. They're medical care.
+On the topic of dental health: this matters more than most owners realize. Periodontal disease is nearly universal in dogs over 8, and the bacteria involved don't stay in the mouth. There's a well-documented link between severe dental disease and heart, kidney, and liver damage. The [comprehensive dog dental health guide](/) on this site is worth a thorough read. Regular dental cleanings, home brushing, and quality dental chews aren't cosmetic care. They're medical care.
 
 [Veterinary-grade dental chews and joint supplements are available on Amazon](https://www.amazon.com/) if you're looking for day-to-day support between vet visits. The site may earn a commission on purchases, but always check with your vet before starting any new supplement, especially if your dog is on medications.
 
@@ -91,7 +91,7 @@ Watch for these specific signs:
 - A subtle shift in gait, favoring one limb
 - Behavioral changes like increased irritability or withdrawal
 
-If your dog has started limping or you've noticed any of these patterns, the article on [dog limping causes and treatment](/dog-limping-causes-treatment/) covers the diagnostic process clearly. Don't assume it's "just arthritis" without a proper workup. A dog limping on a back leg might have a cruciate ligament issue, a spinal problem, or a bone tumor, all of which require different responses.
+If your dog has started limping or you've noticed any of these patterns, the article on [dog limping causes and treatment](/signs-of-arthritis-in-dogs/) covers the diagnostic process clearly. Don't assume it's "just arthritis" without a proper workup. A dog limping on a back leg might have a cruciate ligament issue, a spinal problem, or a bone tumor, all of which require different responses.
 
 Pain management options for arthritic senior dogs have improved significantly. NSAIDs prescribed by your vet remain the gold standard for moderate to severe arthritis. Gabapentin is commonly added for nerve pain. Adequan (polysulfated glycosaminoglycan) given by injection has good evidence behind it for slowing cartilage breakdown. Laser therapy, hydrotherapy, and acupuncture have real data supporting their use as adjuncts, not just "alternative medicine" sidelines.
 

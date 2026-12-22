@@ -68,14 +68,6 @@ The Seresto collar deserves a mention on its own because it actually works well,
 
 Flea shampoos kill fleas on contact but provide zero residual protection. They're useful as a cleanup tool, not a prevention strategy. As for essential oils, cedar sprays, and diatomaceous earth, the evidence base is thin. I'm not saying they can't help as a supplemental measure, but I'd never rely on them as primary prevention for a dog spending real time outdoors.
 
-| Product Type | Duration | Requires Rx? | Waterproof? | Kills Ticks? |
-|---|---|---|---|---|
-| Oral chewable (e.g., NexGard) | 30 days | Yes | Yes | Yes |
-| Oral chewable (e.g., Bravecto) | 12 weeks | Yes | Yes | Yes |
-| Topical spot-on (e.g., Frontline) | 30 days | No (some yes) | Mostly | Yes |
-| Seresto collar | 8 months | No | Yes | Yes |
-| Flea shampoo | Contact only | No | No | Partial |
-
 ## How to Apply Prevention Products Correctly
 
 Getting this wrong reduces effectiveness dramatically. Using the right product incorrectly can still result in a flea infestation.
@@ -128,10 +120,6 @@ There's also a breed consideration that doesn't get talked about enough. Collies
 
 The goal with flea and tick prevention is simple: pick a product appropriate for your dog's age, weight, breed, and lifestyle, apply it correctly, and keep it consistent. One missed month, one incorrect application, one product chosen without considering your environment can leave a real gap. An [EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20) (~$32) that includes tick removal tools is worth keeping on hand, since prevention isn't perfect and being prepared for the occasional tick encounter makes a real difference. Your vet is always the best person to help you navigate the specific options available in your area and for your individual dog. But now you're walking into that conversation knowing exactly what questions to ask.
 
-## Sources
-
-- [Helena Lopes](https://www.pexels.com/@helenalopes)
-
 *Photo: [Helena Lopes](https://www.pexels.com/@helenalopes) via Pexels*
 
 ---
@@ -148,4 +136,3 @@ The goal with flea and tick prevention is simple: pick a product appropriate for
 - **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.
 - **[PetArmor Plus Flea & Tick Prevention, Small Dogs (6 doses)](https://www.amazon.com/dp/B01N0BZUXO/?tag=contentportfo-20)** (~$32), Same active ingredient as Frontline Plus at a lower price, waterproof topical flea and tick prevention.
 - **[PetArmor Plus Flea & Tick Prevention, Medium Dogs (6 doses)](https://www.amazon.com/dp/B01N03Q8Q1/?tag=contentportfo-20)** (~$32), Vet-quality flea and tick prevention for dogs 23–44 lbs at a fraction of the prescription price, 6-month supply.
-

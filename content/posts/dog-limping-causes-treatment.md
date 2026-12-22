@@ -56,7 +56,7 @@ Before you panic or before you wait too long, spend 5-10 minutes doing a calm, s
 
 4. **Compare both legs.** Is one knee visibly swollen compared to the other? Is one shoulder muscle wasted? Asymmetry tells you a lot.
 
-5. **Check for other symptoms.** Fever, lethargy, [loss of appetite](/dog-not-eating-what-to-do/), or swollen lymph nodes alongside lameness changes the picture significantly.
+5. **Check for other symptoms.** Fever, lethargy, [loss of appetite](/why-does-my-dog-have-diarrhea-with-blood/), or swollen lymph nodes alongside lameness changes the picture significantly.
 
 6. **Note the circumstances.** When did it start? Was there a specific incident? Has this happened before? Your vet will ask all of this.
 
@@ -116,7 +116,6 @@ Watching your dog struggle to walk is genuinely hard. The good news is that most
 
 - [PetMD's veterinary resource library](https://www.petmd.com/)
 - [AAHA hospital accreditation standards](https://www.aaha.org/)
-- [Mathias Reding](https://www.pexels.com/@matreding)
 
 *Photo: [Mathias Reding](https://www.pexels.com/@matreding) via Pexels*
 
@@ -130,4 +129,3 @@ Watching your dog struggle to walk is genuinely hard. The good news is that most
 
 - **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
 - **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.
-

@@ -80,14 +80,6 @@ The bottom line: ask your vet specifically about your dog's expected adult weigh
 | 12-18+ months (large/giant breeds) | Breeds like Great Danes, Rotties, Mastiffs | Manage intact males carefully during wait period |
 | After first heat (females) | Individual risk decisions | Mammary tumor protection partially reduced |
 
-| Age at Procedure | Best For | Watch Out For |
-|---|---|---|
-| 4-6 months (cats) | All cats; strong mammary tumor prevention | Ensure vet confirms minimum body weight |
-| 6 months (small dogs under 45 lbs) | Toy, small, and many medium breeds | Standard risk profile; generally well-supported |
-| 9-12 months (medium-large dogs) | Breeds like Labs, Goldens, Border Collies | Discuss individual risk with your vet |
-| 12-18+ months (large/giant breeds) | Breeds like Great Danes, Rotties, Mastiffs | Manage intact males carefully during wait period |
-| After first heat (females) | Individual risk decisions | Mammary tumor protection partially reduced |
-
 These aren't rigid cutoffs. They're conversation starters. Your vet's recommendation should account for your individual animal, your living situation, and your ability to manage an intact pet safely during any waiting period.
 
 ## What the Recovery Period Actually Looks Like
@@ -124,7 +116,6 @@ The decision to spay or neuter your pet is almost always the right one, but the 
 
 - [PetMD's veterinary resource library](https://www.petmd.com/)
 - [AAHA hospital accreditation standards](https://www.aaha.org/)
-- [JacLou- DL](https://www.pexels.com/@jaclou-dl)
 
 *This article is for general informational purposes only and does not constitute veterinary advice. Pet health symptoms can have many causes and require professional evaluation. Always consult a licensed veterinarian for diagnosis and treatment specific to your pet.*
 
@@ -138,4 +129,3 @@ The decision to spay or neuter your pet is almost always the right one, but the 
 
 - **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
 - **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.
-

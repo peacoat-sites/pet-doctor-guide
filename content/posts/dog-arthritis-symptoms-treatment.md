@@ -65,7 +65,7 @@ Look for:
 - Muscle wasting, especially noticeable in the hindquarters
 - Audible grunting or groaning when lying down or getting up
 
-Hiding also tells a story. A dog in chronic pain will sometimes withdraw and isolate, which mirrors what we see in cats (there's actually a solid parallel to [cat hiding behavior explained](/cat-hiding-behavior-explained/) that maps onto pain-related withdrawal in dogs too). If your previously social dog is spending more time alone under the bed, pain is on the list of things to consider.
+Hiding also tells a story. A dog in chronic pain will sometimes withdraw and isolate, which mirrors what we see in cats (there's actually a solid parallel to [cat hiding behavior explained](/) that maps onto pain-related withdrawal in dogs too). If your previously social dog is spending more time alone under the bed, pain is on the list of things to consider.
 
 The kicker: dogs are wired to mask pain. It's an evolutionary survival instinct. So the visible signs you see are usually just what's sticking out above the surface.
 
@@ -103,7 +103,7 @@ This is genuinely underutilized. Certified canine rehabilitation therapists (CCR
 
 **Weight management:**
 
-This is the highest-impact, zero-cost intervention available. Every extra pound on a dog's frame translates to 4 to 5 pounds of additional force on each joint with every step. If your dog is even mildly overweight, weight loss isn't optional, it's treatment. The [cat obesity health risks](/cat-obesity-health-risks/) article on this site covers the joint burden of excess weight in detail, and the same biomechanical principles apply directly to dogs.
+This is the highest-impact, zero-cost intervention available. Every extra pound on a dog's frame translates to 4 to 5 pounds of additional force on each joint with every step. If your dog is even mildly overweight, weight loss isn't optional, it's treatment. The [cat obesity health risks](/dog-calorie-calculator/) article on this site covers the joint burden of excess weight in detail, and the same biomechanical principles apply directly to dogs.
 
 **Home modifications:**
 
@@ -120,7 +120,7 @@ Orthopedic memory foam beds reduce pressure on joints during rest. Ramps or pet 
 7. **Keep an activity log** noting good days and bad days, stiffness duration, and any activities your dog avoids. This data helps your vet make smarter medication adjustments.
 8. **Ask your vet about a rehab referral** at the follow-up appointment.
 
-For dogs who show limping as part of their presentation, the guide on [dog limping causes and treatment](/dog-limping-causes-treatment/) covers the overlap between acute lameness and chronic arthritis-related gait changes and is worth reading alongside this.
+For dogs who show limping as part of their presentation, the guide on [dog limping causes and treatment](/signs-of-arthritis-in-dogs/) covers the overlap between acute lameness and chronic arthritis-related gait changes and is worth reading alongside this.
 
 Managing a dog with arthritis is a long game. There will be medication adjustments, better months and harder ones, and ongoing decisions about quality of life. Dogs tend to do best when their owners catch the signs early, work closely with their vet, and commit to the full picture: pain management, weight control, physical support, and home modifications working together. Your dog can't tell you he's hurting. That's on you, watching closely enough to figure it out anyway, and then doing something about it.
 

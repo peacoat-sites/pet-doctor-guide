@@ -80,7 +80,7 @@ Nighttime panting lasting more than a few days warrants a vet visit. Some condit
 
 ## The anxiety angle (it's real, but overdiagnosed)
 
-Anxiety is often blamed for nighttime panting, but generalized anxiety disorder and [separation anxiety](/separation-anxiety-dogs-treatment/) are less common causes than medical conditions. Before accepting an anxiety diagnosis, a thorough physical exam and basic bloodwork should rule out thyroid disease, Addison's disease, and other treatable conditions.
+Anxiety is often blamed for nighttime panting, but generalized anxiety disorder and [separation anxiety](/) are less common causes than medical conditions. Before accepting an anxiety diagnosis, a thorough physical exam and basic bloodwork should rule out thyroid disease, Addison's disease, and other treatable conditions.
 
 If your vet is confident the cause is behavioral, there are genuinely helpful options. A [Snuggle Puppy with a heartbeat insert](https://www.amazon.com/s?k=snuggle+puppy+heartbeat+toy&tag=contentportfo-20) (around $45) can reduce anxiety in dogs who respond to warmth and sound, especially younger dogs or recently adopted ones. *(Note: this site may earn a commission from qualifying purchases.)* Adaptil diffusers (synthetic dog-appeasing pheromone) run about $25-35 and have decent evidence behind them for mild anxiety, though I'd describe the research as promising but not ironclad.
 

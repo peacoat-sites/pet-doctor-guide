@@ -46,7 +46,7 @@ Obesity in cats isn't just about reduced mobility or looking a little round. It'
 
 **Osteoarthritis** is another major concern. Carrying extra weight puts chronic stress on joints. Over 90% of cats over 12 years have some radiographic evidence of arthritis, and excess weight accelerates that damage. Cats mask pain brilliantly. If your cat's started hiding more than usual, stopped jumping to favorite perches, or is moving stiffly after rest, joint pain from weight-bearing is worth discussing with your vet.
 
-**Lower urinary tract disease** is also closely linked to obesity. Overweight cats tend to be less active, drink less water, and may develop a sedentary lifestyle that predisposes them to bladder crystals, urinary tract infections, and even dangerous blockages. If you're seeing concerning signs, take a look at the [signs of cat urinary tract infections](/cat-urinary-tract-infection-signs/) to know when this warrants urgent attention.
+**Lower urinary tract disease** is also closely linked to obesity. Overweight cats tend to be less active, drink less water, and may develop a sedentary lifestyle that predisposes them to bladder crystals, urinary tract infections, and even dangerous blockages. If you're seeing concerning signs, take a look at the [signs of cat urinary tract infections](/) to know when this warrants urgent attention.
 
 **Respiratory and cardiovascular strain:** Increased anesthetic risk during surgery, higher rates of skin conditions (especially in skin folds), and an increased risk of certain cancers round out the picture. Obese cats live shorter lives. The research on this is consistent.
 
@@ -69,7 +69,7 @@ The key culprits:
 
 Weight loss in cats cannot be rushed. Rapid weight loss triggers hepatic lipidosis. Safe feline weight loss is 0.5 to 2% of body weight per week, maximum.
 
-**Step 1: Get a vet visit and a baseline weight.** Before changing anything, you need a confirmed current weight and ideally a BCS assessment. Your vet can also rule out underlying issues like hypothyroidism (rare in cats but possible). Use [your cat's annual vet visit](/cat-annual-vet-visit-what-to-expect/) to establish this baseline if you haven't been recently.
+**Step 1: Get a vet visit and a baseline weight.** Before changing anything, you need a confirmed current weight and ideally a BCS assessment. Your vet can also rule out underlying issues like hypothyroidism (rare in cats but possible). Use [your cat's annual vet visit](/dog-cat-vaccine-schedule/) to establish this baseline if you haven't been recently.
 
 **Step 2: Calculate actual caloric needs.** Ask your vet or use the resting energy requirement formula (though your vet should do this). Don't guess based on the food bag guidelines. Manufacturers' feeding instructions are frequently written to maximize sales, not optimize feline health.
 
@@ -99,7 +99,7 @@ The most common mistake I see is owners reducing food too aggressively in an eff
 
 The second mistake is inconsistency among household members. One person meticulously measuring food while someone else slips the cat treats twice a day will produce zero results and a lot of frustration. Every person in the household needs to be on the same page.
 
-Watch for behavioral signs that something's wrong during a weight loss program. Increased hiding, changes in litter box habits, vomiting more than once or twice a week, or any sign your cat's stopped eating for more than 24 hours all need a vet call. For vomiting specifically, the guidance at [cat vomiting: when to worry](/cat-vomiting-when-to-worry/) is a useful reference for deciding how urgently to act.
+Watch for behavioral signs that something's wrong during a weight loss program. Increased hiding, changes in litter box habits, vomiting more than once or twice a week, or any sign your cat's stopped eating for more than 24 hours all need a vet call. For vomiting specifically, the guidance at [cat vomiting: when to worry](/) is a useful reference for deciding how urgently to act.
 
 PetMD's veterinary resource library has detailed breed-specific body condition guides if you want additional reference material, since some breeds like Maine Coons or Ragdolls carry weight differently than a typical domestic shorthair.
 

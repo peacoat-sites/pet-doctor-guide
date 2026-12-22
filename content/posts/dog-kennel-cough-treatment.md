@@ -27,7 +27,7 @@ faqs:
     a: "Your dog can't give kennel cough to you, so there's no human health reason to exile them. The main consideration is your other dogs, if you have them. Keep infected and non-infected dogs separated as much as possible, and wash your hands after handling a sick dog before petting a healthy one, since you can mechanically transfer the bacteria on your hands and clothing."
 ---
 
-Most dogs who get [kennel cough](/kennel-cough-symptoms-and-how-long-it-lasts-in-dogs/) sound absolutely terrifying for an illness that usually resolves on its own. That honking, goose-like cough comes out of nowhere, often the day after your dog was at boarding or the dog park, and your first instinct is to panic. What many pet health resources don't say plainly: the majority of kennel cough cases in otherwise healthy adult dogs don't require antibiotics, don't require a vet visit within the first 48 hours, and resolve completely within 1 to 3 weeks with supportive care at home.
+Most dogs who get [kennel cough](/dog-pneumonia-signs/) sound absolutely terrifying for an illness that usually resolves on its own. That honking, goose-like cough comes out of nowhere, often the day after your dog was at boarding or the dog park, and your first instinct is to panic. What many pet health resources don't say plainly: the majority of kennel cough cases in otherwise healthy adult dogs don't require antibiotics, don't require a vet visit within the first 48 hours, and resolve completely within 1 to 3 weeks with supportive care at home.
 
 That doesn't mean you ignore it. It means you triage it like an adult.
 
@@ -37,7 +37,7 @@ That doesn't mean you ignore it. It means you triage it like an adult.
 
 ## What You're Actually Dealing With
 
-Kennel cough is the common name for canine infectious tracheobronchitis, an [upper respiratory infection](/cat-upper-respiratory-infection/) caused most often by *Bordetella bronchiseptica* (a bacteria) in combination with canine parainfluenza virus, canine adenovirus type 2, or sometimes mycoplasma. Think of it less like a single illness and more like a respiratory complex. That's why the Bordetella vaccine doesn't completely prevent it: it covers the most common bacterial component, but dogs can still pick up the viral contributors.
+Kennel cough is the common name for canine infectious tracheobronchitis, an [upper respiratory infection](/why-is-my-cat-sneezing/) caused most often by *Bordetella bronchiseptica* (a bacteria) in combination with canine parainfluenza virus, canine adenovirus type 2, or sometimes mycoplasma. Think of it less like a single illness and more like a respiratory complex. That's why the Bordetella vaccine doesn't completely prevent it: it covers the most common bacterial component, but dogs can still pick up the viral contributors.
 
 The cough itself comes from inflammation of the trachea and upper bronchi. It's not pneumonia. It's not deep in the lungs (usually). The sound is harsh and honking, sometimes ending in a retch or gag that owners frequently mistake for choking. Completely classic. If your dog is eating, alert, and the discharge from the nose is clear, you're probably looking at uncomplicated kennel cough.
 

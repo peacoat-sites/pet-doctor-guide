@@ -107,10 +107,6 @@ If your dog is already on a grain-free diet and you're worried, don't panic and 
 
 Thirteen years in small animal practice has taught me that the best dog food is almost never the one with the best packaging. It's the one that fits your specific dog's age, health history, and metabolic needs, chosen with real information rather than marketing copy. Grain-free isn't a villain, and grains aren't a cop-out. The more useful question is always: what's actually in the bag, who made it, and does it suit this particular dog? Start there, loop in your vet, and ignore the wolf on the label.
 
-## Sources
-
-- [MART PRODUCTION](https://www.pexels.com/@mart-production)
-
 ---
 
 *This article is for general informational purposes only and does not constitute veterinary advice. Pet health symptoms can have many causes and require professional evaluation. Always consult a licensed veterinarian for diagnosis and treatment specific to your pet.*
@@ -125,4 +121,3 @@ Thirteen years in small animal practice has taught me that the best dog food is 
 
 - **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
 - **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.
-

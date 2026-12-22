@@ -46,13 +46,6 @@ Most preventives are monthly pills or topicals. Proheart 6 and Proheart 12 are i
 
 ## Choosing the Right Preventive: A Practical Comparison
 
-| Product Type | Example Brands | Heartworm | Fleas | Intestinal Parasites | Notes |
-|---|---|---|---|---|---|
-| Oral monthly (chewable) | Heartgard Plus, Interceptor Plus, Sentinel | Yes | No (Sentinel limits flea reproduction) | Yes (varies by product) | Easiest for most owners |
-| Topical monthly | Revolution, Advantage Multi | Yes | Yes | Yes (varies) | Good for dogs that won't take oral meds |
-| Injectable (vet-administered) | Proheart 6, Proheart 12 | Yes | No | No | Best for compliance issues |
-| Oral monthly combo | Simparica Trio, Sentinel Spectrum | Yes | Yes | Yes | Broad-spectrum convenience |
-
 Products are everywhere, and the options can feel paralyzing. Here's what matters when you're talking to your vet.
 
 | Product Type | Example Brands | Heartworm | Fleas | Intestinal Parasites | Notes |
@@ -62,7 +55,7 @@ Products are everywhere, and the options can feel paralyzing. Here's what matter
 | Injectable (vet-administered) | Proheart 6, Proheart 12 | Yes | No | No | Best for compliance issues |
 | Oral monthly combo | Simparica Trio, Sentinel Spectrum | Yes | Yes | Yes | Broad-spectrum convenience |
 
-Your choice depends on your dog's lifestyle, how many parasites are in your area, whether you need [flea and tick coverage](/flea-tick-prevention-dogs/) too, and whether you'll actually remember monthly dosing. These products don't always require a prescription everywhere, but they all require a current heartworm test first. Giving prevention to a dog with existing adult worms can cause a serious, potentially fatal reaction.
+Your choice depends on your dog's lifestyle, how many parasites are in your area, whether you need [flea and tick coverage](/) too, and whether you'll actually remember monthly dosing. These products don't always require a prescription everywhere, but they all require a current heartworm test first. Giving prevention to a dog with existing adult worms can cause a serious, potentially fatal reaction.
 
 For owners looking for reliable supply, [Heartgard Plus chewables are available on Amazon](https://amzn.to/heartworm-prevention) with a vet prescription. *(This site may earn a commission from qualifying purchases.)* But start any preventive only after talking to your vet.
 

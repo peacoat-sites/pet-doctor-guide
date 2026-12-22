@@ -1,7 +1,7 @@
 <div class="dag-wrap" style="margin:30px 0;border:1px solid var(--border);border-radius:14px;overflow:hidden;font-variant-numeric:tabular-nums">
   <div style="padding:15px 20px;background:var(--surface2);font-weight:800;font-size:1.1rem">Dog Age in Human Years Calculator</div>
   <div style="padding:20px">
-    <p style="margin:0 0 16px;font-size:.9rem;color:var(--muted)">New research (NIH/PNAS 2020) shows dog aging is not linear - a 2-year-old dog is developmentally closer to a 40-year-old human.</p>
+    <p style="margin:0 0 16px;font-size:.9rem;color:var(--muted)">A 2020 study in Cell Systems found dog aging is not linear - a 2-year-old dog is developmentally closer to a 40-year-old human.</p>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:14px">
       <label style="display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;color:var(--muted)">Dog's Age (years)
         <input id="da-age" type="number" min="0" max="20" step="0.5" value="3" style="width:100%;padding:12px 13px;border:1.5px solid var(--border-strong);border-radius:10px;font-size:16px;color:var(--text);background:var(--surface);box-sizing:border-box;font-family:inherit;transition:border-color .15s,box-shadow .15s" onfocus="this.style.borderColor='var(--accent)';this.style.boxShadow='0 0 0 3px color-mix(in srgb,var(--accent) 20%,transparent)'" onblur="this.style.borderColor='var(--border-strong)';this.style.boxShadow='none'">
@@ -28,7 +28,7 @@
         </div>
       </div>
       <div id="da-callout" style="margin-top:16px;padding:14px 18px;border-radius:12px;background:color-mix(in srgb,var(--accent) 10%,#fff);border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);font-size:.95rem;line-height:1.5"></div>
-      <p style="margin:16px 0 0;font-size:12px;color:var(--stone)">Based on the PNAS 2020 epigenetic clock study. Breed-size adjustments are approximations - giant breeds age faster, small breeds live longer on average.</p>
+      <p style="margin:16px 0 0;font-size:12px;color:var(--stone)">Based on a <a href="https://pubmed.ncbi.nlm.nih.gov/32619550/" rel="noopener">2020 epigenetic clock study</a> in Cell Systems. Breed-size adjustments are approximations - giant breeds age faster, small breeds live longer on average.</p>
     </div>
   </div>
 </div>

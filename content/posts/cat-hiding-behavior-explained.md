@@ -63,7 +63,7 @@ Most pet owners get tripped up here. Hiding alone isn't a red flag. The context 
 - She emerged within a few hours on her own, ate her food, used her litter box
 - She's in a spot she's used before
 - Her body language when you find her is alert, not glazed or limp
-- She was recently introduced to a new home, [new pet, or new person](/introducing-new-pet-to-home/)
+- She was recently introduced to a new home, [new pet, or new person](/)
 
 **Concerning hiding looks different:**
 

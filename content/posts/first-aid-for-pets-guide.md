@@ -80,7 +80,7 @@ I get asked this more than anything else, and it's the one where being wrong act
 - Collapse or sudden inability to stand or use hind legs
 - Suspected bloat in dogs: distended belly, unproductive retching, restlessness
 - Eye injuries or sudden vision changes
-- [Urinary blockage in cats](/pet-emergency-vet-when-to-go/) (straining in the litter box, crying, producing no urine)
+- [Urinary blockage in cats](/pet-first-aid-kit-checklist/) (straining in the litter box, crying, producing no urine)
 - Trauma from a car, fall, or animal attack (even if they seem fine initially)
 
 **These usually can wait for your regular vet:**

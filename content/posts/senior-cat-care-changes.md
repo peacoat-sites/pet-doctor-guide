@@ -36,7 +36,7 @@ The shift from adult to senior cat isn't dramatic overnight, but the internal ch
 
 Metabolically, older cats process protein less efficiently. That sounds technical, but it has a practical consequence: a senior cat actually needs more high-quality protein than a middle-aged cat, not less. The old advice to put senior cats on low-protein food to "protect their kidneys" has largely been revised. Unless your cat has been diagnosed with kidney disease and your vet has recommended protein restriction specifically, most senior cats do better on a diet with adequate, high-quality protein.
 
-Weight changes go both directions in senior cats. Some gain weight from reduced activity. Others lose weight because of hyperthyroidism, kidney disease, diabetes, or simply because they're not absorbing nutrients as well. Both extremes carry risk. You can read more about the dangers of extra weight in cats over at our [cat obesity health risks](/cat-obesity-health-risks/) article, which covers what those extra pounds are actually doing to their joints, heart, and lifespan.
+Weight changes go both directions in senior cats. Some gain weight from reduced activity. Others lose weight because of hyperthyroidism, kidney disease, diabetes, or simply because they're not absorbing nutrients as well. Both extremes carry risk. You can read more about the dangers of extra weight in cats over at our [cat obesity health risks](/dog-calorie-calculator/) article, which covers what those extra pounds are actually doing to their joints, heart, and lifespan.
 
 Muscle mass also decreases with age. This is called sarcopenia, and it's one reason an older cat can look thin even at a healthy weight. Running your hands along your cat's spine and feeling for muscle loss over the hips and shoulders is something I'd encourage every owner of a senior cat to do monthly.
 
@@ -46,7 +46,7 @@ Here's where I'll be direct: once your cat hits 11, annual vet visits aren't eno
 
 Those biannual visits should include bloodwork and a urinalysis every single time. The combination tells your vet things that a physical exam simply can't, like early kidney disease, elevated thyroid hormone, early diabetes, or liver changes. Catching hyperthyroidism when a cat's T4 level is mildly elevated is a very different treatment situation than catching it after the cat has lost three pounds and developed a heart murmur from uncontrolled disease.
 
-Our [cat annual vet visit what to expect](/cat-annual-vet-visit-what-to-expect/) article walks through exactly what happens and how to prepare, including questions worth asking your vet about bloodwork panels specifically designed for older cats.
+Our [cat annual vet visit what to expect](/dog-cat-vaccine-schedule/) article walks through exactly what happens and how to prepare, including questions worth asking your vet about bloodwork panels specifically designed for older cats.
 
 Before each appointment, keep a two-week log of anything unusual: water intake, litter box trips, appetite changes, vomiting, behavior shifts. Vets have limited appointment time. A written log is one of the best things you can do to make that time count.
 
@@ -73,7 +73,7 @@ Not everything requires a same-day call. But some things do. Here's a practical 
 - Changes in grooming habits.
 - More vocal at night.
 
-The [cat vomiting when to worry](/cat-vomiting-when-to-worry/) article is a solid resource for context on when vomiting crosses into concerning territory.
+The [cat vomiting when to worry](/) article is a solid resource for context on when vomiting crosses into concerning territory.
 
 ## Comfort and Mobility: The Practical Changes That Matter
 
@@ -83,7 +83,7 @@ Here's what actually helps:
 
 **Step-by-step senior cat comfort audit for your home:**
 
-1. **Litter box access.** Switch to a box with at least one low entry point (3 inches or less). If your cat used to use a covered box and now isn't, the movement required to get in and out may hurt. Check the [cat not using litter box causes](/cat-not-using-litter-box-causes/) guide if you're seeing bathroom accidents outside the box.
+1. **Litter box access.** Switch to a box with at least one low entry point (3 inches or less). If your cat used to use a covered box and now isn't, the movement required to get in and out may hurt. Check the [cat not using litter box causes](/) guide if you're seeing bathroom accidents outside the box.
 
 2. **Food and water placement.** Raise food and water bowls 3-4 inches off the floor to reduce neck strain. Many senior cats benefit from a water fountain since moving water encourages drinking and kidney health.
 
@@ -109,7 +109,7 @@ Signs that might suggest CDS:
 
 PetMD's veterinary resource library has solid background on feline cognitive dysfunction if you want more clinical detail on the progression.
 
-Hiding behavior that's new or more frequent in a senior cat is worth taking seriously. Cats often hide when they're not feeling well. Our [cat hiding behavior explained](/cat-hiding-behavior-explained/) article breaks down how to read that behavior in context and when it warrants a vet call.
+Hiding behavior that's new or more frequent in a senior cat is worth taking seriously. Cats often hide when they're not feeling well. Our [cat hiding behavior explained](/) article breaks down how to read that behavior in context and when it warrants a vet call.
 
 Enrichment still matters for cognitively aging cats. Puzzle feeders, short interactive play sessions, and consistent daily routines all support brain health. Change, for a senior cat, is genuinely harder to adjust to than it was at age 4.
 

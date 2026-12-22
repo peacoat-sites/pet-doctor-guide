@@ -29,7 +29,7 @@ faqs:
 
 Most cat owners don't realize that IBD is the single most common cause of chronic vomiting and diarrhea in cats, affecting somewhere between 1 in 3 and 1 in 2 cats who show up at specialty practices with long-term GI symptoms. IBD is more complicated and more manageable than it might initially seem.
 
-IBD ([inflammatory bowel disease](/inflammatory-bowel-disease-dogs/)) isn't a single disease. It's a category of conditions where immune cells infiltrate the walls of the GI tract, causing chronic inflammation that disrupts normal digestion. The most common forms are lymphocytic-plasmacytic enteritis, eosinophilic gastroenteritis, and neutrophilic IBD. What surprised me, even after years of working with these cases, is how dramatically different two IBD cats can look. One patient might vomit grass and bile twice a week and otherwise seem fine. Another loses 30% of her body weight over six months with barely any vomiting at all.
+IBD ([inflammatory bowel disease](/why-does-my-dog-have-diarrhea-with-blood/)) isn't a single disease. It's a category of conditions where immune cells infiltrate the walls of the GI tract, causing chronic inflammation that disrupts normal digestion. The most common forms are lymphocytic-plasmacytic enteritis, eosinophilic gastroenteritis, and neutrophilic IBD. What surprised me, even after years of working with these cases, is how dramatically different two IBD cats can look. One patient might vomit grass and bile twice a week and otherwise seem fine. Another loses 30% of her body weight over six months with barely any vomiting at all.
 
 <div class="kt"><p class="kt-label">Key takeaways</p><ul><li>IBD is the most common cause of chronic GI symptoms in cats and is often misdiagnosed as "just hairballs."</li><li>Diagnosis requires biopsy (endoscopic or surgical); blood panels and ultrasound alone cannot confirm IBD.</li><li>Most cats respond to a combination of diet change and prednisolone; some need additional immunosuppressants.</li><li>IBD and intestinal lymphoma look identical on ultrasound and often require immunohistochemistry to distinguish.</li><li>With consistent management, many IBD cats live comfortably for years post-diagnosis.</li></ul></div>
 
@@ -86,6 +86,10 @@ A 7-year-old Maine Coon with episodic vomiting for 18 months diagnosed as "hairb
 
 That last one frustrates me a little, to be honest. Eighteen months. That cat was uncomfortable for a long time before anyone looked deeper.
 
+If your cat has been vomiting regularly for more than a few weeks and you've been told it's probably hairballs or "sensitive stomach," please push for more answers. A full workup, including B12/folate levels and abdominal ultrasound, is a reasonable next step, and if the ultrasound shows anything abnormal, biopsy is worth the conversation. You know your cat. Chronic discomfort is not something they should just live with.
+
+*(This article contains Amazon affiliate links; the site may earn a small commission if you purchase through them at no extra cost to you. Always consult your veterinarian before starting any new treatment or supplement.)*
+
 ## Sources
 
 - [American Veterinary Medical Association (AVMA)](https://www.avma.org/): Feline gastrointestinal disease guidelines and clinical resources
@@ -95,10 +99,6 @@ That last one frustrates me a little, to be honest. Eighteen months. That cat wa
 - Ruaux CG et al., *Journal of Veterinary Internal Medicine* (2005): Cobalamin deficiency in cats with GI disease and its effect on treatment response
 
 ---
-
-If your cat has been vomiting regularly for more than a few weeks and you've been told it's probably hairballs or "sensitive stomach," please push for more answers. A full workup, including B12/folate levels and abdominal ultrasound, is a reasonable next step, and if the ultrasound shows anything abnormal, biopsy is worth the conversation. You know your cat. Chronic discomfort is not something they should just live with.
-
-*(This article contains Amazon affiliate links; the site may earn a small commission if you purchase through them at no extra cost to you. Always consult your veterinarian before starting any new treatment or supplement.)*
 
 *Photo: [Manthan Shah](https://www.pexels.com/@manthan-shah-724215143) via Pexels*
 
@@ -114,4 +114,3 @@ If your cat has been vomiting regularly for more than a few weeks and you've bee
 
 - **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
 - **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.
-

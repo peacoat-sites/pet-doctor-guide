@@ -42,9 +42,6 @@ author = "Stephen Brenish"
   cloudflare_analytics = ""
 
   # Authority theme
-  monthly_readers = 34000
-  research_hours  = 290
-  satisfaction    = 96
   trust_extra     = "Sources linked in every guide"
   impact_verification = ""
   impact_tracking_id   = ""
@@ -52,7 +49,6 @@ author = "Stephen Brenish"
   persona_name       = "Becca Hamlin"
   persona_title      = "Pet Health Editor"
   persona_bio        = "Lifelong animal owner and pet health writer who has navigated vet costs, pet insurance, and animal care decisions across dogs, cats, and small animals."
-  persona_initials   = "BH"
   disclaimer         = "This content is for informational purposes only and is not a substitute for professional veterinary advice. Always consult a licensed veterinarian for your pet's health needs."
 primary_color = "#0e7490"
 hero_color_1 = "#000d0c"

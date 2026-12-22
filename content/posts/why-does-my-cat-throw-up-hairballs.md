@@ -37,7 +37,7 @@ Most swallowed hair travels through the digestive tract and leaves in the litter
 
 The sound is unmistakable: a hacking, heaving, abdominal-contraction routine, often ending with a cylinder of hair on the floor. The cylindrical shape comes from the esophagus, which the clump squeezes through on the way up.
 
-One misconception worth correcting: coughing is not the same as vomiting. A cat crouched low with neck extended, coughing dry hacks and producing nothing, may have asthma or another airway problem. Owners often assume "hairball" for both. They aren't the same, and [feline asthma](/feline-asthma-explained/) is common enough that a persistent dry cough should get checked.
+One misconception worth correcting: coughing is not the same as vomiting. A cat crouched low with neck extended, coughing dry hacks and producing nothing, may have asthma or another airway problem. Owners often assume "hairball" for both. They aren't the same, and [feline asthma](/why-is-my-cat-sneezing/) is common enough that a persistent dry cough should get checked.
 
 ## How often is normal?
 
@@ -109,7 +109,7 @@ A good slicker brush or grooming glove, hairball-control food, and a puzzle feed
 
 ## When hairballs are really something else
 
-A handful of conditions get mislabeled as "just hairballs": [inflammatory bowel disease](/inflammatory-bowel-disease-dogs/), chronic pancreatitis, hyperthyroidism, kidney disease, food allergies, intestinal lymphoma in older cats, and asthma. Some of these look alike from the couch. That's why a cat who has vomited weekly for months shouldn't be written off as a hairball cat.
+A handful of conditions get mislabeled as "just hairballs": [inflammatory bowel disease](/why-does-my-dog-have-diarrhea-with-blood/), chronic pancreatitis, hyperthyroidism, kidney disease, food allergies, intestinal lymphoma in older cats, and asthma. Some of these look alike from the couch. That's why a cat who has vomited weekly for months shouldn't be written off as a hairball cat.
 
 You don't need to panic over every hairball. Just don't normalize a pattern.
 

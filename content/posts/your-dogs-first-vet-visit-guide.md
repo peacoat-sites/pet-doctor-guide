@@ -57,7 +57,7 @@ Depending on your dog's age and what they've had before, the vet may start or co
 
 Leptospirosis is core for all dogs under AAHA's 2024 update. Non-core vaccines like Lyme and influenza depend on where you live and your dog's lifestyle.
 
-The vet will also discuss [heartworm prevention](/dog-heartworm-prevention-guide/) and flea/tick control. These aren't optional in most of the US, they're standard preventive care, and skipping them gets expensive fast.
+The vet will also discuss [heartworm prevention](/pet-medication-side-effects/) and flea/tick control. These aren't optional in most of the US, they're standard preventive care, and skipping them gets expensive fast.
 
 ## Questions to Ask
 

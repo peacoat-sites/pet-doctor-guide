@@ -61,7 +61,7 @@ Some of these are obvious. Some are easy to miss when you've got multiple cats s
 
 **Blood in the urine.** Pink, red, or brownish tinge in the box or on the litter is alarming, but here's what's useful to know: a small amount of blood is common with feline cystitis and doesn't automatically mean infection. It does mean your cat needs evaluation.
 
-**Urinating outside the litter box.** When cats hurt or feel urgent, they sometimes don't make it to the box, or they start avoiding it because they associate it with pain. Sudden elimination on cool surfaces like tile or a bathtub is a known pain behavior. Our article on [cat not using the litter box causes](/cat-not-using-litter-box-causes/) covers all the reasons this happens, but urinary tract pain ranks near the top.
+**Urinating outside the litter box.** When cats hurt or feel urgent, they sometimes don't make it to the box, or they start avoiding it because they associate it with pain. Sudden elimination on cool surfaces like tile or a bathtub is a known pain behavior. Our article on [cat not using the litter box causes](/) covers all the reasons this happens, but urinary tract pain ranks near the top.
 
 **Excessive licking of the genital area.** Cats lick at discomfort. Obsessive grooming of the lower belly or genitals often signals urinary irritation.
 
@@ -129,7 +129,7 @@ Having a decent pet first aid kit on hand is genuinely useful for cat owners man
 
 ---
 
-Urinary problems in cats sit in that frustrating space where some cases can legitimately wait until Monday morning, and others need you in the car right now. The key is knowing which is which. Paying close attention to your cat's litter box habits, acting fast when something looks wrong, and building a relationship with your vet ahead of a crisis, those three things will help you far more than any home remedy. If you're already seeing your vet regularly, her annual checkup is the perfect time to talk about urinary health proactively. Check out what a [cat annual vet visit typically covers](/cat-annual-vet-visit-what-to-expect/) so you know what questions to ask.
+Urinary problems in cats sit in that frustrating space where some cases can legitimately wait until Monday morning, and others need you in the car right now. The key is knowing which is which. Paying close attention to your cat's litter box habits, acting fast when something looks wrong, and building a relationship with your vet ahead of a crisis, those three things will help you far more than any home remedy. If you're already seeing your vet regularly, her annual checkup is the perfect time to talk about urinary health proactively. Check out what a [cat annual vet visit typically covers](/dog-cat-vaccine-schedule/) so you know what questions to ask.
 
 ---
 
@@ -142,16 +142,9 @@ Urinary problems in cats sit in that frustrating space where some cases can legi
 
 ---
 
-## Sources
-
-- [Felix Maltz](https://www.pexels.com/@ektra)
-
----
-
 ## Recommended Resources
 
 > **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
 
 - **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
 - **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.
-

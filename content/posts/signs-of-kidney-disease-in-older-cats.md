@@ -123,8 +123,6 @@ The best thing you can do right now, if any of this felt uncomfortably familiar 
 
 ---
 
----
-
 ## Recommended Resources
 
 > **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*

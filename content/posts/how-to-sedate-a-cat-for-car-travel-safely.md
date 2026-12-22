@@ -28,7 +28,7 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 Most articles about sedating cats for travel bury the actual useful information under so many "always ask your vet first" disclaimers that you finish reading knowing nothing more than when you started. So let's fix that.
 
-Here's the real situation: cats can be safely sedated or chemically calmed for car trips, but the method that works depends on your [cat's health status](/cat-annual-vet-visit-what-to-expect/), the length of the trip, and whether you've tested anything before the day you actually need it to work. That last part is where most people fail.
+Here's the real situation: cats can be safely sedated or chemically calmed for car trips, but the method that works depends on your [cat's health status](/dog-cat-vaccine-schedule/), the length of the trip, and whether you've tested anything before the day you actually need it to work. That last part is where most people fail.
 
 ## What "Sedation" Actually Means for a Car Trip
 
@@ -88,7 +88,6 @@ Keep [the ASPCA Poison Control Center number](https://www.aspca.org/pet-care/ani
 ## Sources
 
 - [the ASPCA Poison Control Center number](https://www.aspca.org/pet-care/animal-poison-control)
-- [Maria Sanchez](https://www.pexels.com/@mariisanz11)
 
 ---
 
@@ -104,4 +103,3 @@ Keep [the ASPCA Poison Control Center number](https://www.aspca.org/pet-care/ani
 
 - **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
 - **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.
-

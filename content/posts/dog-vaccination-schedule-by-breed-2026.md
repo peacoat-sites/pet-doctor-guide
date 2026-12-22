@@ -185,7 +185,7 @@ Watch for these and call your vet:
 - Facial swelling (allergic reaction)
 - Seizures
 
-Report any reaction to your vet, there's a national Veterinary Adverse Event Reporting System (VAERS). Documentation helps identify patterns.
+Report any reaction to your vet. They can report it to the vaccine's manufacturer and to the [USDA Center for Veterinary Biologics](https://www.aphis.usda.gov/veterinary-biologics/adverse-event-reporting), which tracks problems with animal vaccines.
 
 ## Sources
 

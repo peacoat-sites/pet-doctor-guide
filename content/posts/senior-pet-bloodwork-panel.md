@@ -42,7 +42,7 @@ Senior bloodwork gives you a baseline. Even if everything comes back normal this
 
 ## What's Actually in a Senior Panel
 
-A basic senior panel typically includes two components: a [complete blood count (CBC)](/blood-work-for-dogs-explained/) and a chemistry panel, sometimes with add-ons depending on your pet's age, breed, and history.
+A basic senior panel typically includes two components: a [complete blood count (CBC)](/) and a chemistry panel, sometimes with add-ons depending on your pet's age, breed, and history.
 
 **The CBC** looks at blood cells. Red blood cell counts tell you about anemia and hydration status. White blood cell counts signal infection, inflammation, or immune problems. Platelet counts matter for clotting.
 

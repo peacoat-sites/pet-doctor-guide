@@ -28,13 +28,13 @@ lastmod: 2026-11-16T16:00:00Z
 ---
 Your cat has been hiding under the bed for three days. She's barely touched her food. When you try to coax her out, she hisses, which she has never done before. You're worried, but you're also second-guessing yourself: is this stress, is she sick, or is this just a cat being a cat? The truth is, those three things are often tangled together, and figuring out which is which can genuinely change how fast she gets better.
 
-Cats are hardwired to mask vulnerability. In the wild, showing weakness invites predators, so they've evolved to bottle things up until they can't anymore. That's not dramatic instinct leftover from ancient ancestors. It shows up every single day in domestic cats, making stress one of the most underdiagnosed problems in feline medicine. Cats who come in for "sudden vomiting" or "[stopped using the litter box](/cat-not-using-litter-box-causes/)" are often dealing with stress that's been building for weeks before physical symptoms surface.
+Cats are hardwired to mask vulnerability. In the wild, showing weakness invites predators, so they've evolved to bottle things up until they can't anymore. That's not dramatic instinct leftover from ancient ancestors. It shows up every single day in domestic cats, making stress one of the most underdiagnosed problems in feline medicine. Cats who come in for "sudden vomiting" or "[stopped using the litter box](/)" are often dealing with stress that's been building for weeks before physical symptoms surface.
 
 ## What Cat Stress Actually Looks Like
 
 Stress in cats isn't always obvious. It rarely announces itself. What it does instead is show up wearing the costume of other problems.
 
-Behavioral signs are usually the first clues. Hiding is the big one, and our article on [cat hiding behavior explained](/cat-hiding-behavior-explained/) goes deep on why cats retreat and when it crosses from normal into concerning. Beyond hiding, watch for reduced grooming or, conversely, over-grooming to the point of creating bald patches (called psychogenic alopecia). Watch for aggression that feels out of character. Watch for a cat who suddenly seems glued to your side when they've always been independent, or one who wants nothing to do with you when they used to be your shadow.
+Behavioral signs are usually the first clues. Hiding is the big one, and our article on [cat hiding behavior explained](/) goes deep on why cats retreat and when it crosses from normal into concerning. Beyond hiding, watch for reduced grooming or, conversely, over-grooming to the point of creating bald patches (called psychogenic alopecia). Watch for aggression that feels out of character. Watch for a cat who suddenly seems glued to your side when they've always been independent, or one who wants nothing to do with you when they used to be your shadow.
 
 Physical signs follow when stress becomes chronic:
 
@@ -63,7 +63,7 @@ Understanding the trigger is half the solution. Cats are territorial, routine-de
 
 ## Stress and Urinary Problems: The Connection You Need to Know
 
-This link matters enough to deserve its own section. Feline idiopathic cystitis (FIC), often called stress cystitis, is a condition where stress directly causes inflammation in the bladder without any infection present. The cat strains to urinate, may have blood in the urine, and often stops using the litter box entirely. You can read more about the signs in our piece on [cat urinary tract infection signs](/cat-urinary-tract-infection-signs/), but be aware that stress-triggered cystitis isn't technically an infection and won't respond to antibiotics.
+This link matters enough to deserve its own section. Feline idiopathic cystitis (FIC), often called stress cystitis, is a condition where stress directly causes inflammation in the bladder without any infection present. The cat strains to urinate, may have blood in the urine, and often stops using the litter box entirely. You can read more about the signs in our piece on [cat urinary tract infection signs](/), but be aware that stress-triggered cystitis isn't technically an infection and won't respond to antibiotics.
 
 In male cats especially, this can escalate quickly into a urethral blockage, which is a genuine, life-threatening emergency. If your male cat is straining to urinate and producing little or nothing, don't wait. Don't try home remedies. Go to an emergency vet now.
 

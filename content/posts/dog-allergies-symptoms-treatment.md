@@ -50,7 +50,7 @@ Not all allergies are the same, and treatment depends entirely on which type you
 
 **Food allergies** are less common than most people assume. True food allergies account for roughly 10-15% of all allergic skin disease in dogs, according to veterinary dermatology literature referenced by resources like [PetMD's veterinary resource library](https://www.petmd.com/). The most common food allergens are beef, dairy, chicken, wheat, and lamb, in roughly that order. Food allergies don't usually cause vomiting and diarrhea. They cause skin problems, just like environmental allergies, which is why they're frequently missed.
 
-**Flea allergy dermatitis (FAD)** is triggered not by the flea itself but by proteins in flea saliva. A single flea bite can cause a reaction that lasts for weeks in a sensitized dog. You don't need to find a flea on your dog to diagnose this. If you see even one flea, or your dog has been in a yard where other animals roam, FAD is on the table. Read more about staying ahead of this with year-round [flea and tick prevention for dogs](/flea-tick-prevention-dogs/).
+**Flea allergy dermatitis (FAD)** is triggered not by the flea itself but by proteins in flea saliva. A single flea bite can cause a reaction that lasts for weeks in a sensitized dog. You don't need to find a flea on your dog to diagnose this. If you see even one flea, or your dog has been in a yard where other animals roam, FAD is on the table. Read more about staying ahead of this with year-round [flea and tick prevention for dogs](/).
 
 ---
 
@@ -66,7 +66,7 @@ The classic symptom everyone knows is scratching, but allergies in dogs produce 
 - Recurring skin infections (bacterial or yeast), which smell musty or sour
 - Hair loss in the areas being scratched or licked
 
-**Ear symptoms:** Allergic dogs get ear infections constantly. If your dog has had more than one ear infection in a year, allergies should be on your radar. The inflammation from allergies changes the environment in the ear canal and makes it a perfect breeding ground for yeast and bacteria. You can read more about what those infections look like in our guide to [dog ear infection symptoms and treatment](/dog-ear-infection-symptoms-treatment/).
+**Ear symptoms:** Allergic dogs get ear infections constantly. If your dog has had more than one ear infection in a year, allergies should be on your radar. The inflammation from allergies changes the environment in the ear canal and makes it a perfect breeding ground for yeast and bacteria. You can read more about what those infections look like in our guide to [dog ear infection symptoms and treatment](/how-to-treat-ear-mites-in-dogs/).
 
 **Gastrointestinal symptoms** (more specific to food allergies) include loose stools, gas, or occasional vomiting. If your dog's GI symptoms coincide with skin problems, food allergy moves up the list.
 
@@ -125,7 +125,7 @@ Medicated shampoos containing chlorhexidine or miconazole help control the secon
 - Bathing more frequently with a gentle, dog-specific shampoo
 - Removing a suspected allergen from the environment (a new laundry detergent used on their bedding, a new treat)
 
-If your dog's symptoms include vomiting alongside the skin issues, check out our guide on [dog vomiting: when to worry](/cat-vomiting-when-to-worry/) for help sorting out whether there's more going on.
+If your dog's symptoms include vomiting alongside the skin issues, check out our guide on [dog vomiting: when to worry](/) for help sorting out whether there's more going on.
 
 ---
 

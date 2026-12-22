@@ -11,7 +11,7 @@
     <div class="dw-art-main">
       <nav class="dw-crumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/posts/">All guides</a></nav>
       <h1 class="dw-h1">{{ if $hub }}{{ $hub.h1 }}{{ else if $isTerm }}{{ $label }}{{ else if eq .Kind "taxonomy" }}{{ if eq .Data.Plural "tags" }}All tags{{ else }}All topics{{ end }}{{ else }}{{ .Title }}{{ end }}</h1>
-      {{ if $hub }}<p class="dw-lede">{{ $hub.intro }}</p>{{ else }}{{ with .Description }}<p class="dw-lede">{{ . }}</p>{{ else }}{{ if $isTerm }}<p class="dw-lede">{{ len .Pages }} plain-English {{ cond (eq (len .Pages) 1) "answer" "answers" }} about {{ lower $label }}, newest first.</p>{{ end }}{{ end }}{{ end }}
+      {{ if $hub }}<p class="dw-lede">{{ $hub.intro }}</p>{{ else }}{{ with .Description }}<p class="dw-lede">{{ . }}</p>{{ else }}{{ if $isTerm }}<p class="dw-lede">{{ len .Pages }} plain-English {{ cond (eq (len .Pages) 1) "answer" "answers" }} about {{ lower ($label | htmlUnescape) }}, newest first.</p>{{ end }}{{ end }}{{ end }}
     </div>
   </header>
 
@@ -69,7 +69,7 @@
     </section>
     {{ end }}
     <section class="dw-listblock" aria-labelledby="dw-all">
-      <h2 id="dw-all">{{ if $hub }}All guides on this topic{{ else if $isTerm }}Every {{ lower $label }} guide{{ else }}Every guide{{ end }}</h2>
+      <h2 id="dw-all">{{ if $hub }}All guides on this topic{{ else if $isTerm }}Every {{ lower ($label | htmlUnescape) }} guide{{ else }}Every guide{{ end }}</h2>
       <ol class="dw-rowlist has-thumb">
         {{ range .Pages.ByPublishDate.Reverse }}
         <li data-path="{{ .RelPermalink }}">

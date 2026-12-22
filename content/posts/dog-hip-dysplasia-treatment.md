@@ -27,7 +27,7 @@ faqs:
     a: "In my experience, yes, with appropriate expectations. Fish oil won't reverse structural changes or replace pain medication, but the anti-inflammatory effects of EPA and DHA are among the better-supported claims in veterinary nutritional medicine. Use a product that lists the actual EPA and DHA content (not just total omega-3s), and dose around 75-100mg of combined EPA+DHA per kilogram of body weight daily. It takes 4-6 weeks to see the full effect."
 ---
 
-One in five dogs will develop [hip dysplasia](/signs-of-hip-dysplasia-in-large-breed-puppies/) at some point in their life. That's not a worst-case estimate from a breed-specific rescue group; that's a figure drawn from decades of orthopedic screening data compiled by the Orthopedic Foundation for Animals (OFA), which has been evaluating canine hip radiographs since 1966. If you have a large-breed dog, especially a German Shepherd, Labrador, or Golden Retriever, that number climbs significantly higher. Some studies put the rate in certain Golden Retriever lines above 70%.
+One in five dogs will develop [hip dysplasia](/signs-of-arthritis-in-dogs/) at some point in their life. That's not a worst-case estimate from a breed-specific rescue group; that's a figure drawn from decades of orthopedic screening data compiled by the Orthopedic Foundation for Animals (OFA), which has been evaluating canine hip radiographs since 1966. If you have a large-breed dog, especially a German Shepherd, Labrador, or Golden Retriever, that number climbs significantly higher. Some studies put the rate in certain Golden Retriever lines above 70%.
 
 You're probably reading this because your dog just got a diagnosis, or your vet mentioned they're "watching the hips," or your dog has started bunny-hopping up the stairs and you're putting the pieces together. Wherever you are in this process, I want you to know: hip dysplasia is not a death sentence, and in most cases it's very manageable. Outcomes range from completely normal quality of life with conservative management to full athletic recovery after surgery. What makes the difference almost every time is how early owners catch it and how consistently they follow through on a treatment plan.
 
@@ -103,7 +103,7 @@ Most hip dysplasia management happens at a measured pace, but a few things warra
 - Your dog cries out when touched in the hip area or when rising
 - Any medication change that results in vomiting, loss of appetite, or visible behavior change
 
-The first time I saw acute muscle atrophy happen fast, I almost missed it. It was a client's Golden who'd been stable on Carprofen for two years; they mentioned in passing at a routine visit that she seemed to be "getting skinnier in the back." The hindquarter muscle loss turned out to be significant and was signaling that her [pain management](/pet-pain-management-options/) had become insufficient. We caught it, adjusted the protocol, and added rehab. But it was a reminder that stable doesn't mean unchanging.
+The first time I saw acute muscle atrophy happen fast, I almost missed it. It was a client's Golden who'd been stable on Carprofen for two years; they mentioned in passing at a routine visit that she seemed to be "getting skinnier in the back." The hindquarter muscle loss turned out to be significant and was signaling that her [pain management](/pet-medication-side-effects/) had become insufficient. We caught it, adjusted the protocol, and added rehab. But it was a reminder that stable doesn't mean unchanging.
 
 ## Sources
 

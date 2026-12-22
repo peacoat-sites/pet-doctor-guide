@@ -16,7 +16,7 @@ slug: "cvs-now-fills-pet-prescriptions-at-9000-locations-nationwide"
 affiliate_disclosure: true
 ---
 
-Starting July 21, 2026, CVS Health opened its roughly 9,000 pharmacy locations nationwide to dog and cat prescriptions, filled right at the same counter where you pick up your own blood pressure medication. Because this is genuinely good news for a lot of [pet owners](/new-world-screwworm-in-us-pets-what-dog-and-cat-owners-must-know/), but there are real practical questions you need answered before you show up at the CVS drive-through with your dog's antibiotic script.
+Starting July 21, 2026, CVS Health opened its roughly 9,000 pharmacy locations nationwide to dog and cat prescriptions, filled right at the same counter where you pick up your own blood pressure medication. Because this is genuinely good news for a lot of [pet owners](/felpreva-what-cat-owners-should-know-about-the-new-fda-approved-parasi/), but there are real practical questions you need answered before you show up at the CVS drive-through with your dog's antibiotic script.
 
 Here's the short version of what happened: CVS Health announced the expansion on July 21, 2026, and it covers a wide range of medications, including antibiotics, allergy treatments, flea and tick control products, insulin, and pain relievers. According to the CVS Health press release, pet owners can bring in a written prescription from their vet or have the vet contact CVS directly, and the prescriptions qualify for the same services as human ones, meaning automatic refills, prescription syncing, and in some cases home delivery. That last part is significant. If your dog is on a long-term medication like insulin or a daily allergy pill, syncing it with your own monthly CVS pickup could genuinely reduce the mental load of managing pet care.
 
@@ -28,7 +28,7 @@ What most people don't realize is how directly this addresses a problem the vete
 
 The most immediate practical upside is same-day access. Pet owners sometimes find themselves stuck over a holiday weekend with a dog who needs more metronidazole or a cat who ran out of prednisolone. Calling around to find a 24-hour vet or urgent care that could write and fill a prescription was exhausting and expensive. With CVS locations in most zip codes in the country, including plenty that are open until 9 or 10 PM, that particular nightmare gets a lot shorter.
 
-The prescription syncing option is worth paying attention to if your pet is on anything chronic. [Diabetes management](/dog-diabetes-management/) in dogs and cats is already complicated. The last thing you need is insulin arriving three days late because you forgot to reorder. Syncing your dog's Vetsulin refill with your own monthly pickup is the kind of small logistical win that actually matters over time.
+The prescription syncing option is worth paying attention to if your pet is on anything chronic. [Diabetes management](/dog-calorie-calculator/) in dogs and cats is already complicated. The last thing you need is insulin arriving three days late because you forgot to reorder. Syncing your dog's Vetsulin refill with your own monthly pickup is the kind of small logistical win that actually matters over time.
 
 One thing I want to flag: CVS filling a prescription doesn't mean CVS is diagnosing your pet or recommending medications. Your vet still has to write the script. The pharmacist can answer questions about drug interactions and dosing, which is genuinely useful, but they're working from what the vet ordered. Don't expect to walk in and describe symptoms and walk out with antibiotics. That's not how this works, and it shouldn't be.
 
@@ -51,7 +51,7 @@ When you bring a pet prescription to CVS, the process mirrors what you'd do for 
 
 A few things worth asking the pharmacist when you pick up: whether the medication comes in a formulation your pet will actually take (a pill versus a liquid can make or break compliance with a cat), what the storage requirements are, and whether there are any known interactions with other medications your pet is on. Pharmacists are genuinely good at that last question. Use them.
 
-Also confirm pricing before you assume CVS is cheaper. In-store pricing can vary, and depending on your [pet insurance](/pet-insurance-worth-it/) policy, you may or may not be able to submit CVS receipts for reimbursement. Check with your insurer. Most pet insurance companies accept receipts from licensed pharmacies, which CVS absolutely is, but the claims process may look slightly different than your usual vet invoice.
+Also confirm pricing before you assume CVS is cheaper. In-store pricing can vary, and depending on your [pet insurance](/pet-insurance-that-covers-pre-existing-conditions-options/) policy, you may or may not be able to submit CVS receipts for reimbursement. Check with your insurer. Most pet insurance companies accept receipts from licensed pharmacies, which CVS absolutely is, but the claims process may look slightly different than your usual vet invoice.
 
 ## The Bigger Picture for Pet Owners Right Now
 

@@ -27,7 +27,7 @@ faqs:
     a: "A little, but not much. Most cats engage for a few minutes and lose interest, and there's no physical or cognitive challenge involved. It's fine as background enrichment, but don't count it as a substitute for active play or foraging opportunities."
 ---
 
-Sixty percent of indoor cats show signs of chronic stress or boredom, according to a 2023 survey by the International [Cat Care](/senior-cat-care-changes/) organization. Sixty percent. I think about that number every time someone tells me their cat is "totally fine" while it's sitting on the couch licking the same spot on its leg for the fourth hour in a row.
+Sixty percent of indoor cats show signs of chronic stress or boredom, according to a 2023 survey by the International [Cat Care](/) organization. Sixty percent. I think about that number every time someone tells me their cat is "totally fine" while it's sitting on the couch licking the same spot on its leg for the fourth hour in a row.
 
 Indoor cats live longer than outdoor cats on average, sometimes significantly so. Studies consistently show outdoor cats live 2-5 years compared to 12-18 years for indoor cats. That's a trade worth making. But longevity without quality of life isn't really a win, and what I see in clinical practice is a lot of cats who are technically healthy and quietly going out of their minds.
 
@@ -74,7 +74,7 @@ The rotation piece is genuinely important and easy to forget. Cats habituate fas
 
 Scatter feeding (hiding small amounts of dry kibble around the room or in multiple dishes) is one of the highest-impact, lowest-cost changes available. It takes about thirty seconds and has been associated with reduced anxiety-related behaviors in about 60-70% of cases within two weeks. If your cat is on a measured kibble diet, scatter feeding is worth doing daily.
 
-Scenario: Multi-cat household, two cats with escalating tension and one cat hiding under the bed for most of the day. Action taken: Added three vertical cat trees (two were secondhand from Facebook Marketplace, total spend $65), created separate feeding stations, and introduced twice-daily wand play. Result: Within four weeks, [hiding behavior](/cat-hiding-behavior-explained/) dropped from roughly 8 hours a day to under 2, and the aggression incidents went from daily to a couple of times per week.
+Scenario: Multi-cat household, two cats with escalating tension and one cat hiding under the bed for most of the day. Action taken: Added three vertical cat trees (two were secondhand from Facebook Marketplace, total spend $65), created separate feeding stations, and introduced twice-daily wand play. Result: Within four weeks, [hiding behavior](/) dropped from roughly 8 hours a day to under 2, and the aggression incidents went from daily to a couple of times per week.
 
 ## The Environmental Stuff That Makes a Bigger Difference Than Toys
 

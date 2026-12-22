@@ -83,12 +83,13 @@ It's a completely reasonable thing to feel. Ask your vet specifically about what
 
 ---
 
+Separation anxiety is hard, but it's not hopeless. Dogs improve most when their owners stop expecting fast results and build a consistent routine they can actually stick to. Start with a good camera so you know what you're really dealing with. Talk to your vet before you buy twelve supplements off Amazon. And be patient with yourself, too. This is exhausting to manage, and the fact that you're looking for real answers means you're already doing something right.
+
 ## Sources
+
 - [PetMD's veterinary resource library](https://www.petmd.com/)
 - [the American Veterinary Medical Association (AVMA)](https://www.avma.org/)
 - [the AAHA hospital accreditation standards](https://www.aaha.org/)
-
-Separation anxiety is hard, but it's not hopeless. Dogs improve most when their owners stop expecting fast results and build a consistent routine they can actually stick to. Start with a good camera so you know what you're really dealing with. Talk to your vet before you buy twelve supplements off Amazon. And be patient with yourself, too. This is exhausting to manage, and the fact that you're looking for real answers means you're already doing something right.
 
 ---
 
@@ -102,4 +103,3 @@ Separation anxiety is hard, but it's not hopeless. Dogs improve most when their 
 
 - **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
 - **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.
-

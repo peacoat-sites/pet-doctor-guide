@@ -81,7 +81,7 @@ A cat who just switched from wet to dry food will drink more water. Full stop. T
 
 Where this gets tricky: sometimes a cat doesn't compensate enough, which contributes to concentrated urine and crystal formation. The [American Veterinary Medical Association (AVMA)](https://www.avma.org/) has consistently supported wet food as the better default hydration strategy for cats, especially those with any history of urinary issues. That position is well supported. Dry food isn't poison, but cats evolved as desert hunters who got most of their moisture from prey, and their thirst drive is genuinely weak compared to dogs.
 
-The CKD bar is the one that should catch your eye. A cat with [kidney disease](/cat-kidney-disease-diet/) on an all-dry diet may be drinking nearly nine times what a healthy cat on wet food drinks. The body is desperately trying to flush toxins the kidneys can't concentrate properly.
+The CKD bar is the one that should catch your eye. A cat with [kidney disease](/categories/common-conditions/) on an all-dry diet may be drinking nearly nine times what a healthy cat on wet food drinks. The body is desperately trying to flush toxins the kidneys can't concentrate properly.
 
 ## When It's an Emergency vs. When It Can Wait
 

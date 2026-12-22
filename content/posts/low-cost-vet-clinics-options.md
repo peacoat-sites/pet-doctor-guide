@@ -74,14 +74,6 @@ This is where people get stuck, so let me be direct about what actually works.
 
 **Step 6: Ask your regular vet about a payment plan before you assume you can't afford them.** A lot of practices will work with established clients. They'd rather get paid over three months than lose a patient relationship entirely.
 
-| Option | Typical Services | Best For | Limitations |
-|---|---|---|---|
-| Nonprofit/humane clinic | Vaccines, spay/neuter, basic sick visits | Routine + preventive care | Limited diagnostics, may have waitlists |
-| Vet school hospital | Full diagnostics, surgery, specialist care | Complex or expensive problems | Longer appointments, travel required |
-| Mobile/pop-up clinics | Vaccines, microchip, flea/HW prevention | Annual wellness only | No sick visits, no exam for illness |
-| SPCA open clinic | Vaccines, neuter, sometimes basic illness | Routine care on a budget | Varies hugely by location |
-| Private vet + payment plan | Full-service care | Established patients, relationship care | Approval not guaranteed |
-
 ## Red Flags to Watch For
 
 Not every "discount" option is created equal, and there are some things worth being cautious about.

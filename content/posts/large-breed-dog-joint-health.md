@@ -82,16 +82,6 @@ As of June 2026, the [AAHA pain management guidelines](https://www.aaha.org/) in
 
 **Worked example:** A 9-year-old Rottweiler named Mako was brought in after his owner noticed him avoiding his dog bed (which required stepping into a raised frame). Rather than jumping straight to medication, we started with a certified canine rehabilitation therapist for four weeks of hydrotherapy and targeted strengthening exercises. Combined with prescription Meloxicam at a low maintenance dose, Mako's gait score improved measurably over six weeks, and his owner was able to reduce the Meloxicam frequency under vet guidance at the 3-month mark.
 
-## Sources
-
-- Zink & Van Dyke, *Canine Sports Medicine and Rehabilitation* (2nd ed.): Comprehensive reference on exercise physiology and joint mechanics in dogs, with specific large-breed guidance.
-- *Veterinary Journal* (2020): Study on the relationship between caloric intake during growth phase and orthopedic disease incidence in large breed dogs.
-- Roush et al., *Journal of Veterinary Internal Medicine* (2010): Controlled study on omega-3 fatty acid supplementation and mobility outcomes in dogs with osteoarthritis.
-- University of Liverpool (2019): Study correlating body condition score with age of osteoarthritis symptom onset in dogs; found overweight dogs developed symptoms approximately 2.5 years earlier.
-- [AAHA Canine Life Stage Guidelines](https://www.aaha.org/): Current standards for pain management and preventive care in dogs, updated through 2025-2026.
-
----
-
 ### FAQ
 
 #### At what age should I start thinking about joint health in a large breed dog?
@@ -114,6 +104,14 @@ Intermittent limping is still worth an X-ray conversation with your vet, especia
 
 I keep coming back to Nutramax Cosequin DS for glucosamine/chondroitin because it's one of the few that has published independent testing behind it. For omega-3s, what matters most is the actual EPA+DHA content per serving, not the marketing. Check the label numbers, not the brand name.
 
+## Sources
+
+- Zink & Van Dyke, *Canine Sports Medicine and Rehabilitation* (2nd ed.): Comprehensive reference on exercise physiology and joint mechanics in dogs, with specific large-breed guidance.
+- *Veterinary Journal* (2020): Study on the relationship between caloric intake during growth phase and orthopedic disease incidence in large breed dogs.
+- Roush et al., *Journal of Veterinary Internal Medicine* (2010): Controlled study on omega-3 fatty acid supplementation and mobility outcomes in dogs with osteoarthritis.
+- University of Liverpool (2019): Study correlating body condition score with age of osteoarthritis symptom onset in dogs; found overweight dogs developed symptoms approximately 2.5 years earlier.
+- [AAHA Canine Life Stage Guidelines](https://www.aaha.org/): Current standards for pain management and preventive care in dogs, updated through 2025-2026.
+
 ---
 
 *This article is for general informational purposes only and does not constitute veterinary advice. Pet health symptoms can have many causes and require professional evaluation. Always consult a licensed veterinarian for diagnosis and treatment specific to your pet.*
@@ -127,4 +125,3 @@ I keep coming back to Nutramax Cosequin DS for glucosamine/chondroitin because i
 - **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
 - **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.
 - **[Nutramax Cosequin Senior Dog Soft Chews (60ct)](https://www.amazon.com/dp/B07218JGWH/?tag=contentportfo-20)** (~$32), Senior-specific Cosequin formula with added Omega-3s, designed for aging dogs with joint and immune health needs.
-

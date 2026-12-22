@@ -83,7 +83,7 @@ For example, if a 9-year-old Labrador presented with bilateral elbow dysplasia a
 
 ## Supplements: What's Worth It and What Isn't
 
-Omega-3 fatty acids (specifically EPA and DHA from fish oil) have the best evidence of any over-the-counter supplement for inflammation. The dose that moves the needle is higher than most label recommendations: around 75-100 mg EPA+DHA per kg of body weight per day for dogs. Most fish oil capsules contain 180-300mg combined EPA/DHA, so you do the math for your dog's size. Cosequin DS and Dasuquin (both containing glucosamine and chondroitin) have decent supporting data for [joint health](/large-breed-dog-joint-health/) maintenance, though they work slowly, 6-8 weeks before you see much.
+Omega-3 fatty acids (specifically EPA and DHA from fish oil) have the best evidence of any over-the-counter supplement for inflammation. The dose that moves the needle is higher than most label recommendations: around 75-100 mg EPA+DHA per kg of body weight per day for dogs. Most fish oil capsules contain 180-300mg combined EPA/DHA, so you do the math for your dog's size. Cosequin DS and Dasuquin (both containing glucosamine and chondroitin) have decent supporting data for [joint health](/signs-of-arthritis-in-dogs/) maintenance, though they work slowly, 6-8 weeks before you see much.
 
 CBD for pets: the research is thin and inconsistent as of 2026. A Cornell study showed some positive effects in osteoarthritic dogs, but dosing is poorly standardized, federal regulation is still murky, and quality control between brands is all over the place. The guidance here is not to avoid it entirely, but not to use it *instead* of something that has better evidence.
 

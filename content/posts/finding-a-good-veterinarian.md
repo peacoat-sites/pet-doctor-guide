@@ -40,7 +40,7 @@ Rescue organizations are another underused resource. Shelters and reputable resc
 
 ## What to Look for on a First Visit (Before Your Pet Even Has a Problem)
 
-The smartest thing you can do is schedule a wellness exam with a new vet before anything goes wrong. A [$60 to $80 well-visit](/how-much-does-a-routine-vet-checkup-cost-for-a-dog/) is cheap research. You're not just checking your pet's health. You're auditing the practice.
+The smartest thing you can do is schedule a wellness exam with a new vet before anything goes wrong. A [$60 to $80 well-visit](/petflation-how-pet-owners-are-managing-rising-vet-and-food-costs/) is cheap research. You're not just checking your pet's health. You're auditing the practice.
 
 Here's what I actually pay attention to:
 

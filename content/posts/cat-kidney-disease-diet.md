@@ -52,14 +52,6 @@ B vitamins matter too, especially B12 (cobalamin). CKD cats often become deficie
 
 ## Prescription Diet vs. Home-Cooked vs. Modified Commercial Food
 
-| Option | Phosphorus Control | Palatability | Cost | Requires Vet Oversight |
-|---|---|---|---|---|
-| Prescription kidney diet (wet) | Excellent | Variable | High | Yes |
-| Prescription kidney diet (dry) | Excellent | Moderate | Moderate | Yes |
-| Home-cooked (vet nutritionist-formulated) | Excellent if done right | Often high | High (time + consult) | Yes |
-| High-quality low-phos commercial (e.g., some pates) | Moderate | Often better | Moderate | Yes |
-| Average grocery store cat food | Poor | Good | Low | Not appropriate |
-
 This conversation generates the most confusion and, honestly, the most conflict between owners and vets.
 
 **Prescription kidney diets** like Hill's k/d, Royal Canin Renal Support, and Purina NF are formulated to hit specific phosphorus, protein, and sodium targets. They're tested, consistent, and your vet can use the nutritional specs when interpreting bloodwork. The downsides are real: expensive, palatability varies wildly, and some cats simply won't eat them.
@@ -86,7 +78,7 @@ Many cat owners report their cat "only eats dry food" and resist switching. I un
 
 If your cat absolutely won't eat wet food no matter what, water fountains and adding low-sodium broth (with no onion or garlic) to dry food can help, but they're not equivalent to a wet diet. Subcutaneous fluids are another route. Your vet can teach you to give them at home, and many owners master it quickly. It genuinely improves quality of life, so don't dismiss this option.
 
-If you're dealing with related issues like inappropriate elimination, which is common in CKD cats because they're producing more urine, check out our piece on [cat not using litter box causes](/cat-not-using-litter-box-causes/) for practical guidance on setting up the environment to support them.
+If you're dealing with related issues like inappropriate elimination, which is common in CKD cats because they're producing more urine, check out our piece on [cat not using litter box causes](/) for practical guidance on setting up the environment to support them.
 
 ## When Your Cat Won't Eat the Kidney Diet
 
@@ -98,7 +90,7 @@ Phosphate binders are genuinely useful and underused. They work by binding dieta
 
 If your cat is also dealing with dental pain affecting her appetite, our guide to [cat dental disease signs](/cat-dental-disease-signs/) walks through what to look for. This is something that often gets overlooked when owners are focused on the kidney diagnosis.
 
-For general context on what gets evaluated at checkups and why it matters for managing a chronic condition like CKD, the overview of a [cat annual vet visit](/cat-annual-vet-visit-what-to-expect/) can help you know what to ask and what to expect at follow-up appointments.
+For general context on what gets evaluated at checkups and why it matters for managing a chronic condition like CKD, the overview of a [cat annual vet visit](/dog-cat-vaccine-schedule/) can help you know what to ask and what to expect at follow-up appointments.
 
 ---
 

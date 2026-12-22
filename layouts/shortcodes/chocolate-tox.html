@@ -58,7 +58,7 @@
     <div class="choctox-disclaimer">
       <b>⚠️ IMPORTANT DISCLAIMER:</b> This calculator provides general guidance only.
       If your dog has eaten chocolate, <b>contact your veterinarian or the ASPCA Animal Poison Control Center
-      (1-888-426-4435) immediately</b>. Do not wait for symptoms to appear — toxicity can be severe and
+      (1-888-426-4435) immediately</b>. Do not wait for symptoms to appear. Toxicity can be severe and
       life-threatening. <b>This tool does NOT replace veterinary advice.</b>
     </div>
 
@@ -70,12 +70,12 @@
       <label class="choctox-label">
         Type of Chocolate
         <select class="choctox-select" id="choc-type" onchange="calcChoc()">
-          <option value="0.25">White chocolate (0.25 mg/oz)</option>
-          <option value="58" selected>Milk chocolate (58 mg/oz)</option>
-          <option value="450">Dark chocolate 60–70% (450 mg/oz)</option>
-          <option value="600">Dark chocolate 70–85% (600 mg/oz)</option>
-          <option value="450">Baker's / unsweetened (450 mg/oz + high caffeine)</option>
-          <option value="800">Cocoa powder (800 mg/oz)</option>
+          <option value="1.1">White chocolate (1.1 mg/oz)</option>
+          <option value="64" selected>Milk chocolate (64 mg/oz)</option>
+          <option value="160">Semisweet or sweet dark chocolate (160 mg/oz)</option>
+          <option value="440">Very dark bar, 70% cocoa or more (counted as baker's, 440 mg/oz)</option>
+          <option value="440">Baker's / unsweetened (440 mg/oz)</option>
+          <option value="807">Cocoa powder (807 mg/oz)</option>
         </select>
       </label>
       <label class="choctox-label">
@@ -91,7 +91,7 @@
         <span class="choctox-rs">kilograms</span>
       </div>
       <div class="choctox-rc">
-        <span class="choctox-rl">Theobromine</span>
+        <span class="choctox-rl">Methylxanthines</span>
         <span class="choctox-rv" id="choc-theo">—</span>
         <span class="choctox-rs">mg total</span>
       </div>
@@ -109,10 +109,9 @@
     </div>
 
     <p class="choctox-note">
-      Thresholds based on published veterinary toxicology data. Theobromine content varies by brand and batch.
-      Caffeine in baker's chocolate adds additional risk not captured by theobromine alone.
+      Amounts per ounce and dose thresholds come from the <a href="https://www.merckvetmanual.com/toxicology/food-hazards/chocolate-toxicosis-in-animals" rel="noopener" target="_blank">Merck Veterinary Manual</a> and count theobromine and caffeine together. Merck gives no separate figure for 70% bars, so the tool uses the higher baker's chocolate figure to stay on the safe side. Content varies by brand and batch.
       Small dogs are at far greater risk than large dogs for the same amount consumed.
-      Always consult a licensed veterinarian — do not attempt to induce vomiting without professional guidance.
+      Always consult a licensed veterinarian. Do not attempt to induce vomiting without professional guidance.
     </p>
 
   </div>

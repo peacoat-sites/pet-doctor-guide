@@ -59,7 +59,7 @@ The surprise when I really looked into this: the main reason more cats don't get
 
 Cost typically runs $1,000 to $2,000 depending on your region and facility. For a cat with no other major health issues and several good years ahead on medication, the math often favors I-131 when you factor in lifetime methimazole costs, compounding fees, and ongoing bloodwork.
 
-The one real contraindication: [cats with concurrent kidney disease](/cat-kidney-disease-diet/). And this is where things get genuinely messy.
+The one real contraindication: [cats with concurrent kidney disease](/categories/common-conditions/). And this is where things get genuinely messy.
 
 ## The Kidney Problem Nobody Warns You About
 
@@ -92,7 +92,6 @@ Most cats will find the loophole. The margin for error is small.
 ## Sources
 
 - [American Veterinary Medical Association (AVMA)](https://www.avma.org/)
-- [Singlár Zsuzsa](https://www.pexels.com/@singlar-zsuzsa-413077990)
 
 ---
 
@@ -102,4 +101,3 @@ Most cats will find the loophole. The margin for error is small.
 
 - **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
 - **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.
-

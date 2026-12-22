@@ -72,7 +72,7 @@ A few things that catch first-time rescue adopters off guard.
 
 Brachycephalic dogs (bulldogs, French bulldogs, pugs, Boston terriers) commonly have structural breathing issues. You can hear this on exam, and it affects anesthesia risk significantly. If you're adopting one of these breeds, ask whether the shelter's vet assessed for BOAS (brachycephalic obstructive airway syndrome). [PetMD's veterinary resource library](https://www.petmd.com/) has a solid plain-language overview of this condition if you want to know what you're dealing with.
 
-Senior dogs (roughly 7+ years depending on size) should get [baseline bloodwork](/blood-work-for-dogs-explained/). Kidney disease, liver changes, and thyroid issues are common and manageable if you catch them early. They're also much harder and more expensive to treat once they've progressed.
+Senior dogs (roughly 7+ years depending on size) should get [baseline bloodwork](/). Kidney disease, liver changes, and thyroid issues are common and manageable if you catch them early. They're also much harder and more expensive to treat once they've progressed.
 
 Large and giant breed dogs have higher rates of orthopedic issues, cardiac disease, and certain cancers. This isn't a reason not to adopt one. It is a reason to budget for it and get good pet insurance in place immediately, not after you already have a diagnosis.
 

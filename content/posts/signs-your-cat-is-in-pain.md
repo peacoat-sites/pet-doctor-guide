@@ -31,7 +31,7 @@ Cats are brilliant liars.
 
 That sounds harsh, but it's genuinely the most important thing I can tell you before we get into any of the specifics. The cases that stand out are not the obvious ones, the dog hit by a car or the cat with a dangling limb. The cases that matter most are cats who sat quietly in a sunny spot for three weeks while their owners thought they were "just being mellow," only to arrive at the clinic with a dental abscess the size of a marble or a urinary blockage that had been building for days. Prey animals hide pain. It's wired into them. Which means by the time your cat is *obviously* suffering, things are often already pretty bad.
 
-I don't say that to scare you. I say it because recognizing the subtle stuff early is genuinely the difference between a $300 [vet visit](/cat-annual-vet-visit-what-to-expect/) and a $2,000 emergency hospitalization. So let's get into what to actually look for.
+I don't say that to scare you. I say it because recognizing the subtle stuff early is genuinely the difference between a $300 [vet visit](/dog-cat-vaccine-schedule/) and a $2,000 emergency hospitalization. So let's get into what to actually look for.
 
 <div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Cats instinctively hide pain; subtle behavioral changes often appear days before obvious symptoms.</li><li>Facial tension (squinted eyes, flattened whiskers, ears rotated back) is one of the earliest and most reliable pain indicators in cats.</li><li>Reduced grooming, appetite changes, and hiding are more significant pain signals than vocalization in most cats.</li><li>A cat who stops jumping or changes how it moves warrants a vet call within 24-48 hours, not a "wait and see" approach.</li><li>Sudden aggression in a previously calm cat is a pain response until proven otherwise.</li></ul></div>
 
@@ -53,7 +53,7 @@ Grooming changes are big. Cats in pain often stop grooming the area that hurts, 
 
 Appetite is trickier. Some cats in pain stop eating entirely. Others eat normally right up until they can't. Dental pain is a common cause of variable eating behavior: a cat who takes a few bites and walks away, drops food, or seems interested but then backs off. If you see that specific pattern, get their mouth looked at sooner rather than later. [Dental disease](/cat-dental-disease-signs/) is, as of 2026, still dramatically underdiagnosed in cats partly because owners don't think to check and partly because cats don't let you look easily.
 
-[Litter box](/cat-not-using-litter-box-causes/) behavior deserves its own mention. A cat who starts missing the box, going right next to it, or crying out while urinating is potentially in serious pain and potentially in danger. Male cats especially: straining to urinate with little or no output is an emergency. Do not wait until Monday. That's a blocked bladder and it can be fatal within 24 to 48 hours.
+[Litter box](/) behavior deserves its own mention. A cat who starts missing the box, going right next to it, or crying out while urinating is potentially in serious pain and potentially in danger. Male cats especially: straining to urinate with little or no output is an emergency. Do not wait until Monday. That's a blocked bladder and it can be fatal within 24 to 48 hours.
 
 ## Movement and Posture
 
