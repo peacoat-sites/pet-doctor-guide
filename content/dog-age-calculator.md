@@ -7,7 +7,7 @@ description: "Use the new NIH epigenetic formula to convert your dog's age to hu
 categories: ["Pet Care"]
 author: "Pet Doctor Guide Editorial Team"
 author_slug: "editorial-team"
-image: "https://images.pexels.com/photos/2958113/pexels-photo-2958113.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+image: "/img/heroes/30810890.jpg"
 ---
 
 For decades, everyone used the same shortcut: multiply your dog's age by seven to get their human equivalent. A 3-year-old dog was "21 in human years." It was easy to remember, but it was never grounded in science. We now know it significantly misrepresents how dogs actually age.

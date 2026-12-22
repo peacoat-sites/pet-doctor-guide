@@ -3,7 +3,7 @@ title: "Why Cats Throw Up Hairballs: Causes and Prevention"
 date: 2026-12-18T21:18:39.078574+00:00
 draft: false
 description: "Learn why cats vomit hairballs, what's normal, and practical ways to reduce this common problem in your home."
-image: ""
+image: "/img/heroes/32094616.jpg"
 categories: ["Symptoms"]
 tags: ["cat health", "grooming", "digestive problems"]
 author: "Pet Doctor Guide Editorial Team"

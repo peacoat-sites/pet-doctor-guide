@@ -10,6 +10,8 @@ author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-07
+image: "/img/heroes/9471937.jpg"
+image_alt: "Two dogs playing and wrestling together on sandy beach with people's feet visible"
 ---
 Bringing a new animal home is one of the most rewarding decisions you can make. It's also one of the biggest.
 

@@ -3,7 +3,8 @@ title: "Dog Vaccines Required by Law: State Rules and Requirements"
 date: 2026-12-21T23:45:04.287290+00:00
 draft: false
 description: "Learn which dog vaccines are legally required in your state, rabies laws, and what your vet needs to know about mandatory vaccinations."
-image: ""
+image: "/img/heroes/7469223.jpg"
+image_alt: "Volunteer in blue shirt holds brown dog while veterinarian administers vaccine injection"
 categories: ["Vaccines"]
 tags: ["vaccinations", "dog health", "vet visits"]
 author: "Pet Doctor Guide Editorial Team"
