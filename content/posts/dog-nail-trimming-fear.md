@@ -41,6 +41,8 @@ There's also a subset of dogs with what could be called sensory sensitivity arou
 
 The goal is usually a technique that works this Saturday. However, if a dog has a genuine fear response, meaning shaking, snapping, or completely shutting down, there is no one-session fix. What actually works is desensitization, and it takes days to weeks, not hours.
 
+![Hands gently holding a relaxed dog's paw next to a nail clipper on a towel](/img/heroes/z2-dog-nail-trimming-fear.jpg)
+
 The general process looks like this:
 
 Start with just touching the paw. Not holding it, not squeezing it. Just resting your hand on it while your dog eats something high-value. That means real high-value food: tiny bits of chicken, Ziwi Peak treats, squeeze cheese from a tube. Whatever your dog would sell their soul for. Do this every day, multiple times if you can, for a few days until the paw touch causes zero reaction.

@@ -43,6 +43,8 @@ Most diabetic cats have Type 2 diabetes, which is different from how many people
 
 Not all insulins are the same, and the type your vet prescribes matters more than most owners realize. The two most commonly used in cats right now are glargine (Lantus or Basaglar) and PZI (ProZinc). As of July 2026, glargine is still the gold standard at most feline specialty practices, largely because research supports its ability to achieve tighter glucose control and even remission in newly diagnosed cats.
 
+![A tabby cat sitting next to a food bowl and a small unlabeled insulin vial on a counter](/img/heroes/z2-how-to-manage-diabetes-in-cats-with-insulin.jpg)
+
 One critical point that cannot be overstated: **do not substitute insulin types without talking to your vet.** For example, an owner might switch from ProZinc to an over-the-counter human NPH insulin because it is cheaper. This can cause the cat to crash. NPH metabolizes differently in cats and the dosing doesn't translate directly. [PetMD's veterinary resource library](https://www.petmd.com/) has a good breakdown of insulin types if you want to read more on the pharmacology.
 
 Starting doses are almost always conservative, typically 0.25 to 0.5 units per injection twice daily, adjusted based on glucose curves. Your vet is not being timid, they're being smart. Insulin overdose causes hypoglycemia, which is a genuine emergency. Gradual titration protects your cat.

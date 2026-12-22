@@ -2,6 +2,7 @@
  "files": {
   "data/home.json": "3608abd67126170f7f12abc7a346b6b676ae564c",
   "layouts/404.html": "f307e532e854247294370d3a316bd0454e3398c6",
+  "layouts/_default/_markup/render-image.html": "12abf774eb914652ddbaacf0f33e11fe9ceed966",
   "layouts/_default/_markup/render-link.html": "04d6903314e71cba3b831208b54887d667577c8a",
   "layouts/_default/about-page.html": "f5a989087bb0d90d0b42bfe20f68494a73840ece",
   "layouts/_default/author-page.html": "0ed53227c4e0e57d7817eb8a98533c9a7ee0baac",
@@ -54,7 +55,7 @@
   "layouts/partials/topic-label.html": "3d54b4fc19db8b4749b5f0aa28ddefe4361fa032",
   "layouts/partials/trust-ribbon.html": "f42504301fbf6e5deb601f347ce1cbcc0742e9c9",
   "layouts/posts/list.html": "14643e8f976f916b3b076423317be775ccd28efc",
-  "layouts/posts/single.html": "673bf13020902deb65b89bcfd9697663a2e74785",
+  "layouts/posts/single.html": "323e75e762ad0ba43494fcc0796e5bb0b3873b5e",
   "layouts/shortcodes/amazon.html": "508086b79bb1e06ec93e8f1cdcf05b6ee06f7c7d",
   "layouts/shortcodes/chocolate-tox.html": "81d36435923376f15a08d49a8ac29a85e79a75ff",
   "layouts/shortcodes/contact-form.html": "a801390bbbb20c574a45c3bb70d72ab334b0b13d",

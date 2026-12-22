@@ -54,6 +54,8 @@ Blood alone is worth noting. It can come from the bladder, but also from the kid
 
 This is where owners lose time in both directions, rushing in for things that could wait, or waiting on things that can't.
 
+![A small dog standing on grass beside its owner's legs during a walk](/img/heroes/z2-signs-of-urinary-tract-infection-in-dogs.jpg)
+
 | What you're seeing | How urgent |
 | --- | --- |
 | Straining, nothing or only drops coming out, especially a male dog | Emergency. Go now. |

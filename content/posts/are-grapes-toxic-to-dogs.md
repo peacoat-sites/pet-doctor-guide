@@ -43,6 +43,8 @@ A dog can look fine for the first several hours and still be developing serious 
 
 There's a table worth having here, not to suggest any quantity is acceptable, but because understanding the dose-and-weight relationship helps owners gauge urgency and communicate clearly with a vet.
 
+![A bunch of dark grapes on a kitchen counter with a curious beagle looking up from the floor](/img/heroes/z2-are-grapes-toxic-to-dogs.jpg)
+
 | Dog Weight | Raisins Considered High Risk | Fresh Grapes Considered High Risk |
 |---|---|---|
 | 10 lbs (4.5 kg) | As few as 1–2 raisins | As few as 1 grape |

@@ -37,6 +37,8 @@ Beyond vaccines, the first year involves spay and neuter timing decisions, heart
 
 ## The Core Vaccine Schedule: What to Expect at Each Visit
 
+![A golden retriever puppy on a vet exam table with a stethoscope around its neck](/img/heroes/z2-puppy-vet-schedule-first-year.jpg)
+
 The standard puppy vaccine protocol recommended by most veterinarians, and consistent with guidelines from organizations like [AAHA](https://www.aaha.org/) whose hospital accreditation standards set a high bar for preventive care, looks like this:
 
 **6 to 8 weeks:** First DHPP (distemper, hepatitis and adenovirus, parvovirus, parainfluenza). This is a combination vaccine. Your puppy should also be checked for intestinal parasites, often via fecal flotation test, since roundworms and hookworms are extremely common in young puppies and can be passed to humans.

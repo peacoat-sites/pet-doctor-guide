@@ -46,6 +46,8 @@ Dry skin, contact irritants (new laundry detergent on your dog's bedding, for in
 
 Before you do anything else, look at the skin, not just the behavior. Part the fur and look at what's underneath.
 
+![A brown dog lowering its head to lick its front paw on a rug](/img/heroes/z2-why-is-my-dog-scratching-so-much.jpg)
+
 Normal skin under a scratching dog should be pink and intact. What you don't want to see: redness, thickening, greasiness, hair loss, scabs, or a smell. A yeasty, corn-chip smell points toward Malassezia (yeast infection). A foul, pustule-heavy presentation points toward bacterial pyoderma. Both of these are secondary infections, meaning something else caused the scratching and the infection moved in afterward. They need prescription treatment.
 
 Do a full-body assessment. Note where the dog scratches most. Note when it's worst (right after being outside? at night? year-round?). Note whether the ears are involved (head shaking, dark waxy debris = ears). Write this down before your vet appointment, because a concise, specific history speeds up diagnosis. "She scratches her paws every evening and her ears have smelled bad since March" gives your vet real information. "She's been scratching a lot" gives almost none.

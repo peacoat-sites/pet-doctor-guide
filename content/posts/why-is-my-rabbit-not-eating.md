@@ -3,7 +3,8 @@ title: "Why Your Rabbit Isn't Eating: Common Causes and When to Call a Vet"
 date: 2026-12-15T13:27:36.398354+00:00
 draft: false
 description: "Discover why rabbits stop eating, from dental problems to stress. Learn which signs need immediate veterinary attention and how to help."
-image: "/img/heroes/g-why-is-my-rabbit-not-eating.jpg"
+image: "/img/heroes/z-why-is-my-rabbit-not-eating.jpg"
+image_alt: "A grey rabbit sitting beside a full bowl of fresh greens and scattered hay"
 categories: ["Symptoms"]
 tags: ["dental care", "emergency care", "digestive problems", "behavior problems"]
 author: "Pet Doctor Guide Editorial Team"

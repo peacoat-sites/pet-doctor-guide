@@ -43,6 +43,8 @@ Then there's behavior, which owners tend to read as personality. A dog who snaps
 
 Aging dogs do slow down. But slowing down from pain and slowing down from normal aging look similar, and only one of them is treatable. A useful rule: if a change is new, progressing, or affects daily activities like stairs or getting up, treat it as a medical question rather than a birthday.
 
+![A grey older dog resting on a thick orthopedic bed by a window](/img/heroes/z2-signs-of-arthritis-in-dogs.jpg)
+
 Pain medication trials are actually one way vets sort this out. If a dog's movement and mood improve noticeably on prescribed pain relief, that points back to pain as the cause.
 
 ## A simple home check

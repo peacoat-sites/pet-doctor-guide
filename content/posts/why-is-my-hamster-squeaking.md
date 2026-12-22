@@ -3,7 +3,8 @@ title: "Why Is My Hamster Squeaking? 5 Sounds and What They Mean"
 date: 2026-12-16T23:34:04.065683+00:00
 draft: false
 description: "Hamster squeaking can signal happiness, stress, or health issues. Learn what different squeaks mean and when to call a vet."
-image: "/img/heroes/g-why-is-my-hamster-squeaking.jpg"
+image: "/img/heroes/z-why-is-my-hamster-squeaking.jpg"
+image_alt: "A golden hamster standing in wood shavings in front of a small wooden hideout with its mouth slightly open"
 categories: ["Symptoms"]
 tags: ["behavior problems", "vet visits"]
 author: "Pet Doctor Guide Editorial Team"

@@ -45,6 +45,8 @@ Here's the misconception worth killing: dark wax does not automatically mean mit
 
 Plenty of articles suggest mineral oil, olive oil, or baby oil in the ears. The idea is that oil smothers mites. It might, but it's slow, it's messy, and it doesn't reliably reach mites deep in the canal. It also leaves you thinking you're treating something while the infestation grows and the rabbit's ears stay sore.
 
+![A brown rabbit with upright ears sitting on a towel while a hand gently strokes its head](/img/heroes/z2-how-to-treat-ear-mites-in-rabbits.jpg)
+
 There's a second problem. If the eardrum is damaged by infection, putting liquids in the canal is a bad idea. You can't see the eardrum at home. A vet with an otoscope can.
 
 So who can skip the vet visit? Almost nobody. If you've kept rabbits a long time and a vet has diagnosed mites in your herd before, a phone call to the same vet for a repeat prescription may be reasonable. A first-time suspected case should be examined.
