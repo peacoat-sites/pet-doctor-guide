@@ -5,7 +5,7 @@ layout: "page"
 lastmod: 2026-07-15
 ---
 
-**Effective date: March 1, 2026 · Last updated: July 15, 2026**
+**Effective date: March 1, 2026 · Last updated: December 22, 2026**
 
 Pet Doctor Guide ("we," "us," or "our") operates petdoctorguide.com (the "Site"). This Privacy Policy explains what information we collect, how we use it, and your rights regarding that information.
 
@@ -42,10 +42,10 @@ We use Google Analytics to understand site traffic and improve our content. Goog
 
 ## 4. Google AdSense and DoubleClick
 
-We use Google AdSense to display advertisements. Google and its partners use cookies, including the DoubleClick (IDE) cookie, to serve ads based on your visits to this Site and other sites across the internet (interest-based advertising).
+We use Google AdSense to display ads. Third-party vendors, including Google, use cookies to serve ads based on your earlier visits to this Site or other websites. Google's advertising cookies, including the DoubleClick (IDE) cookie, let Google and its partners show you ads based on those visits.
 
 To opt out of personalized advertising:
-- Visit [Google Ad Settings](https://www.google.com/settings/ads)
+- Visit [Google Ads Settings](https://www.google.com/settings/ads)
 - Visit [www.aboutads.info/choices](http://www.aboutads.info/choices/) (DAA opt-out)
 - Visit [www.networkadvertising.org/choices](http://www.networkadvertising.org/choices/) (NAI opt-out)
 
