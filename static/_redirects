@@ -442,3 +442,8 @@
 /tags/sneezing / 301
 /tags/treatment/page/2/ / 301
 /tags/treatment/page/2 / 301
+# 2026-12-23: old article addresses still requested
+/dog-hip-dysplasia-treatment/ /signs-of-arthritis-in-dogs/ 301
+/dog-hip-dysplasia-treatment /signs-of-arthritis-in-dogs/ 301
+/parvovirus-dogs-signs-treatment/ /dog-cat-vaccine-schedule/ 301
+/parvovirus-dogs-signs-treatment /dog-cat-vaccine-schedule/ 301
