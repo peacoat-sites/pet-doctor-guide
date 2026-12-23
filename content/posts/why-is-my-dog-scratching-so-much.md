@@ -1,5 +1,5 @@
 ---
-title: "Why Is My Dog Scratching So Much? 9 Common Causes"
+title: "Why Is My Dog Scratching So Much? Common Causes and Relief"
 date: 2026-07-08T18:50:33.407035+00:00
 lastmod: 2026-11-16T16:00:00Z
 draft: false
@@ -51,14 +51,6 @@ Before you do anything else, look at the skin, not just the behavior. Part the f
 Normal skin under a scratching dog should be pink and intact. What you don't want to see: redness, thickening, greasiness, hair loss, scabs, or a smell. A yeasty, corn-chip smell points toward Malassezia (yeast infection). A foul, pustule-heavy presentation points toward bacterial pyoderma. Both of these are secondary infections, meaning something else caused the scratching and the infection moved in afterward. They need prescription treatment.
 
 Do a full-body assessment. Note where the dog scratches most. Note when it's worst (right after being outside? at night? year-round?). Note whether the ears are involved (head shaking, dark waxy debris = ears). Write this down before your vet appointment, because a concise, specific history speeds up diagnosis. "She scratches her paws every evening and her ears have smelled bad since March" gives your vet real information. "She's been scratching a lot" gives almost none.
-
-A few concrete examples from clinical experience:
-
-A Labrador mix, 4 years old, brought in for "constant scratching all summer" with no skin lesions and no flea dirt → Environmental allergy workup → Responded to Cytopoint injection within 48 hours, no recurrence when treated seasonally.
-
-A Shih Tzu with year-round scratching, chronic ear infections, red paws → Eight-week novel protein diet trial (hydrolyzed salmon) → 70% reduction in scratching, confirmed food allergy, now managed on prescription hydrolyzed diet long-term.
-
-A rescue dog, intense facial scratching, ear margin hair loss, owner also had a rash → Skin scraping confirmed sarcoptic mange → Treated with Revolution Plus, resolved in four weeks.
 
 ## The Treatment Decision: What You Can Handle at Home vs. What You Can't
 

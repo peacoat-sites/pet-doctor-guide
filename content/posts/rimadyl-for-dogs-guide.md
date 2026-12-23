@@ -78,8 +78,6 @@ Post-surgical pain management, osteoarthritis in older dogs, acute soft tissue i
 
 Here's a hypothetical example of what appropriate treatment can look like. Say a 9-year-old Golden Retriever is barely weight-bearing on a rear leg. His owner has been managing him with fish oil and rest for two months because she is nervous about medications. After an exam, the vet prescribes carprofen at a dose matched to his weight. If the arthritis pain is the main problem, many dogs show noticeable improvement within the first week or two: walking more normally, getting up more easily, and playing again. If you see little or no change in that window, tell your vet rather than raising the dose yourself. Untreated chronic pain is a real cost, and a medication given with monitoring is often the better choice.
 
-For acute injuries, the math looks different. A 4-year-old Labrador mix who strained a shoulder during a fetch session: 75mg once daily for 5 days, strict rest, and she was back to 90% by the end of that week. No ongoing treatment needed.
-
 Where carprofen is less impressive: neuropathic pain (disc disease, for instance) often requires multimodal management alongside an NSAID. And for dogs with significant anxiety-driven pain behaviors, the anti-inflammatory component alone won't get you there. Rimadyl should not be expected to solve everything, because sometimes it's one piece of a larger picture.
 
 ---

@@ -64,7 +64,7 @@ Certain breeds are genetically predisposed to demodectic mange: Chinese Shar-Pei
 
 The standard diagnostic tool is the skin scraping. Your vet scrapes the skin with a blade until capillary bleeding (that tiny bit of blood tells you you've gone deep enough), then examines the material under a microscope for mites or eggs.
 
-It is worth knowing that skin scrapings are more reliable for Demodex than for Sarcoptes. *Sarcoptes* mites are notoriously hard to find. In one study published in the journal *Veterinary Dermatology*, mites were found in fewer than 50% of confirmed sarcoptic mange cases via skin scraping alone. So a negative scraping doesn't rule out sarcoptic mange. Many vets will treat empirically based on clinical signs, and if the dog responds to treatment, that's essentially a positive diagnosis by response.
+It is worth knowing that skin scrapings are more reliable for Demodex than for Sarcoptes. *Sarcoptes* mites are notoriously hard to find, and scrapings often miss them. So a negative scraping doesn't rule out sarcoptic mange. Many vets will treat empirically based on clinical signs, and if the dog responds to treatment, that's essentially a positive diagnosis by response.
 
 PCR testing for *Sarcoptes* is becoming more available at referral labs as of 2026, and it's more sensitive than scraping. It's not everywhere yet, but if you're at a specialty dermatology practice, they may offer it.
 
@@ -88,13 +88,11 @@ The isoxazoline class of drugs (fluralaner, sarolaner, afoxolaner) has changed m
 
 <div class="stat-chart"><div class="sc-title">Typical treatment duration (weeks) by mange type and therapy</div><div class="sc-row"><span class="sc-label">Lime sulfur dip (sarcoptic)</span><span class="sc-track"><span class="sc-bar" style="width:80%"></span></span><span class="sc-val">8 weeks</span></div><div class="sc-row"><span class="sc-label">Amitraz dip (demodectic)</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">10 weeks</span></div><div class="sc-row"><span class="sc-label">Ivermectin oral (demodectic)</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">10 weeks</span></div><div class="sc-row"><span class="sc-label">Fluralaner/Bravecto (sarcoptic)</span><span class="sc-track"><span class="sc-bar" style="width:40%"></span></span><span class="sc-val">4 weeks</span></div><div class="sc-row"><span class="sc-label">Fluralaner/Bravecto (demodectic)</span><span class="sc-track"><span class="sc-bar" style="width:60%"></span></span><span class="sc-val">6 weeks</span></div><div class="sc-src">Source: Merck Veterinary Manual &amp; clinical practice data, 2026</div></div>
 
-## What Actually Happens in Treatment (Three Real Scenarios)
+## What Actually Happens in Treatment (Example Scenarios)
 
-For example, if a 4-month-old Bulldog presents with two small bald patches around the left eye, a vet might diagnose localized demodicosis via skin scraping and recommend monitoring plus benzoyl peroxide shampoo to open follicles, with lesions potentially resolving within 8 weeks without any systemic treatment.
+For example, suppose a young Bulldog has small bald patches around one eye. A vet might diagnose localized demodicosis via skin scraping and recommend monitoring plus benzoyl peroxide shampoo to open follicles, without starting systemic treatment.
 
-Rescue dog, adult, unknown history, intense scratching at ears and elbows for 3 weeks. → Vet suspects sarcoptic mange (negative scraping, positive pedal-pinna reflex). Empirical treatment with two doses of Bravecto 4 weeks apart, plus treatment of the one cat in the household. → Itching 80% improved within 2 weeks, fully resolved by week 6. Owner developed mild arm rash that cleared after 10 days without treatment.
-
-For example, if a 7-year-old Golden Retriever presents with generalized hair loss, low energy, and a positive Demodex scraping, a vet might initiate isoxazoline treatment while also running a thyroid panel, potentially confirming hypothyroidism and resolving the mange over 12 weeks with combined Simparica and levothyroxine, with long-term management of the thyroid disease becoming the ongoing priority.
+Or suppose an older Golden Retriever has generalized hair loss, low energy, and a positive Demodex scraping. A vet might start isoxazoline treatment while also running a thyroid panel. If the panel confirmed hypothyroidism, the dog would need long-term management of the thyroid disease alongside treatment for the mange.
 
 ## Sources
 

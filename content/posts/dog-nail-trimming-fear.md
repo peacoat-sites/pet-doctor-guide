@@ -31,7 +31,7 @@ This isn't a training failure on the owner's part, and it's not a "bad dog." Nai
 
 ## Why the Fear Happens in the First Place
 
-Nine times out of ten, nail fear traces back to one of two things: a quicking incident, or just never being properly introduced to the process as a puppy. The quick is the blood vessel that runs through the nail. On white or light-colored nails you can see it as a pink line. On black nails, it's invisible, which is stressful even for experienced people. When you cut into it, it bleeds, and it hurts. One bad quicking can create a fear response that lasts years.
+Nail fear often traces back to one of two things: a quicking incident, or just never being properly introduced to the process as a puppy. The quick is the blood vessel that runs through the nail. On white or light-colored nails you can see it as a pink line. On black nails, it's invisible, which is stressful even for experienced people. When you cut into it, it bleeds, and it hurts. One bad quicking can create a fear response that lasts years.
 
 But even dogs who've never been quicked can be terrified. If the first few times nails got trimmed involved a lot of force, rushing, or one person holding the dog down while another grabbed a paw, the dog learned something clear: this situation means I have no control and something uncomfortable is happening. That memory sticks around.
 

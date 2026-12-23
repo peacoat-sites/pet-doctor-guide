@@ -68,7 +68,7 @@ The surgical approach is still the gold standard. Needle aspiration alone often 
 
 The teat cannula method has gained real traction at a lot of practices over the last several years. The vet makes a small incision, places a small drainage tube, and the ear is bandaged. It's less invasive than full surgery and the results have been good in the literature, especially for smaller hematomas. Your vet may or may not offer it; it's worth asking.
 
-One thing worth knowing about post-op ear hematoma recovery: the quilting sutures, the ones that keep the ear layers pressed together while everything heals, are uncomfortable. They look a little alarming. Clients sometimes want them out early because the dog seems bothered by them. Resist that urge. Those sutures need to stay in typically three to four weeks. Removing them early is one of the most common reasons for failed surgical outcomes.
+One thing worth knowing about post-op ear hematoma recovery: the quilting sutures, the ones that keep the ear layers pressed together while everything heals, are uncomfortable. They look a little alarming. Owners may want them out early if the dog seems bothered by them. Resist that urge. Those sutures need to stay in typically three to four weeks. Removing them early is one of the most common reasons for failed surgical outcomes.
 
 ## Treating the Underlying Cause
 

@@ -56,7 +56,7 @@ What you should not do: assume the circular shape confirms it or rules it out. R
 
 **Diagnosis is done by your vet, not by you.** The tools they'll use:
 
-A Wood's lamp (black light) causes some strains of *M. canis* to fluoresce a characteristic apple-green color. It's fast and useful but not definitive; only about 50% of *M. canis* strains fluoresce, and other debris can also fluoresce. A negative Wood's lamp does not rule out ringworm.
+A Wood's lamp (black light) causes some strains of *M. canis* to fluoresce a characteristic apple-green color. It's fast and useful but not definitive; not every infection fluoresces, and other debris can also fluoresce. A negative Wood's lamp does not rule out ringworm.
 
 Direct microscopy (examining hair under a microscope) is faster than a culture but requires a skilled eye and can miss infections.
 

@@ -26,7 +26,7 @@ faqs:
     a: "For Grade I MCTs with straightforward presentation and clean margins, a confident general practitioner can absolutely manage this. For Grade II with questionable margins, any Grade III, or any sign of systemic involvement, an oncology consult is strongly recommended. Most referral appointments can be booked within 1-2 weeks, and even a single consultation gives you a roadmap even if you continue care with your regular vet."
 ---
 
-Most people who find a lump on their dog assume it's a lipoma. A fatty lump, harmless, something to watch. For example, consider a seven-year-old Boxer brought in with a small, soft swelling on his flank. "Probably nothing" is an easy assumption to make. But a fine needle aspirate revealed mast cells under the microscope. That dog had a Grade II mast cell tumor, and it was a hard lesson in why "probably nothing" is a dangerous phrase. 
+Most people who find a lump on their dog assume it's a lipoma. A fatty lump, harmless, something to watch. But a mast cell tumor can also show up as a small, soft swelling, which is why "probably nothing" is a dangerous phrase.
 
 Mast cell tumors (MCTs) are the most common malignant skin tumor in dogs, accounting for somewhere between 16 and 21 percent of all skin tumors diagnosed. They can look like anything: a raised pink nodule, a flat welt, a soft lump that's been there for months without changing. That's what makes them tricky. There's no reliable way to look at a skin mass and rule out mast cell disease. None. The only way to know is to sample it, and that matters more than almost anything else covered in this article.
 
@@ -99,7 +99,7 @@ For any dog already diagnosed with MCT who develops facial swelling or difficult
 
 These are midpoint estimates. Geographic variation is real: a surgical excision in rural Montana is priced differently than the same procedure at a specialty center in Boston. These numbers are drawn from published veterinary cost ranges and owner-reported invoices. ([AAHA-accredited hospitals](https://www.aaha.org/) may charge slightly more for MCT staging and surgery, but accreditation also correlates with better surgical and anesthetic protocols, which matters for this specific tumor type.)
 
-A common scenario involves an owner facing a Grade II MCT diagnosis, $1,800 for surgery, with margins that came back "narrow but complete." Oncologist recommends radiation as a precaution: $9,000 they don't have. Decision: close monitoring with recheck every 8-12 weeks, and a plan to discuss Palladia if there's any evidence of local recurrence. That's a reasonable, informed choice. Not giving up; being strategic with real-world constraints.
+For example, suppose an owner faces a Grade II MCT diagnosis, pays $1,800 for surgery, and learns the margins are "narrow but complete." The oncologist suggests radiation as a precaution, but the owner doesn't have the $9,000 it would cost. Close monitoring with rechecks every 8-12 weeks, plus a plan to discuss Palladia if there's any evidence of local recurrence, could be a reasonable, informed choice to raise with the oncologist. That wouldn't be giving up; it would be being strategic with real-world constraints.
 
 ## Sources
 

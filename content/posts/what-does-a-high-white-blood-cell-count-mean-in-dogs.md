@@ -86,15 +86,15 @@ If you've got the actual lab report in front of you, look for the section labele
 
 A "left shift", when you see band neutrophils (immature cells) alongside elevated mature neutrophils, is one of those findings that makes vets move faster. It means the bone marrow is being pushed hard to produce cells quickly, which usually signals serious, active infection.
 
-## Real cases: what the outcomes actually looked like
+## Common patterns and what they can mean
 
-Three common patterns emerge:
+Three general patterns:
 
-**Mildly elevated count (18,200), neutrophil-dominant, no other abnormalities, otherwise healthy dog** → Vet recommended recheck in 2 weeks + [urinalysis](/dog-urinalysis-explained/) to rule out UTI → Urinalysis was clean, recheck WBC was 14,800 (within normal), no treatment needed. This is probably the most common outcome for borderline elevations.
+**Mildly elevated, neutrophil-dominant count, no other abnormalities, otherwise healthy dog** → A vet may recommend a recheck and a [urinalysis](/dog-urinalysis-explained/) to rule out UTI. Borderline elevations often need no treatment.
 
-**WBC of 42,000 with a left shift, band neutrophils at 2,400, dog showing lethargy and not eating** → Emergency workup revealed a ruptured anal gland abscess tracking into soft tissue → Surgery, 10 days of antibiotics, and a follow-up WBC of 11,600. Full recovery. The lesson here: high counts plus symptoms demand same-day attention.
+**High count with a left shift, plus symptoms such as lethargy and not eating** → This calls for same-day attention to find the cause, such as an infection or abscess.
 
-**WBC of 67,000 with abnormal lymphocyte morphology flagged by the lab** → Referral to internal medicine specialist → Fine needle aspirate of enlarged lymph nodes confirmed lymphoma. This owner noticed the swollen nodes first and brought the dog in, the bloodwork confirmed what the physical exam suspected. [PetMD's veterinary resource library](https://www.petmd.com/) has a solid overview of lymphoma staging if you're in that situation and trying to understand next steps.
+**Very high count with abnormal lymphocyte morphology flagged by the lab** → A vet may refer the dog to an internal medicine specialist, and a fine needle aspirate of enlarged lymph nodes can help check for lymphoma. [PetMD's veterinary resource library](https://www.petmd.com/) has a solid overview of lymphoma staging if you're in that situation and trying to understand next steps.
 
 ## When to call the vet today versus wait for a scheduled appointment
 

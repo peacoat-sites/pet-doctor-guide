@@ -54,7 +54,7 @@ The spacing matters. Spacing vaccines 2-4 weeks apart, especially non-core vacci
 
 ### Example: a late start
 
-For example, a rescue mixed breed might start her series late at 12 weeks instead of 6. The first dose could be DPV alone, the second full DHPP, and the third DHPP plus rabies. Because of the late start, the series could be extended to 20 weeks to be safe. When a titer is checked at 2 years, dogs in this situation can still show solid parvovirus and distemper immunity despite starting behind. The lesson: spacing and finishing past 16 weeks works. Missing the "perfect" 6-week start isn't a death sentence.
+For example, suppose a rescue mixed breed starts her series at 12 weeks instead of 6. Her vet would plan the remaining doses so the series finishes after 16 weeks, possibly extending it to 20 weeks to be safe. Missing the "perfect" 6-week start isn't a death sentence.
 
 ## Adult Vaccination: The 3-Year Myth vs. Science
 

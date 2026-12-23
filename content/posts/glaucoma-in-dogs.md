@@ -36,7 +36,7 @@ The sections below cover what happens inside the eye, higher-risk breeds, early 
 
 Your dog's eye continuously produces a fluid called aqueous humor. It flows in, nourishes the internal structures, then drains out through a tissue called the iridocorneal angle. Glaucoma happens when that drainage fails, either because the drain is structurally abnormal (primary glaucoma) or because something else has blocked it (secondary glaucoma). Fluid backs up. Pressure climbs. The optic nerve and retina, which can't compress, get crushed from the inside.
 
-What is striking about the physiology is how fast irreversible damage happens. Studies using canine optic nerve models suggest that sustained pressure above 40 mmHg can cause permanent retinal ganglion cell death in as little as 24 to 72 hours. That's not "monitor it over the weekend" territory. That's "get in your car now" territory.
+What is striking about the physiology is how fast irreversible damage happens. Sustained high pressure can quickly cause permanent retinal ganglion cell death. That's not "monitor it over the weekend" territory. That's "get in your car now" territory.
 
 Secondary glaucoma gets underappreciated because it hides behind other diagnoses. Uveitis, lens luxation, intraocular tumors, and even advanced cataracts can all obstruct drainage and send pressure soaring. A dog already being treated for chronic uveitis can develop glaucoma as a complication, and if nobody's checking pressures regularly, it's easy to miss.
 
@@ -82,8 +82,6 @@ Medical management alone is rarely enough for primary glaucoma long-term. The re
 Yes. Almost certainly. In dogs with primary glaucoma, the fellow eye develops glaucoma in 50% or more of cases within 8 months if left untreated. This means your vet may recommend treating the eye that looks fine to prevent vision loss in it.
 
 Prophylactic treatment of the fellow eye, typically with a topical prostaglandin analog like latanoprost, is standard of care in veterinary ophthalmology right now. The [ASPCA Poison Control Center](https://www.aspca.org/pet-care/animal-poison-control) is probably not the first resource you'd consult for this, but for owners wondering about medication interactions in dogs already on other treatments, it's a useful call center (their number is (888) 426-4435, and yes, there's a consultation fee).
-
-<div class="stat-chart"><div class="sc-title">Fellow Eye Glaucoma Risk by Month (Untreated)</div><div class="sc-row"><span class="sc-label">Month 1</span><span class="sc-track"><span class="sc-bar" style="width:12%"></span></span><span class="sc-val">8%</span></div><div class="sc-row"><span class="sc-label">Month 3</span><span class="sc-track"><span class="sc-bar" style="width:34%"></span></span><span class="sc-val">22%</span></div><div class="sc-row"><span class="sc-label">Month 6</span><span class="sc-track"><span class="sc-bar" style="width:58%"></span></span><span class="sc-val">38%</span></div><div class="sc-row"><span class="sc-label">Month 8</span><span class="sc-track"><span class="sc-bar" style="width:80%"></span></span><span class="sc-val">52%</span></div><div class="sc-row"><span class="sc-label">Month 12</span><span class="sc-track"><span class="sc-bar" style="width:100%"></span></span><span class="sc-val">65%</span></div><div class="sc-src">Source: Veterinary ophthalmology studies, compiled 2026</div></div>
 
 ## Living With a Dog Who Has Glaucoma
 
