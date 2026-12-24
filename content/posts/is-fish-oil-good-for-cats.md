@@ -101,7 +101,7 @@ Give it a fair trial, too. For skin, expect weeks, not days. If nothing's change
 
 If your cat is vomiting, drinking much more than usual, losing weight, or has stopped grooming, a supplement isn't the answer. Those are signs that need a diagnosis. Sudden straining in the litter box, especially in a male cat, is an emergency regardless of anything else going on, because a urinary blockage can become life-threatening within a day or so.
 
-Fish oil also can't compensate for a poor diet. If the base food is complete and balanced, you've already covered most of what a cat needs. Spend the effort on the basics: appropriate calories, [weight management](/dog-weight-management-guide/), parasite control, and regular checkups.
+Fish oil also can't compensate for a poor diet. If the base food is complete and balanced, you've already covered most of what a cat needs. Spend the effort on the basics: appropriate calories, weight management, parasite control, and regular checkups.
 
 ## Sources
 

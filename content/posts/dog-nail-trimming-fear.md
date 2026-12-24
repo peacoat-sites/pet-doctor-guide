@@ -2,7 +2,7 @@
 title: "Why Your Dog Fears Nail Trimming and How to Help"
 date: 2026-06-12T19:24:57.123155+00:00
 draft: false
-description: "Help your dog overcome nail trimming fear with expert tips on desensitization, positive reinforcement, and calming techniques for stress-free grooming sessions "
+description: "Help your dog overcome nail trimming fear with expert tips on desensitization, positive reinforcement, and calming techniques for stress-free grooming sessions."
 image: "/img/heroes/6816842.jpg"
 categories: ["Preventive Care"]
 tags: ["behavior problems", "grooming"]

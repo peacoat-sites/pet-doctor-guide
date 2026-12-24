@@ -2,7 +2,7 @@
 title: "Petflation: How Pet Owners Are Managing Rising Vet and Food Costs"
 date: 2026-12-08T05:45:49.808103+00:00
 draft: false
-description: "Petflation hits pet owners hard. Discover practical strategies for managing rising veterinary bills and pet food costs without compromising your pet's health an"
+description: "Petflation hits pet owners hard. Discover practical strategies for managing rising veterinary bills and pet food costs."
 image: "/img/heroes/6235650.jpg"
 categories: ["trending"]
 tags: ["pet costs", "pet nutrition", "vet visits"]
