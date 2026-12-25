@@ -1,0 +1,17 @@
+{
+ "steps": {
+  "title": "Treat ear mites at home",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "Treat every pet",
+   "Clean ears if advised",
+   "Apply medication as labeled",
+   "Finish the full course",
+   "Recheck with your vet"
+  ],
+  "watch": {
+   "3": "Never apply a dog product to a cat.",
+   "4": "If a full, correctly timed course didn't work, don't just repeat it."
+  }
+ }
+}
