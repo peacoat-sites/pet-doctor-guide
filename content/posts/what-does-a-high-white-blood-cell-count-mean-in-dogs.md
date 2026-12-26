@@ -84,7 +84,7 @@ If you've got the actual lab report in front of you, look for the section labele
 | Eosinophils | Parasites, allergies, some GI disorders | Check for heartworm, skin disease, GI parasites |
 | Basophils | Parasites, hypersensitivity, rare disorders | Elevation here is uncommon |
 
-A "left shift", when you see band neutrophils (immature cells) alongside elevated mature neutrophils, is one of those findings that makes vets move faster. It means the bone marrow is being pushed hard to produce cells quickly, which usually signals serious, active infection.
+A "left shift", when you see band neutrophils (immature cells) alongside elevated mature neutrophils, is one of those findings that makes vets move faster. It means the bone marrow is being pushed hard to produce cells quickly, which usually signals serious, active infection. If the report lists even younger cells, see [what high myelocytes mean](/what-does-high-myelocytes-mean/).
 
 ## Common patterns and what they can mean
 
