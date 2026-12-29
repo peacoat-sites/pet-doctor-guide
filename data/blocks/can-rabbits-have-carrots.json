@@ -1,0 +1,16 @@
+{
+ "steps": {
+  "title": "Introduce carrots safely",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "watch": {
+   "2": "The most common mistake is giving a \"healthy\" snack in a big portion because it's a vegetable.",
+   "3": "Mild soft droppings after a new food, in a rabbit that's still eating and acting normal, can usually be handled by stopping the new food and monitoring closely."
+  }
+ }
+}
