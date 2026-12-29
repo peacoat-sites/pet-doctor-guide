@@ -8,7 +8,7 @@
 <div class="dw-page">
   <header class="dw-sheet-head">
     <div class="dw-art-tb">
-      <span class="dw-tbc"><small>Updated</small>{{ .Lastmod.Format "Jan 2, 2006" }}</span>
+      {{ if gt .Lastmod.Year 2000 }}<span class="dw-tbc"><small>Updated</small>{{ .Lastmod.Format "Jan 2, 2006" }}</span>{{ end }}
     </div>
     <div class="dw-art-main">
       <nav class="dw-crumb" aria-label="Breadcrumb"><a href="/">Home</a></nav>

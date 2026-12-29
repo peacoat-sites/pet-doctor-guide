@@ -14,7 +14,7 @@
   <header class="dw-sheet-head">
     <div class="dw-art-tb">
       {{ with .Params.author }}<span class="dw-tbc"><small>Written by</small><a href="/{{ $.Params.author_slug | default (urlize .) }}/" rel="author">{{ . }}</a></span>{{ end }}
-      <span class="dw-tbc"><small>Updated</small>{{ .Lastmod.Format "Jan 2, 2006" }}</span>
+      {{ if gt .Lastmod.Year 2000 }}<span class="dw-tbc"><small>Updated</small>{{ .Lastmod.Format "Jan 2, 2006" }}</span>{{ end }}
     </div>
     {{ if not $ownH1 }}
     <div class="dw-art-main">
