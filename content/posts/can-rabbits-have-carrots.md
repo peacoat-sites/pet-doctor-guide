@@ -6,7 +6,7 @@ description: "Learn whether carrots are safe for rabbits, how much is healthy, a
 image: "/img/heroes/g-can-rabbits-have-carrots.jpg"
 image_alt: ""
 categories: ["Preventive Care"]
-tags: ["pet nutrition", "dog health"]
+tags: ["pet nutrition", "digestive problems"]
 author: "Pet Doctor Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
@@ -28,26 +28,26 @@ faqs:
 
 Yes, rabbits can eat carrots. They just shouldn't eat them like Bugs Bunny does. Carrots are a treat, not a staple, and the root is high in sugar compared with the leafy greens and hay that should make up almost everything your rabbit eats.
 
-The cartoon image does real harm here. Plenty of new owners buy a bag of carrots as the main grocery item for a pet rabbit, and that's backwards. A rabbit's digestive system is built for fibre, and sugary roots crowd out the stuff that keeps it running.
+The cartoon image does real harm here. Plenty of new owners buy a bag of carrots as the main grocery item for a pet rabbit, and that's backwards. A rabbit's digestive system is built for fiber, and sugary roots crowd out the stuff that keeps it running.
 
 <div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Carrots are safe as an occasional treat, not a daily food.</li><li>Hay should be the bulk of the diet, with leafy greens next.</li><li>Carrot tops (the leaves) are the better part, and they're fine in moderation.</li><li>Introduce any new food in a tiny amount and watch the droppings.</li><li>Soft stools, bloating, or no eating for several hours means call a vet now.</li></ul></div>
 
 ## What a rabbit diet should look like
 
-Rabbits are hindgut fermenters. They need a steady flow of long-stem fibre moving through the gut, and the cheapest, most reliable source is grass hay: timothy, orchard grass, meadow hay. It should be available all day, every day, and a common rule of thumb is that an adult rabbit should get a pile of hay at least as big as the rabbit itself each day.
+Rabbits are hindgut fermenters. They need a steady flow of long-stem fiber moving through the gut, and the cheapest, most reliable source is grass hay: timothy, orchard grass, meadow hay. It should be available all day, every day, and a common rule of thumb is that an adult rabbit should get a pile of hay at least as big as the rabbit itself each day.
 
-The fibre isn't only about digestion. Rabbit teeth grow continuously, and chewing hay is how they wear down. Skimp on hay and you can end up with dental overgrowth, spurs, and drooling, which are painful and expensive to fix.
+The fiber isn't only about digestion. Rabbit teeth grow continuously, and chewing hay is how they wear down. Skimp on hay and you can end up with dental overgrowth, spurs, and drooling, which are painful and expensive to fix.
 
-After hay, the typical pattern is a measured portion of plain pellets (the amount depends on your rabbit's size and age, so follow the manufacturer's guide and your vet's advice) plus a daily handful or two of fresh leafy greens. Treats come last, and they should be a small slice of the total. The [House Rabbit Society](https://rabbit.org/) covers rabbit feeding basics if you want a second reference.
+After hay, the typical pattern is a measured portion of plain pellets (the amount depends on your rabbit's size and age, so follow the manufacturer's guide and your vet's advice) plus fresh leafy greens every day. The [House Rabbit Society](https://rabbit.org/care/food-diet/) suggests 1 to 2 cups of vegetables for every 4 pounds of body weight, with at least three kinds of leafy greens. Treats come last, and they should be a small slice of the total.
 
 ## So where do carrots fit?
 
-Think of a carrot the way you'd think of a dessert. Carrots contain more sugar and less fibre than leafy greens. A bit won't hurt a healthy adult rabbit. A lot, regularly, can contribute to soft stools, weight gain, and a gut bacteria balance that's easier to upset.
+Think of a carrot the way you'd think of a dessert. Carrots contain more sugar and less fiber than leafy greens. A bit won't hurt a healthy adult rabbit. A lot, regularly, can contribute to soft stools, weight gain, and a gut bacteria balance that's easier to upset.
 
 Practical guidance for a healthy adult rabbit:
 
 - Offer a thin slice or a couple of small coin-sized pieces, not a whole carrot.
-- Make it an occasional treat, a few times a week at most, and skip it if your rabbit is overweight or has recurring soft stools.
+- Keep it to [once or twice a week](https://rabbit.org/care/food-diet/). The House Rabbit Society counts carrots as a sugary treat, in the same group as fruit. Skip it if your rabbit is overweight or has recurring soft stools.
 - Wash it, and peel it only if you're worried about wax or residue. Don't bother cooking it.
 
 There's no neat universal number for "how much," because it depends on body size, what else your rabbit eats that day, and its health history. Ask your vet to set the ceiling for your particular rabbit.
@@ -101,9 +101,8 @@ Bring specifics. Say what hay, pellet brand and amount, greens, and treats your 
 
 ## Sources
 
-- [PetMD](https://www.petmd.com/): veterinary-reviewed articles on rabbit nutrition and common digestive problems.
 - [ASPCA Animal Poison Control Center](https://www.aspca.org/pet-care/animal-poison-control): toxic and non-toxic plant and food information, plus a poison hotline.
-- [House Rabbit Society](https://rabbit.org/): rabbit diet and care guidance from a long-standing rescue and education organization.
+- [House Rabbit Society, Rabbit Diet and Nutrition](https://rabbit.org/care/food-diet/): how much hay, greens, pellets and treats to feed.
 - [RWAF (Rabbit Welfare Association & Fund)](https://rabbitwelfare.co.uk/): rabbit feeding and health information, including the hay-first diet model.
 
 
