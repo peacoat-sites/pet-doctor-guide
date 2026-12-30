@@ -1,7 +1,8 @@
 ---
 title: "About Pet Doctor Guide"
 hide_title: true
-date: 2026-01-01
+date: 2026-05-18
+lastmod: 2026-12-18
 draft: false
 description: "What Pet Doctor Guide covers, who writes it and how articles are produced."
 layout: "about-page"
