@@ -13,13 +13,13 @@
 /categories/dog-conditions/ /categories/common-conditions/ 301
 /categories/dog-health/ /categories/common-conditions/ 301
 /categories/ear-health/ /categories/common-conditions/ 301
-/categories/end-of-life/ /categories/emergency-care/ 301
+/categories/end-of-life/ /categories/symptoms/ 301
 /categories/general-info/ /dog-breed-lifespan-health/ 301
 /categories/getting-a-pet/ /dog-breed-lifespan-health/ 301
 /categories/heart-health/ /categories/common-conditions/ 301
 /categories/is-it-safe/ /categories/behavior/ 301
 /categories/parasites/ /dog-cat-vaccine-schedule/ 301
-/categories/pet-emergencies/ /categories/emergency-care/ 301
+/categories/pet-emergencies/ /categories/symptoms/ 301
 /categories/pet-insurance/ /categories/trending/ 301
 /categories/puppy-care/ /dog-breed-lifespan-health/ 301
 /categories/travel/ /categories/behavior/ 301
@@ -66,13 +66,13 @@
 /categories/dog-conditions /categories/common-conditions/ 301
 /categories/dog-health /categories/common-conditions/ 301
 /categories/ear-health /categories/common-conditions/ 301
-/categories/end-of-life /categories/emergency-care/ 301
+/categories/end-of-life /categories/symptoms/ 301
 /categories/general-info /dog-breed-lifespan-health/ 301
 /categories/getting-a-pet /dog-breed-lifespan-health/ 301
 /categories/heart-health /categories/common-conditions/ 301
 /categories/is-it-safe /categories/behavior/ 301
 /categories/parasites /dog-cat-vaccine-schedule/ 301
-/categories/pet-emergencies /categories/emergency-care/ 301
+/categories/pet-emergencies /categories/symptoms/ 301
 /categories/pet-insurance /categories/trending/ 301
 /categories/puppy-care /dog-breed-lifespan-health/ 301
 /categories/travel /categories/behavior/ 301
@@ -113,8 +113,8 @@
 /cat-post-surgery-care /pet-first-aid-kit-checklist/ 301
 /categories/senior-pets/ / 301
 /categories/senior-pets / 301
-/categories/trending/page/3/ / 301
-/categories/trending/page/3 / 301
+/categories/trending/page/3/ /categories/trending/ 301
+/categories/trending/page/3 /categories/trending/ 301
 /chocolate-toxicity-calculator/ /chocolate-toxicity-calculator-dogs/ 301
 /chocolate-toxicity-calculator /chocolate-toxicity-calculator-dogs/ 301
 /common-health-problems-in-french-bulldogs/ /dog-breed-lifespan-health/ 301
@@ -256,8 +256,8 @@
 /cat-kidney-disease-diet /categories/common-conditions/ 301
 /cat-kidney-disease-diet/ /categories/common-conditions/ 301
 # 2026-12-12: old URLs still requested (GA4 404 report)
-/dog-allergies-symptoms-treatment/ / 301
-/dog-allergies-symptoms-treatment / 301
+/dog-allergies-symptoms-treatment/ /why-is-my-dog-scratching-so-much/ 301
+/dog-allergies-symptoms-treatment /why-is-my-dog-scratching-so-much/ 301
 /dog-dental-health-guide/ / 301
 /dog-dental-health-guide / 301
 /dog-hypothyroidism-guide/ / 301
@@ -292,8 +292,8 @@
 /cataracts-in-dogs-treatment / 301
 /dog-diarrhea-home-remedies/ /why-does-my-dog-have-diarrhea-with-blood/ 301
 /dog-diarrhea-home-remedies /why-does-my-dog-have-diarrhea-with-blood/ 301
-/categories/nutrition/ / 301
-/categories/nutrition / 301
+/categories/nutrition/ /categories/pet-nutrition/ 301
+/categories/nutrition /categories/pet-nutrition/ 301
 /pedigree-recall-july-2026-what-dog-owners-need-to-do-now/ / 301
 /pedigree-recall-july-2026-what-dog-owners-need-to-do-now / 301
 /tags/year/ / 301
@@ -323,8 +323,8 @@
 /blood-work-for-dogs-explained / 301
 /cat-urinary-tract-infection-signs/ / 301
 /cat-urinary-tract-infection-signs / 301
-/cat-vomiting-when-to-worry/ / 301
-/cat-vomiting-when-to-worry / 301
+/cat-vomiting-when-to-worry/ /why-does-my-cat-throw-up-hairballs/ 301
+/cat-vomiting-when-to-worry /why-does-my-cat-throw-up-hairballs/ 301
 /dog-limping-causes-treatment/ /signs-of-arthritis-in-dogs/ 301
 /dog-limping-causes-treatment /signs-of-arthritis-in-dogs/ 301
 /early-signs-of-heart-disease-in-small-breed-dogs/ / 301
@@ -345,8 +345,8 @@
 /signs-your-cat-is-in-pain / 301
 /why-is-my-cat-not-eating/ / 301
 /why-is-my-cat-not-eating / 301
-/why-is-my-cat-throwing-up/ / 301
-/why-is-my-cat-throwing-up / 301
+/why-is-my-cat-throwing-up/ /why-does-my-cat-throw-up-hairballs/ 301
+/why-is-my-cat-throwing-up /why-does-my-cat-throw-up-hairballs/ 301
 /why-is-my-dog-throwing-up/ /why-does-my-dog-have-diarrhea-with-blood/ 301
 /why-is-my-dog-throwing-up /why-does-my-dog-have-diarrhea-with-blood/ 301
 # byline consolidation 2026-12-18
@@ -438,8 +438,8 @@
 /tags/responsible-pet-ownership / 301
 /tags/risk/ / 301
 /tags/risk / 301
-/tags/sneezing/ / 301
-/tags/sneezing / 301
+/tags/sneezing/ /why-is-my-cat-sneezing/ 301
+/tags/sneezing /why-is-my-cat-sneezing/ 301
 /tags/treatment/page/2/ / 301
 /tags/treatment/page/2 / 301
 # 2026-12-23: old article addresses still requested

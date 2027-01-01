@@ -28,7 +28,7 @@ faqs:
 
 Rabies is the only dog vaccine commonly required by law in the United States. That's the short answer. Almost every state requires it, and the details (how old the dog must be, how often it's boosted, who can sign the certificate) vary by state, county, and sometimes city. Everything else your dog gets, including distemper and parvo shots, is a recommendation, not a statute.
 
-That "almost every state" matters. Rabies vaccination for dogs is mandated by state or local law nearly everywhere, but the specifics are set locally, so a rule that's true in one county can be wrong two counties over. The only reliable answer for your address comes from your local animal control office or your vet's clinic, who deal with the current local rules daily.
+That "almost every state" matters. Rabies vaccination for dogs is mandated by state or local law nearly everywhere, but the specifics are set locally, so a rule that's true in one county can be wrong two counties over. The only reliable answer for your address comes from your local animal control office or your vet's clinic, who deal with the current local rules daily. Our table of [rabies vaccine laws by state](/rabies-vaccine-laws-by-state/) shows the starting point for yours.
 
 <div class="kt"><p class="kt-label">Key takeaways</p><ul><li>Rabies is the only dog vaccine mandated by law across the US; rules are set by state and locality.</li><li>Most places require the first rabies shot around 12 to 16 weeks of age.</li><li>Boosters are every 1 or 3 years depending on the vaccine label and local law.</li><li>DHPP, leptospirosis, Bordetella, and others are recommended or required by facilities, not by law.</li><li>Only a licensed veterinarian can issue a valid rabies certificate; a shelter or clinic receipt may not count.</li></ul></div>
 
@@ -108,12 +108,3 @@ If you're budgeting for a new puppy, the [Cost of Owning a Pet](/cost-of-owning-
 *This article is for general informational purposes only and does not constitute veterinary advice. Pet health symptoms can have many causes and require professional evaluation. Always consult a licensed veterinarian for diagnosis and treatment specific to your pet.*
 
 ---
-
-## Recommended Resources
-
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that genuinely support the topics covered in this article.*
-
-- **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
-- **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.
-- **[Certified Pet First Aid Kit with Guide Book](https://www.amazon.com/dp/B07DYSG92T/?tag=contentportfo-20)** (~$22), Certified pet first aid kit with step-by-step instructions, an essential item for every pet owner.
-

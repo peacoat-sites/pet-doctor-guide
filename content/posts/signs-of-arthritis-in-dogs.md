@@ -116,7 +116,7 @@ If there's one place to take a firm stance: for an overweight arthritic dog, wei
 
 To estimate daily calorie needs as a starting point, you can use our [Dog Calorie Calc](/dog-calorie-calculator/). Then have your vet confirm the number, since weight-loss targets differ from maintenance.
 
-Practical tips: measure food with a scale or measuring cup, count treats toward the daily total, and use low-calorie treats like green beans if your vet approves. Puzzle feeders slow eating and add mental stimulation, which can help dogs who are bored on a smaller portion. (Product links, such as puzzle feeders or [joint supplements on Amazon](https://www.amazon.com/), may earn this site a commission. Check any supplement with your vet first.)
+Practical tips: measure food with a scale or measuring cup, count treats toward the daily total, and use low-calorie treats like green beans if your vet approves. Puzzle feeders slow eating and add mental stimulation, which can help dogs who are bored on a smaller portion. (Product links, such as puzzle feeders or joint supplements on Amazon, may earn this site a commission. Check any supplement with your vet first.)
 
 ## Changes around the house
 
@@ -166,6 +166,5 @@ Arthritis management is long-term, and the best plans get adjusted over time. A 
 
 > **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
-- **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
-- **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.
+- **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), Joint supplement for dogs. Ask your vet whether it suits yours.
 

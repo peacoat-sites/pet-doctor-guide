@@ -1,27 +1,8 @@
 {{- $sensitive := findRE `(?i)depress|antidepress|suicid|self-harm|anxiety|panic|ptsd|trauma|grief|mental health|psychiatr|bipolar|eating disorder|addiction|overdose|cancer|chemo|dementia|seizure|poison|toxic|emergency` (printf "%s %s %s" .Title (delimit (.Params.tags | default slice) " ") (delimit (.Params.categories | default slice) " ")) 1 -}}
 {{- if and (not site.Params.hide_amazon) (not .Params.no_affiliate) (not $sensitive) -}}
-{{- $pageKw := slice -}}
-{{- range .Params.tags -}}{{- $pageKw = $pageKw | append (lower .) -}}{{- end -}}
-{{- range .Params.keywords -}}{{- $pageKw = $pageKw | append (lower .) -}}{{- end -}}
-{{- $products := $.Site.Data.amazon_products.products | default slice -}}
-{{- $scored := slice -}}
-{{- range $products -}}
-  {{- $prodTags := slice -}}
-  {{- range .tags -}}{{- $prodTags = $prodTags | append (lower .) -}}{{- end -}}
-  {{- $n := len (intersect $pageKw $prodTags) -}}
-  {{- if gt $n 0 -}}{{- $scored = $scored | append (dict "s" $n "p" .) -}}{{- end -}}
-{{- end -}}
-{{- $ranked := slice -}}
-{{- range sort $scored "s" "desc" -}}{{- $ranked = $ranked | append .p -}}{{- end -}}
-{{- $box := $ranked | first 3 -}}
-{{- if lt (len $box) 1 -}}{{- $box = $products | first 3 -}}{{- end -}}
-{{- $boxT := slice -}}{{- range $box -}}{{- $boxT = $boxT | append .title -}}{{- end -}}
-{{- $cands := slice -}}
-{{- range $ranked -}}{{- $cands = $cands | append . -}}{{- end -}}
-{{- range $products -}}{{- $cands = $cands | append . -}}{{- end -}}
-{{- $pick := false -}}
-{{- range $cands -}}{{- if not (in $boxT .title) -}}{{- $pick = . -}}{{- break -}}{{- end -}}{{- end -}}
-{{- with $pick -}}
+{{- $picks := slice -}}
+{{- with .File -}}{{- with index (site.Data.amazon_picks | default dict) .ContentBaseName -}}{{- range $t := . -}}{{- range where (site.Data.amazon_products.products | default slice) "title" $t | first 1 -}}{{- $picks = $picks | append . -}}{{- end -}}{{- end -}}{{- end -}}{{- end -}}
+{{- with index $picks 0 -}}
 <div class="amazon-inline-card">
   {{- $raw := "" -}}
     {{- if .asin -}}{{- $raw = printf "https://www.amazon.com/dp/%s/" .asin -}}{{- else -}}{{- $raw = printf "https://www.amazon.com/s?k=%s" (.query | urlquery) -}}{{- end -}}

@@ -32,7 +32,7 @@ Skipping doses or spacing them too far apart undermines this protection. A puppy
 
 ## Boosters and the 3-Year Schedule
 
-Many pet owners are surprised to learn that adult boosters for DA2PP and FVRCP are now given every 3 years rather than annually. This reflects updated duration-of-immunity research showing that modern vaccines provide robust protection for at least 3 years. Rabies frequency (1 vs. 3 year) depends on which licensed product your vet uses and your state's legal requirements.
+Many pet owners are surprised to learn that adult boosters for DA2PP and FVRCP are now given every 3 years rather than annually. This reflects updated duration-of-immunity research showing that modern vaccines provide robust protection for at least 3 years. Rabies frequency (1 vs. 3 year) depends on which licensed product your vet uses and [your state's rabies law](/rabies-vaccine-laws-by-state/).
 
 Annual visits remain important even when vaccines aren't due. Wellness exams catch dental disease, weight changes, early organ dysfunction, and behavioral shifts that owners often miss. Think of the annual visit as a check-up with vaccines as a bonus, not the other way around.
 

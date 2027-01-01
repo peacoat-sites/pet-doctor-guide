@@ -45,7 +45,7 @@ The standard puppy vaccine protocol recommended by most veterinarians, and consi
 
 **10 to 12 weeks:** Second DHPP booster. This is also when bordetella (kennel cough) is often introduced if your puppy will be around other dogs at daycares, dog parks, or boarding facilities. [Leptospirosis vaccine](/leptospirosis-dog-vaccine/) may be started here depending on your geographic area and your puppy's lifestyle.
 
-**14 to 16 weeks:** Third DHPP booster and first rabies vaccine. Rabies vaccination is legally required in most U.S. states, typically by 16 weeks. Don't skip this one for convenience. It's both a public health issue and a legal one.
+**14 to 16 weeks:** Third DHPP booster and first rabies vaccine. Rabies vaccination is legally required in most U.S. states, typically by 16 weeks. Don't skip this one for convenience. It's both a public health issue and a legal one. Check the [rabies rule in your state](/rabies-vaccine-laws-by-state/) before you book.
 
 **12 to 16 months:** One-year boosters for DHPP and rabies. After this, your vet will recommend boosters on a 1-year or 3-year cycle depending on the specific vaccine product used.
 
@@ -118,8 +118,5 @@ Your puppy's first year is a sprint. It's more vet visits, more decisions, and m
 
 > **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
-- **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
-- **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.
-- **[Certified Pet First Aid Kit with Guide Book](https://www.amazon.com/dp/B07DYSG92T/?tag=contentportfo-20)** (~$22), Certified pet first aid kit with step-by-step instructions, an essential item for every pet owner.
 - **[Purina Pro Plan FortiFlora Probiotic for Dogs (30ct)](https://www.amazon.com/dp/B00XEVJB84/?tag=contentportfo-20)** (~$32), The #1 vet-recommended probiotic for dogs, prescribed to manage diarrhea, vomiting, and intestinal upset.
 

@@ -1,7 +1,7 @@
 ---
 title: "Dog Ear Hematoma: When Surgery Is Needed and the Alternatives"
 date: 2026-07-21T18:45:46.518447+00:00
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:49:33Z
 draft: false
 description: "Learn how vets treat dog ear hematomas, from surgical drainage to non-invasive options, and what to expect during recovery."
 image: "/img/heroes/37375370.jpg"
@@ -15,7 +15,7 @@ slug: "dog-ear-hematoma-treatment"
 affiliate_disclosure: true
 faqs:
   - q: "Can I drain my dog's ear hematoma at home?"
-    a: "No. Home drainage is not sterile, almost always fails because the blood re-accumulates within days, and introduces real infection risk. The ASPCA's Animal Poison Control veterinarians regularly field calls from owners who've made the problem significantly worse with DIY attempts."
+    a: "No. Home drainage is not sterile, almost always fails because the blood re-accumulates within days, and introduces real infection risk."
   - q: "How long can I wait before taking my dog to the vet for an ear hematoma?"
     a: "A few days won't cause permanent damage, but waiting more than one to two weeks significantly increases the likelihood of scar tissue formation and deformity. If you can get in within 48 to 72 hours, do it."
   - q: "Will my dog's ear look normal after treatment?"
@@ -48,7 +48,7 @@ This is what you actually want to know.
 
 Go to an emergency clinic tonight if your dog has a fever (normal is 99.5 to 102.5°F), if the ear feels hard rather than squishy, if there's any visible wound or bleeding from the ear, or if your dog is so distressed that he won't stop crying or scratching. Any of those shift the calculus.
 
-If the ear is soft, squishy, your dog is uncomfortable but not frantic, and this just appeared in the last day or two, you can wait until your regular vet opens. Keep your dog from scratching at it by putting a cone on overnight if you have one handy. The [ASPCA Poison Control Center](https://www.aspca.org/pet-care/animal-poison-control) hotline sometimes gets calls about people trying to treat hematomas at home with things like witch hazel or needle drainage, Attempting this at home is strongly discouraged. Puncturing the hematoma at home is not sterile, it's unlikely to work (the blood will re-accumulate), and you can introduce infection.
+If the ear is soft, squishy, your dog is uncomfortable but not frantic, and this just appeared in the last day or two, you can wait until your regular vet opens. Keep your dog from scratching at it by putting a cone on overnight if you have one handy. Don't try to drain it yourself. Puncturing the hematoma at home is not sterile, it's unlikely to work (the blood will re-accumulate), and you can introduce infection.
 
 A soft e-collar or recovery cone, even one of those inflatable ones, helps enormously while you're waiting for the appointment. Something like the [KONG Cloud E-Collar](https://www.amazon.com/dp/B001P2FJXQ?tag=contentportfo-20) (typically around $18 to $28 depending on size) is more comfortable for sleeping than the hard plastic kind. *(Disclosure: this site may earn a small commission from qualifying Amazon purchases.)*
 
@@ -88,7 +88,6 @@ Whether that tradeoff makes sense depends on your dog's age, your financial situ
 
 - [AAHA, 2023 Management of Allergic Skin Diseases in Dogs and Cats Guidelines](https://www.aaha.org/wp-content/uploads/globalassets/02-guidelines/2023-aaha-management-of-allergic-skin-diseases-in-dogs-and-cats-guidelines/resources/2023-aaha-management-of-allergic-skin-diseases-guidelines.pdf): AAHA guidelines including an otitis externa section
 - [Kuwahara (1986), Am J Vet Res: Canine and feline aural hematoma: clinical, experimental, and clinicopathologic observations](https://www.semanticscholar.org/paper/Canine-and-feline-aural-hematoma:-clinical,-and-Kuwahara/0f78261f8e42da3e99e690a865d2ce554f96d22c): Study of aural hematomas in dogs and cats
-- [ASPCA Animal Poison Control Center](https://www.aspca.org/pet-care/aspca-poison-control): Reference for toxic substance exposure and poisoning risks in pets
 - [Romatowski (1994), Journal of the American Veterinary Medical Association](https://pubmed.ncbi.nlm.nih.gov/8050957/): Aural hematoma treatment with teat cannula drainage as a less invasive alternative to surgery
 
 ---
@@ -100,11 +99,3 @@ Whether that tradeoff makes sense depends on your dog's age, your financial situ
 *This article is for general informational purposes only and does not constitute veterinary advice. Pet health symptoms can have many causes and require professional evaluation. Always consult a licensed veterinarian for diagnosis and treatment specific to your pet.*
 
 ---
-
-## Recommended Resources
-
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
-
-- **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
-- **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.
-

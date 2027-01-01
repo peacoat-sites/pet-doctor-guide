@@ -76,7 +76,7 @@ Even for superficial bites. Antibiotics are often prescribed prophylactically, a
 
 ## The Rabies Question: When It Matters and When It Doesn't
 
-Rabies is statistically unlikely in domestic, vaccinated dogs in the United States. That's the honest answer. But statistically unlikely and irrelevant aren't the same thing.
+Rabies is statistically unlikely in domestic, vaccinated dogs in the United States. That's the honest answer. But statistically unlikely and irrelevant aren't the same thing. Most states require the shot, and you can [look up your state's rule](/rabies-vaccine-laws-by-state/), but ask for proof that the dog is up to date.
 
 The key factors are vaccination status and the dog's exposure history. A fully vaccinated dog with no contact with wildlife is very low risk. An unvaccinated dog, a stray, a dog that's been roaming rural areas, or any animal acting strangely before the bite changes the calculus significantly.
 
@@ -137,5 +137,4 @@ Dog bites sit in an awkward middle zone. Common enough that people underestimate
 > **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
 
 - **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
-- **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.
 

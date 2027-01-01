@@ -49,7 +49,7 @@ The honest answer is that the market is thin. No insurer in the U.S. currently o
 
 **Accident-only plans.** If your pet has a chronic illness, an accident-only policy won't help with the ongoing condition but will cover new, unrelated injuries. This is a legitimate strategy for pets with, say, diabetes who are still at risk of broken bones or accidental ingestion. The premiums are lower, and coverage is narrower.
 
-**Wellness or preventive care add-ons.** Some insurers sell wellness riders that cover routine care regardless of pre-existing status. This won't pay for managing your pet's Addison's disease, but it will cover annual exams, vaccines, and heartworm testing. It's not a substitute for illness coverage, but for some owners it offsets part of their out-of-pocket load.
+**Wellness or preventive care add-ons.** Some insurers sell wellness riders that cover routine care regardless of pre-existing status. This won't pay for managing your pet's Addison's disease, but it will cover annual exams, vaccines, and heartworm testing. It's not a substitute for illness coverage, but for some owners it offsets part of their out-of-pocket load. Rabies shots are [required in most states](/rabies-vaccine-laws-by-state/), so count that cost either way.
 
 **ASPCA-affiliated or nonprofit programs.** Some regional humane societies and breed-specific rescues have negotiated group insurance rates or assistance programs that may have more flexible underwriting. This varies enormously by organization and is worth asking about at adoption time.
 
@@ -99,12 +99,3 @@ A pet first aid kit won't manage a chronic disease, but having one on hand for u
 *This article is for general informational purposes only and does not constitute veterinary advice. Pet health symptoms can have many causes and require professional evaluation. Always consult a licensed veterinarian for diagnosis and treatment specific to your pet.*
 
 ---
-
-## Recommended Resources
-
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
-
-- **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
-- **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.
-- **[Certified Pet First Aid Kit with Guide Book](https://www.amazon.com/dp/B07DYSG92T/?tag=contentportfo-20)** (~$22), Certified pet first aid kit with step-by-step instructions, an essential item for every pet owner.
-

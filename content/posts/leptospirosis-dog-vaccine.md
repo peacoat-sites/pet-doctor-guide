@@ -41,7 +41,7 @@ The lepto vaccine protects dogs against leptospirosis, a bacterial infection spr
 - **Who should get it:** all dogs, starting at 12 weeks of age, unless a vet advises against it.
 - **Who is at highest risk:** dogs with regular exposure to standing water, streams, lakes, or flooded areas, dogs with direct or indirect wildlife contact, dogs that swim, hunt, or hike, dogs in endemic areas, and dogs in multi-dog households where one dog goes outdoors.
 - **What it covers:** most modern vaccines protect against four serovars (Canicola, Icterohaemorrhagiae, Grippotyphosa, and Pomona). Older two-serovar vaccines cover only the first two.
-- **Schedule:** two doses given 2-4 weeks apart, then an annual booster. A single dose does not give enough protection.
+- **Schedule:** two doses given 2-4 weeks apart, then an annual booster. A single dose does not give enough protection. Unlike the rabies shot, which [state law usually requires](/rabies-vaccine-laws-by-state/), this one is a medical recommendation.
 - **Safety:** newer vaccines such as Nobivac Lepto4 and Vanguard L4 have a much better safety profile than older versions. Small dogs under 10 pounds still have slightly higher reaction rates, so pre-treatment and observation at the clinic may be advised.
 
 The lepto vaccine is often included in combination shots like DA2PP+L4, so check the product name on the vet record to see whether a dog already has it.
@@ -104,12 +104,3 @@ If your dog has had a prior reaction to a vaccine (any vaccine), definitely disc
 *This article is for general informational purposes only and does not constitute veterinary advice. Pet health symptoms can have many causes and require professional evaluation. Always consult a licensed veterinarian for diagnosis and treatment specific to your pet.*
 
 ---
-
-## Recommended Resources
-
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
-
-- **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
-- **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.
-- **[Certified Pet First Aid Kit with Guide Book](https://www.amazon.com/dp/B07DYSG92T/?tag=contentportfo-20)** (~$22), Certified pet first aid kit with step-by-step instructions, an essential item for every pet owner.
-

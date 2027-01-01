@@ -40,7 +40,7 @@ A reactive dog overreacts to stimuli in the environment. Overreact meaning: the 
 
 The triggers vary wildly by dog. Other dogs are the most common. Dogs can be reactive to almost anything: men in hats, bicycles, children, skateboards, black dogs specifically (the color contrast can matter), or unusual sounds like an ice maker. Triggers can be one very specific thing or a whole laundry list.
 
-Here's what reactivity is not, and it is worth being clear about this: it's not the same as aggression. Reactive dogs are typically not trying to get to the trigger and bite it. They're trying to increase distance, communicate distress, or discharge a flood of adrenaline. Some reactive dogs, if they actually got loose and reached the other dog, would do nothing. Some would sniff and move on. An aggressive dog is something different, and if your dog has a bite history, please get a certified veterinary behaviorist or board-certified veterinary behaviorist (DACVB) involved, not just a trainer.
+Here's what reactivity is not, and it is worth being clear about this: it's not the same as aggression. Reactive dogs are typically not trying to get to the trigger and bite it. They're trying to increase distance, communicate distress, or discharge a flood of adrenaline. Some reactive dogs, if they actually got loose and reached the other dog, would do nothing. Some would sniff and move on. An aggressive dog is something different, and if your dog has a bite history, please get a certified veterinary behaviorist or board-certified veterinary behaviorist (DACVB) involved, not just a trainer. Keep proof of your dog's rabies shot handy too, because [many states require it](/rabies-vaccine-laws-by-state/) and officials may ask for it after a bite.
 
 ## The One Concept That Changes Everything: Threshold
 
@@ -127,11 +127,3 @@ One more thing: board-and-train programs for reactivity deserve skepticism. Reac
 *This article is for general informational purposes only and does not constitute veterinary advice. Pet health symptoms can have many causes and require professional evaluation. Always consult a licensed veterinarian for diagnosis and treatment specific to your pet.*
 
 ---
-
-## Recommended Resources
-
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
-
-- **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
-- **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.
-

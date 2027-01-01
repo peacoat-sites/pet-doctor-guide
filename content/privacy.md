@@ -2,7 +2,7 @@
 title: "Privacy Policy"
 description: "Privacy Policy for Pet Doctor Guide: how we collect, use, and protect your information."
 layout: "page"
-lastmod: 2026-07-15
+lastmod: 2026-12-22
 ---
 
 **Effective date: March 1, 2026 · Last updated: December 22, 2026**

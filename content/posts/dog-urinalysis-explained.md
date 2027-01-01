@@ -20,16 +20,16 @@ faqs:
  - q: "My dog just had a normal urinalysis. Can I stop worrying about kidney disease?"
    a: "A normal urinalysis is reassuring, but it's not a complete picture of kidney function. Early chronic kidney disease can be present before the urinalysis becomes abnormal. SDMA (a blood marker) and creatinine levels together give a fuller picture. If kidney disease runs in your dog's breed, like in Cocker Spaniels or Bull Terriers, ask your vet about a full kidney panel rather than relying on urinalysis alone."
  - q: "What do abnormal urinalysis test results mean in dogs?"
-   a: "Urinalysis results are read together, not one at a time. The vet looks at appearance, the dipstick (glucose, protein, blood, ketones, bilirubin, pH), and the sediment exam for cells, casts, bacteria, and crystals. A specific gravity of 1.025 or above generally signals healthy kidney concentrating ability. Dilute urine, protein, or glucose needs context, such as water intake and how the sample was collected. Ask your vet what each finding means and what comes next."
+   a: "Urinalysis results are read together, not one at a time. The vet looks at appearance, the dipstick (glucose, protein, blood, ketones, bilirubin, pH), and the sediment exam for cells, casts, bacteria, and crystals. A specific gravity above 1.030 generally means a dog's urine is well concentrated. One lower reading can be normal. Protein, or glucose needs context, such as water intake and how the sample was collected. Ask your vet what each finding means and what comes next."
  - q: "Does dilute urine on a urinalysis always mean kidney disease?"
    a: "No. A dog who drank a lot of water before the test will have dilute urine for reasons unrelated to disease. Consistently dilute urine is what raises concern for kidney disease, Cushing's disease, or diabetes insipidus, so vets read it in context."
 author: "Pet Doctor Guide Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Pet Doctor Guide Editorial Team is the single byline for every article on Pet Doctor Guide. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-21T16:00:00Z
+lastmod: 2027-01-01T23:49:33Z
 ---
-**A dog urinalysis is three checks on one urine sample (physical appearance, a chemical dipstick, and a microscope sediment exam), and what the results mean depends on the whole picture, not any single reading.** A specific gravity of 1.025 or above generally signals healthy kidney concentrating ability, while dilute urine, protein, or glucose needs context, such as how much the dog drank and how the sample was collected. The dipstick alone does not replace the full sediment exam.
+**A dog urinalysis is three checks on one urine sample (physical appearance, a chemical dipstick, and a microscope sediment exam), and what the results mean depends on the whole picture, not any single reading.** A specific gravity [above 1.030](https://www.iris-kidney.com/urine-specific-gravity) generally means the urine is well concentrated, while dilute urine, protein, or glucose needs context, such as how much the dog drank and how the sample was collected. The dipstick alone does not replace the full sediment exam.
 
 The rest of the article explains what each part tests, how collection method changes interpretation, how to collect a sample at home, how to read specific gravity and protein, and which findings call for a same-day vet visit.
 
@@ -75,7 +75,7 @@ If your vet asks you to bring in a sample, here's how to do it properly.
 
 ## Reading the Results: What the Numbers Mean
 
-Specific gravity measures how concentrated the urine is, and it confuses a lot of owners. Dogs should be able to produce fairly concentrated urine (generally 1.025 or above signals healthy kidney concentrating ability). Dilute urine, especially consistently dilute, can signal kidney disease, Cushing's disease, diabetes insipidus, or just a dog who drinks a lot. Context matters: a dog who drank a liter of water before the test will have dilute urine for reasons that have nothing to do with disease.
+Specific gravity measures how concentrated the urine is, and it confuses a lot of owners. In dogs, a reading [above 1.030](https://www.iris-kidney.com/urine-specific-gravity) counts as concentrated. Readings from 1.013 to 1.029 are a gray area: they can be normal, but they can also appear when the kidneys are losing some ability to concentrate urine. Healthy, hydrated dogs often fall between 1.015 and 1.045, and the number changes through the day, so a vet may repeat the test. Dilute urine, especially consistently dilute, can signal kidney disease, Cushing's disease, diabetes insipidus, or just a dog who drinks a lot. Context matters: a dog who drank a liter of water before the test will have dilute urine for reasons that have nothing to do with disease.
 
 Protein in urine deserves its own paragraph. A tiny amount can be normal. Persistent, significant protein is not. The urine protein:creatinine (UPC) ratio is the follow-up test that quantifies how much protein is actually leaking through the kidneys. Glomerulonephritis and protein-losing nephropathy are conditions your vet may bring up if this number is elevated.
 
@@ -86,7 +86,7 @@ Urinalysis results mean little on their own. Vets read the appearance, the dipst
 | Part of the test | What it shows |
 | --- | --- |
 | Appearance | Pale yellow to amber is normal. Bright orange, red, or murky brown is a red flag. Cloudy urine usually points to white blood cells, bacteria, or crystals. |
-| Specific gravity | 1.025 or above generally signals healthy kidney concentrating ability. Dilute urine can point to kidney disease, Cushing's disease, diabetes insipidus, or simply a dog who drank a lot. |
+| Specific gravity | Above 1.030 is concentrated. From 1.013 to 1.029 can be normal but may need a repeat test. Dilute urine can point to kidney disease, Cushing's disease, diabetes insipidus, or simply a dog who drank a lot. |
 | Glucose | Healthy kidneys filter it back into the blood, so glucose in urine can point to diabetes or a kidney threshold problem. |
 | Protein | A tiny amount can be normal. Persistent, significant protein usually leads to a urine protein:creatinine (UPC) ratio. |
 | Sediment exam | Red and white blood cells, bacteria, casts, and crystals. Casts suggest something is happening in the kidneys, not just the bladder. |
@@ -112,11 +112,3 @@ A urinalysis is one of those tests that looks simple from the outside and turns 
 *This article is for general informational purposes only and does not constitute veterinary advice. Pet health symptoms can have many causes and require professional evaluation. Always consult a licensed veterinarian for diagnosis and treatment specific to your pet.*
 
 ---
-
-## Recommended Resources
-
-> **Disclosure:** *As an Amazon Associate, we earn a small commission from qualifying purchases at no extra cost to you. We only recommend products that support the topics covered in this article.*
-
-- **[EVERLIT 95-Piece Vet-Approved Pet First Aid Kit](https://www.amazon.com/dp/B0DSKJV741/?tag=contentportfo-20)** (~$32), Vet-approved 95-piece kit for dogs and cats, covers cuts, burns, sprains, and emergencies until you can reach a vet.
-- **[Nutramax Cosequin DS Joint Supplement for Dogs (132ct)](https://www.amazon.com/dp/B003ULL1NQ/?tag=contentportfo-20)** (~$36), The #1 veterinarian-recommended joint supplement brand, clinically studied for reducing joint pain in dogs.
-
