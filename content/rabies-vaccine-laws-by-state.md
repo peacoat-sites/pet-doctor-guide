@@ -31,7 +31,7 @@ This table lays out, for every state plus DC, whether rabies vaccination is requ
 
 {{< datatable "rabies_laws" >}}
 
-<p><a class="dw-btn" style="color:var(--dw-paper);text-decoration:none" href="/dog-cat-vaccine-schedule/">Build your pet's vaccine schedule</a></p>
+<p><a class="dw-btn" href="/dog-cat-vaccine-schedule/">Build your pet's vaccine schedule</a></p>
 
 ## How to read the booster-interval column
 

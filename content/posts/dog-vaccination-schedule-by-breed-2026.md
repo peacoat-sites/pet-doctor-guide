@@ -48,7 +48,7 @@ The distemper, parvo and adenovirus timing comes from the [World Small Animal Ve
 
 Your vet may call the combination shot DHPP or DA2PP. It often covers parainfluenza too.
 
-<p><a class="dw-btn" style="color:var(--dw-paper);text-decoration:none" href="/rabies-vaccine-laws-by-state/">Check your state's rabies law</a></p>
+<p><a class="dw-btn" href="/rabies-vaccine-laws-by-state/">Check your state's rabies law</a></p>
 
 ### Why puppies need so many shots
 

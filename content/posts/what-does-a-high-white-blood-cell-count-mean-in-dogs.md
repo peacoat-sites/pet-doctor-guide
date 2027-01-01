@@ -47,7 +47,7 @@ The normal adult dog range is roughly 6,000 to 17,000 cells per microliter. How 
 
 The number matters less than the context. A high count in an otherwise normal, healthy dog is managed very differently from a high count in a dog that is lethargic, not eating, vomiting, or feverish (over 102.5°F rectally). Those symptoms alongside a high WBC call for a vet visit the same day.
 
-<p><a class="dw-btn" style="color:var(--dw-paper);text-decoration:none" href="/dog-urinalysis-explained/">See what a urine test can add</a></p>
+<p><a class="dw-btn" href="/dog-urinalysis-explained/">See what a urine test can add</a></p>
 
 ## What white blood cells do (and why the count matters)
 
